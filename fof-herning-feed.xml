@@ -6,27 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Herning</description>
 <language>da-DK</language>
 <item>
-      <g:id>HER-48892</g:id>
-      <g:title><![CDATA[Flødebollekursus]]></g:title>
-      <g:description><![CDATA[Lær at lave flødeboller fra bunden på flødebollekursus i Herning. Få styr på skum, chokolade og teknikker – tilmeld dig i dag hos FOF Herning.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/floedebollekursus?holdnr=48892</g:link>
-      <g:image_link>https://www.fof.dk/media/xwkox1kk/madlavning-herning-fof-aftenskolen-floedebolle-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>282.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Bagning og søde sager</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2026-12-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-48819</g:id>
       <g:title><![CDATA[Flødebollekursus Børn og voksne ]]></g:title>
       <g:description><![CDATA[Flødebollekursus i Herning for børn og voksne. Lær at lave flødeboller fra bunden med skum, chokolade og hyggeligt samvær hos FOF Herning.]]></g:description>
@@ -444,27 +423,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
-      <g:id>HER-49268</g:id>
-      <g:title><![CDATA[Varmtvandstræning (H)]]></g:title>
-      <g:description><![CDATA[Deltag i varmtvandstræning i DGI Huset Herning og styrk kroppen på en skånsom måde. Få bedre balance, smidighed og velvære gennem træning i varmt vand.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/varmtvandstraening-hensyn-dgi-huset?holdnr=49268</g:link>
-      <g:image_link>https://www.fof.dk/media/4chp2tqv/vand-herning-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1040.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
@@ -961,6 +919,28 @@
       <g:internal_label>['Bevægelse','Tarm']</g:internal_label>
     </item>
 <item>
+      <g:id>HER-49148</g:id>
+      <g:title><![CDATA[Pilates for letøvede/øvede]]></g:title>
+      <g:description><![CDATA[Gå til pilates hos FOF Herning og styrk din krop med effektiv træning for mave, ryg og balance. Pilates for alle niveauer i Herning, Ikast og Skjern]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/pilates?holdnr=49148</g:link>
+      <g:image_link>https://www.fof.dk/media/o1jlh4oh/pilates-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1182.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Bevægelse</g:custom_label_3>
+      <g:internal_label>['Bevægelse','Herning']</g:internal_label>
+    </item>
+<item>
       <g:id>HER-49515</g:id>
       <g:title><![CDATA[Sang for mennesker med KOL el. andre luftvejslidelser]]></g:title>
       <g:description><![CDATA[Deltag i kor for mennesker med KOL i Herning. Få bedre vejrtrækning, øget livsglæde og fællesskab gennem sang. Alle kan være med.]]></g:description>
@@ -1024,28 +1004,6 @@
       <g:internal_label>['Tarm']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-49148</g:id>
-      <g:title><![CDATA[Pilates for letøvede/øvede]]></g:title>
-      <g:description><![CDATA[Gå til pilates hos FOF Herning og styrk din krop med effektiv træning for mave, ryg og balance. Pilates for alle niveauer i Herning, Ikast og Skjern]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/pilates?holdnr=49148</g:link>
-      <g:image_link>https://www.fof.dk/media/o1jlh4oh/pilates-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1182.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bevægelse</g:custom_label_3>
-      <g:internal_label>['Bevægelse','Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-49280</g:id>
       <g:title><![CDATA[Varmtvandstræning (H)]]></g:title>
       <g:description><![CDATA[Deltag i varmtvandstræning hos Vildbjerg Sports og kulturcenter  og styrk kroppen på en skånsom måde. Få bedre balance, smidighed og velvære gennem træning i varmt vand.]]></g:description>
@@ -1065,27 +1023,6 @@
       <g:custom_label_4>Vildbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:internal_label>['Vildbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>HER-49153</g:id>
-      <g:title><![CDATA[NYHED - Alsidig træning for hele kroppen (H)]]></g:title>
-      <g:description><![CDATA[Styrk kroppen og fordyb din praksis med Pilates for letøvede i Aulum. Effektiv træning med fokus på core, stabilitet og velvære.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/pilates-for-letoevede-h-aulum?holdnr=49153</g:link>
-      <g:image_link>https://www.fof.dk/media/o1jlh4oh/pilates-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1307.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
       <g:id>HER-49145</g:id>
@@ -1108,6 +1045,27 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bevægelse</g:custom_label_3>
       <g:internal_label>['Bevægelse','Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-49153</g:id>
+      <g:title><![CDATA[NYHED - Alsidig træning for hele kroppen (H)]]></g:title>
+      <g:description><![CDATA[Styrk kroppen og fordyb din praksis med Pilates for letøvede i Aulum. Effektiv træning med fokus på core, stabilitet og velvære.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/pilates-for-letoevede-h-aulum?holdnr=49153</g:link>
+      <g:image_link>https://www.fof.dk/media/o1jlh4oh/pilates-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1307.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
       <g:id>HER-49143</g:id>
@@ -1495,27 +1453,6 @@
       <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-49231</g:id>
-      <g:title><![CDATA[Blid Hatha yoga]]></g:title>
-      <g:description><![CDATA[Gå til hatha yoga i Herning hos FOF Herning. Få styrke, smidighed, balance og ro gennem klassiske yogastillinger, åndedræt og nærvær. For alle niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/hatha-yoga-for-alle-1?holdnr=49231</g:link>
-      <g:image_link>https://www.fof.dk/media/tjnddvuc/blidyoga-herning-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1376.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-49291</g:id>
       <g:title><![CDATA[Varmtvandstræning (H)]]></g:title>
       <g:description><![CDATA[Varmtvandstræning i Herning svømmehal | Skånsom motion i varmt vand | FOF Herning]]></g:description>
@@ -1664,27 +1601,6 @@
       <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-49619</g:id>
-      <g:title><![CDATA[Tysk 2]]></g:title>
-      <g:description><![CDATA[Lær mere tysk med Tysk 2 i Herning. Fokus på samtale, grammatik og tekstforståelse, så du kan udtrykke dig mere sikkert og flydende.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/tysk-2?holdnr=49619</g:link>
-      <g:image_link>https://www.fof.dk/media/15fn3h4k/tysk-undervisning-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1112.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-49439</g:id>
       <g:title><![CDATA[Keramik]]></g:title>
       <g:description><![CDATA[Gå til keramik i Herning hos FOF Herning. Lær håndbygning og skab dine egne unikke værker i ler. Keramikkursus for både begyndere og øvede.]]></g:description>
@@ -1722,6 +1638,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-49619</g:id>
+      <g:title><![CDATA[Tysk 2]]></g:title>
+      <g:description><![CDATA[Lær mere tysk med Tysk 2 i Herning. Fokus på samtale, grammatik og tekstforståelse, så du kan udtrykke dig mere sikkert og flydende.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/tysk-2?holdnr=49619</g:link>
+      <g:image_link>https://www.fof.dk/media/15fn3h4k/tysk-undervisning-herning-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1112.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
@@ -1898,27 +1835,6 @@
       <g:internal_label>['Bevægelse','Herning']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-49176</g:id>
-      <g:title><![CDATA[Smertehold (H)]]></g:title>
-      <g:description><![CDATA[Lær om moderne smerteforståelse, nervesystemet, bevægelse og åndedræt. Et 13-ugers kursus for dig, der ønsker flere muligheder og bedre trivsel trods smerter.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/smertehold?holdnr=49176</g:link>
-      <g:image_link>https://www.fof.dk/media/rltlgdry/smertehold.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1183.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Mindfulness og meditation</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-69125</g:id>
       <g:title><![CDATA[NYHED - Yin Yoga - Skjern]]></g:title>
       <g:description><![CDATA[Find ro med Yin Yoga hos FOF Herning. Blid yoga for alle niveauer i Herning, Tarm, Skjern, Sdr. Felding og Troldhede. Tilmeld dig et hold nær dig.]]></g:description>
@@ -1941,26 +1857,25 @@
       <g:internal_label>['Bevægelse','Skjern']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-69220</g:id>
-      <g:title><![CDATA[NYHED - Reformer - Tarm (H)]]></g:title>
-      <g:description><![CDATA[Skånsom reformertræning i Tarm for dig med smerter, spændinger eller fysiske udfordringer. Individuel tilpasning og tryg undervisning.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/reformer-tarm-hensyn?holdnr=69220</g:link>
-      <g:image_link>https://www.fof.dk/media/xlahqzeh/reformerer-aftenskolen-fof-herning.jpg?width=1200</g:image_link>
+      <g:id>HER-49176</g:id>
+      <g:title><![CDATA[Smertehold (H)]]></g:title>
+      <g:description><![CDATA[Lær om moderne smerteforståelse, nervesystemet, bevægelse og åndedræt. Et 13-ugers kursus for dig, der ønsker flere muligheder og bedre trivsel trods smerter.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/smertehold?holdnr=49176</g:link>
+      <g:image_link>https://www.fof.dk/media/rltlgdry/smertehold.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>719.00 DKK</g:price>
+      <g:price>1183.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Herning</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Mindfulness og meditation</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Tarm</g:custom_label_4>
+      <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bevægelse</g:custom_label_3>
-      <g:internal_label>['Bevægelse','Tarm']</g:internal_label>
+      <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
       <g:id>HER-49261</g:id>
@@ -1982,6 +1897,28 @@
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-69220</g:id>
+      <g:title><![CDATA[NYHED - Reformer - Tarm (H)]]></g:title>
+      <g:description><![CDATA[Skånsom reformertræning i Tarm for dig med smerter, spændinger eller fysiske udfordringer. Individuel tilpasning og tryg undervisning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/reformer-tarm-hensyn?holdnr=69220</g:link>
+      <g:image_link>https://www.fof.dk/media/xlahqzeh/reformerer-aftenskolen-fof-herning.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>719.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Tarm</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Bevægelse</g:custom_label_3>
+      <g:internal_label>['Bevægelse','Tarm']</g:internal_label>
     </item>
 <item>
       <g:id>HER-49275</g:id>
@@ -2237,27 +2174,6 @@
       <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
-      <g:id>HER-49149</g:id>
-      <g:title><![CDATA[Restorativ Yoga (H)]]></g:title>
-      <g:description><![CDATA[Find ro, balance og fornyet energi med restorativ yoga hos FOF Herning. Blid yoga for alle niveauer – også begyndere – i Herning, Tarm og Skjern.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-herning/restorativ-yoga-michelle?holdnr=49149</g:link>
-      <g:image_link>https://www.fof.dk/media/w2jc0evx/blidyoga-herning-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1304.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Herning</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Herning</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Herning']</g:internal_label>
-    </item>
-<item>
       <g:id>HER-89102</g:id>
       <g:title><![CDATA[Pilates]]></g:title>
       <g:description><![CDATA[Gå til pilates hos FOF Herning og styrk din krop med effektiv træning for mave, ryg og balance. Pilates for alle niveauer i Herning, Ikast og Skjern]]></g:description>
@@ -2280,6 +2196,27 @@
       <g:internal_label>['Bevægelse','Ikast']</g:internal_label>
     </item>
 <item>
+      <g:id>HER-49149</g:id>
+      <g:title><![CDATA[Restorativ Yoga (H)]]></g:title>
+      <g:description><![CDATA[Find ro, balance og fornyet energi med restorativ yoga hos FOF Herning. Blid yoga for alle niveauer – også begyndere – i Herning, Tarm og Skjern.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/restorativ-yoga-michelle?holdnr=49149</g:link>
+      <g:image_link>https://www.fof.dk/media/w2jc0evx/blidyoga-herning-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1304.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
       <g:id>HER-49408</g:id>
       <g:title><![CDATA[Akryl- og oliemaleri]]></g:title>
       <g:description><![CDATA[Lær akryl og oliemaleri i Herning hos FOF. Malekursus for begyndere og øvede med fokus på teknik, farver og kreativ udvikling. Tilmeld dig i dag.]]></g:description>
@@ -2296,6 +2233,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-49526</g:id>
+      <g:title><![CDATA[Klaver - Elena ]]></g:title>
+      <g:description><![CDATA[Klaverundervisning i Herning hos FOF Herning. Lær at spille klaver som begynder eller byg videre på dine færdigheder med individuel undervisning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/klaverundervisning?holdnr=49526</g:link>
+      <g:image_link>https://www.fof.dk/media/1ksdupow/klaver-undervisning-herning-fof-aftenskolen-2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>3360.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
@@ -2727,6 +2685,27 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-49806</g:id>
+      <g:title><![CDATA[NYHED - Brød]]></g:title>
+      <g:description><![CDATA[Lær at lave økologiske kiks, knækbrød, plantedrik og syltetøj i Herning. Få opskrifter og inspiration til sunde snacks i hverdagen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/kiks-og-knaekbroed?holdnr=49806</g:link>
+      <g:image_link>https://www.fof.dk/media/1udf33pp/kiks-knaekbroed-herning-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>301.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Bagning og søde sager</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
     </item>
 <item>
@@ -3513,6 +3492,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Livsstil og trivsel</g:custom_label_1>
       <g:custom_label_2>Kropspleje</g:custom_label_2>
+      <g:custom_label_4>Herning</g:custom_label_4>
+      <g:start_date>2027-03-12T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Herning']</g:internal_label>
+    </item>
+<item>
+      <g:id>HER-49171</g:id>
+      <g:title><![CDATA[Fodyoga – Styrk dine fødder og forkæl dig selv]]></g:title>
+      <g:description><![CDATA[Forkæl dine fødder med fodyoga i Herning. Lær yogaøvelser og fodmassage, nyd fodbad og smoothie – få sundere, stærkere og gladere fødder.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-herning/fodyoga?holdnr=49171</g:link>
+      <g:image_link>https://www.fof.dk/media/rojgem2i/fodyoga-herning-fof-aftenskolen-2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>214.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Herning</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Herning</g:custom_label_4>
       <g:start_date>2027-03-12T00:00:00.000Z</g:start_date>
       <g:internal_label>['Herning']</g:internal_label>
