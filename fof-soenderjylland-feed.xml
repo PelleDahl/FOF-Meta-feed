@@ -157,7 +157,7 @@
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2026-12-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Aabenraa</g:custom_label_3>
-      <g:internal_label>['Aabenraa','Bjerggade','Motion']</g:internal_label>
+      <g:internal_label>['Aabenraa','Bjerggade','Starter snart','Motion']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3262717</g:id>
@@ -179,7 +179,7 @@
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2026-12-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Jul</g:custom_label_3>
-      <g:internal_label>['Jul','Haderslev','Nyhed']</g:internal_label>
+      <g:internal_label>['Jul','Haderslev','Starter snart','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2262344</g:id>
@@ -244,8 +244,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Haderslev']</g:internal_label>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3271806</g:id>
@@ -266,8 +266,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Hensyntagende','Haderslev']</g:internal_label>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Motion','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3271860</g:id>
@@ -402,6 +402,26 @@
       <g:internal_label>['Sønderborg','Hensyntagende']</g:internal_label>
     </item>
 <item>
+      <g:id>SDJ-10500</g:id>
+      <g:title><![CDATA[Gavekort 500 kr.]]></g:title>
+      <g:description><![CDATA[Med et gavekort til FOF Sønderjylland kan modtageren vælge mellem sprog, madlavning, kunst, kultur, motion og meget mere – præcis det, der passer bedst til interesser og ønsker. Køb i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gavekort?holdnr=10500</g:link>
+      <g:image_link>https://www.fof.dk/media/ezkhk0l1/gavekort-soenderjylland-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>500.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type></g:product_type>
+      <g:custom_label_0></g:custom_label_0>
+      <g:custom_label_1></g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+    </item>
+<item>
       <g:id>SDJ-1271342</g:id>
       <g:title><![CDATA[Qi Gong og de 8 silkebrokader]]></g:title>
       <g:description><![CDATA[Dyrk Qi Gong i Sønderborg og oplev ro, smidighed og styrke. Fokus på åndedræt, energi og velvære. For både begyndere og øvede. Tilmeld dig i dag.]]></g:description>
@@ -422,26 +442,6 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Motion</g:custom_label_3>
       <g:internal_label>['Motion','Sønderborg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-10500</g:id>
-      <g:title><![CDATA[Gavekort 500 kr.]]></g:title>
-      <g:description><![CDATA[Med et gavekort til FOF Sønderjylland kan modtageren vælge mellem sprog, madlavning, kunst, kultur, motion og meget mere – præcis det, der passer bedst til interesser og ønsker. Køb i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gavekort?holdnr=10500</g:link>
-      <g:image_link>https://www.fof.dk/media/ezkhk0l1/gavekort-soenderjylland-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>500.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type></g:product_type>
-      <g:custom_label_0></g:custom_label_0>
-      <g:custom_label_1></g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>SDJ-10100</g:id>
@@ -526,9 +526,9 @@
 <item>
       <g:id>SDJ-20000</g:id>
       <g:title><![CDATA[Overførselshold]]></g:title>
-      <g:description><![CDATA[En to-timers workshop i Sønderborg med en kombination af blide TRE-øvelser, åndedræt, lyd og meditation. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/workshop-sayora?holdnr=20000</g:link>
-      <g:image_link>https://www.fof.dk/media/mkujg3yb/workshop-stress-yoga-fof-soenderjylland.jpg?width=1200</g:image_link>
+      <g:description><![CDATA[Gør din revyaften til noget særligt! FOF Sønderjylland er gået sammen med Sønderborg Sommerrevy om at tilbyde en aften, hvor du kommer lidt tættere på menneskene og tankerne bag revyen, inden tæppet går.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/sommerrevy?holdnr=20000</g:link>
+      <g:image_link>https://www.fof.dk/media/kohbhvyl/soenderborg-sommerrevy-show-foredrag-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>0.00 DKK</g:price>
@@ -536,14 +536,13 @@
       <g:brand>FOF Sønderjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sayora</g:custom_label_3>
-      <g:internal_label>['Sayora','Sønderborg']</g:internal_label>
+      <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271650</g:id>
@@ -690,8 +689,9 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271336</g:id>
@@ -736,28 +736,6 @@
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Sønderborg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-1271403</g:id>
-      <g:title><![CDATA[Varmtvandsundervisning]]></g:title>
-      <g:description><![CDATA[Få bevægelse og velvære hos FOF Sønderjylland. Deltag i træning i varmtvandsbassin i Sønderborg og Nordborg. Se mere og tilmeld dig i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/varmtvandsundervisning-tangshave?holdnr=1271403</g:link>
-      <g:image_link>https://www.fof.dk/media/egzoa1di/varmtvand.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>945.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Nordborg</g:custom_label_4>
-      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Nordborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271364</g:id>
@@ -846,28 +824,6 @@
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bjerggade</g:custom_label_3>
       <g:internal_label>['Bjerggade','Aabenraa','Motion','Hensyntagende']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-1271404</g:id>
-      <g:title><![CDATA[Varmtvandsundervisning]]></g:title>
-      <g:description><![CDATA[Få bevægelse og velvære hos FOF Sønderjylland. Deltag i træning i varmtvandsbassin i Sønderborg og Nordborg. Se mere og tilmeld dig i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/varmtvandsundervisning-tangshave?holdnr=1271404</g:link>
-      <g:image_link>https://www.fof.dk/media/egzoa1di/varmtvand.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>945.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Nordborg</g:custom_label_4>
-      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Nordborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271724</g:id>
@@ -1023,27 +979,6 @@
       <g:internal_label>['Bjerggade','Aabenraa','Motion','Hensyntagende']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271421</g:id>
-      <g:title><![CDATA[Pilates for alle]]></g:title>
-      <g:description><![CDATA[Få mere styrke, stabilitet og bevægelsesfrihed med klassisk Matwork Pilates i Broager og Gråsten. Her arbejder du med kroppens muskler og led gennem præcise øvelser, der styrker din balance, forbedrer smidigheden og giver dig bedre kropsbevidsthed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-broager-graasten?holdnr=1271421</g:link>
-      <g:image_link>https://www.fof.dk/media/qwmlrkl5/pilates-graasten-broager-fof-soenderjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1065.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Broager</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Broager']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271415</g:id>
       <g:title><![CDATA[Senioryoga]]></g:title>
       <g:description><![CDATA[Senioryoga i Sønderborg, Gråsten og Hørup – blid træning for krop og sind. Blide Hatha Yoga-øvelser til seniorer med fokus på styrke, smidighed, balance og indre ro. Se mere og tilmeld dig på hjemmesiden. ]]></g:description>
@@ -1085,6 +1020,27 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271421</g:id>
+      <g:title><![CDATA[Pilates for alle]]></g:title>
+      <g:description><![CDATA[Få mere styrke, stabilitet og bevægelsesfrihed med klassisk Matwork Pilates i Broager og Gråsten. Her arbejder du med kroppens muskler og led gennem præcise øvelser, der styrker din balance, forbedrer smidigheden og giver dig bedre kropsbevidsthed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-broager-graasten?holdnr=1271421</g:link>
+      <g:image_link>https://www.fof.dk/media/qwmlrkl5/pilates-graasten-broager-fof-soenderjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1065.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Broager</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Broager']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271207</g:id>
@@ -1714,8 +1670,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Bjerggade</g:custom_label_3>
+      <g:internal_label>['Bjerggade','Aabenraa','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271502</g:id>
@@ -1826,6 +1782,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Padborg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Padborg</g:custom_label_3>
       <g:internal_label>['Padborg']</g:internal_label>
     </item>
 <item>
@@ -2003,6 +1960,27 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa']</g:internal_label>
     </item>
 <item>
+      <g:id>SDJ-1270719</g:id>
+      <g:title><![CDATA[Undervisning i klaver]]></g:title>
+      <g:description><![CDATA[Lær at spille klaver hos FOF Sønderjylland. Undervisning tilpasset dine ønsker og niveau. Se alle hold her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/klaverundervisning?holdnr=1270719</g:link>
+      <g:image_link>https://www.fof.dk/media/erxcao5j/klaver.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1785.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
       <g:id>SDJ-2271329</g:id>
       <g:title><![CDATA[Morgen Yoga]]></g:title>
       <g:description><![CDATA[ Oplev Morgenyoga hos FOF Sønderjylland. Blide stræk, afspænding og meditation giver energi, flow og indre ro – tilpasset alle niveauer. Se mere på hjemmesiden. ]]></g:description>
@@ -2023,27 +2001,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bjerggade</g:custom_label_3>
       <g:internal_label>['Bjerggade','Aabenraa','Motion']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-1270719</g:id>
-      <g:title><![CDATA[Undervisning i klaver]]></g:title>
-      <g:description><![CDATA[Lær at spille klaver hos FOF Sønderjylland. Undervisning tilpasset dine ønsker og niveau. Se alle hold her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/klaverundervisning?holdnr=1270719</g:link>
-      <g:image_link>https://www.fof.dk/media/erxcao5j/klaver.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1785.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271314</g:id>
@@ -2264,27 +2221,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Haderslev']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271546</g:id>
-      <g:title><![CDATA[TorsdagsGARNcafé]]></g:title>
-      <g:description><![CDATA[Deltag i et hyggeligt håndarbejdsfællesskab hos FOF Sønderjylland. Strik, hækl og bliv inspireret sammen med andre – for nybegyndere og erfarne. Se mere her. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/torsdagsgarncafe?holdnr=1271546</g:link>
-      <g:image_link>https://www.fof.dk/media/ypynp0v0/kasernen-soenderborg-soenderjylland-fof-aftenskolen-2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>175.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndarbejde</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Sønderborg']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271558</g:id>
       <g:title><![CDATA[Tegne- og maleværksted]]></g:title>
       <g:description><![CDATA[Udforsk dine kreative evner på 5 hyggelige torsdage med tegning og maling. Lær at tegne mennesker, portrætter og opstillinger. Se mere her.  ]]></g:description>
@@ -2301,6 +2237,27 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271546</g:id>
+      <g:title><![CDATA[TorsdagsGARNcafé]]></g:title>
+      <g:description><![CDATA[Deltag i et hyggeligt håndarbejdsfællesskab hos FOF Sønderjylland. Strik, hækl og bliv inspireret sammen med andre – for nybegyndere og erfarne. Se mere her. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/torsdagsgarncafe?holdnr=1271546</g:link>
+      <g:image_link>https://www.fof.dk/media/ypynp0v0/kasernen-soenderborg-soenderjylland-fof-aftenskolen-2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>175.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
       <g:internal_label>['Sønderborg']</g:internal_label>
@@ -3090,8 +3047,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-03-15T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Haderslev']</g:internal_label>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271340</g:id>
@@ -3510,6 +3467,27 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Kreativ','Sønderborg']</g:internal_label>
     </item>
 <item>
+      <g:id>SDJ-1271049</g:id>
+      <g:title><![CDATA[Sønderborg Sommerrevy med rundvisning]]></g:title>
+      <g:description><![CDATA[Gør din revyaften til noget særligt! FOF Sønderjylland er gået sammen med Sønderborg Sommerrevy om at tilbyde en aften, hvor du kommer lidt tættere på menneskene og tankerne bag revyen, inden tæppet går.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/sommerrevy?holdnr=1271049</g:link>
+      <g:image_link>https://www.fof.dk/media/kohbhvyl/soenderborg-sommerrevy-show-foredrag-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>595.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-06-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
       <g:id>SDJ-1279901</g:id>
       <g:title><![CDATA[Partoutbillet/armbånd]]></g:title>
       <g:description><![CDATA[Køb partoutbillet/armbånd til Strikkefestivalen i Sønderborg 2026. Arrangeret af Garn uden Grænse. Se mere og tilmeld dig her.]]></g:description>
@@ -3535,7 +3513,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Detaljer giver blikfang]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279910</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3556,7 +3534,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Brodér på dit strik]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279924</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3577,7 +3555,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Perfekte kanter]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279914</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3619,7 +3597,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Skyggestrik]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279911</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3640,7 +3618,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Roosimine]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279917</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3661,7 +3639,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Ændring af opskrift]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279927</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3682,7 +3660,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Tofarvet patentstrik]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279913</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3703,7 +3681,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Dobbeltstrik med mønster]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279921</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3724,7 +3702,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Brug garnrester i små projekter]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279926</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3745,7 +3723,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Fair Isle farvestrik]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279919</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3766,7 +3744,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Strik strømper]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279922</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3787,7 +3765,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Eksperimentér med dit strik]]></g:title>
       <g:description><![CDATA[Deltag i strikkeworkshop i Sønderborg under Garn uden Grænser. Oplev 3 inspirerende dage fyldt med garn, kendte strikkere, hyggelige stande og workshops for alle niveauer. Find dit hold her.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-formiddag-fof-soenderjyllandkasernen?holdnr=1279925</g:link>
-      <g:image_link>https://www.fof.dk/media/hoakjffn/loerdag-formiddag-kasernen-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/oivja4o4/thea-vesterby-fair-isle.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3808,7 +3786,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Tofarvet rib]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-loerdag-eftermiddag-fof-soenderjyllandkasernen?holdnr=1279918</g:link>
-      <g:image_link>https://www.fof.dk/media/ujjdipvg/loerdag-eftermiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/dmxclftz/dina-pedersen-uhlala-knitwear-reste-workshop.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3829,7 +3807,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Strukturstrik]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279920</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3850,7 +3828,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Smukke mønstre]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279912</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3871,7 +3849,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Strik dig til en aha-oplevelse]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279916</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3892,7 +3870,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Strik til kanten]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279928</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3913,7 +3891,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Fair Isle - nye teknikker]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279915</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
@@ -3934,7 +3912,7 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:title><![CDATA[Vævestrik med rester]]></g:title>
       <g:description><![CDATA[Tag på strikkeworkshop i Sønderborg i forbindelse med strikkefestivallen Garn uden Grænser. 3 dage i garnets navn, med kendte navne, hyggelige stande og strik til alle niveauer. Se mere og find dit hold her. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/gug-workshops-soendag-formiddag-fof-soenderjyllandkasernen?holdnr=1279923</g:link>
-      <g:image_link>https://www.fof.dk/media/dzmm450r/soendag-formiddag-garn-uden-graenser-soenderjylland-fof-aftenskolen-giba-travels-2.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/noan1bie/jytte-pallisgaard-vaevestrik.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>325.00 DKK</g:price>
