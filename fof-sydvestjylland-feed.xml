@@ -68,8 +68,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710510</g:id>
@@ -90,8 +90,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710528</g:id>
@@ -134,8 +134,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Syning','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Fanø','Syning','Kreative kurser','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710527</g:id>
@@ -178,8 +178,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710533</g:id>
@@ -200,8 +200,8 @@
       <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710515</g:id>
@@ -223,7 +223,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Esbjerg']</g:internal_label>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710516</g:id>
@@ -244,8 +244,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Esbjerg V']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg V']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710509</g:id>
@@ -292,6 +292,28 @@
       <g:internal_label>['Musik og sang','Kor og fællessang','Ribe']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710517</g:id>
+      <g:title><![CDATA[Yoga - Gitte Pedersen]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710517</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1100.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Udsolgt</g:custom_label_3>
+      <g:internal_label>['Udsolgt','Yoga','Fanø','Varde']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710421</g:id>
       <g:title><![CDATA[Mini sommelier-uddannelse ]]></g:title>
       <g:description><![CDATA[Lær at smage, forstå og vælge vin. Mini sommelier-uddannelse med smagning, teori og mad & vin. Tryg undervisning hos FOF. Tilmeld dig nu]]></g:description>
@@ -311,7 +333,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg']</g:internal_label>
+      <g:internal_label>['Madlavning og drikkevarer','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710502</g:id>
@@ -333,7 +355,7 @@
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Bramming']</g:internal_label>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710501</g:id>
@@ -354,8 +376,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710500</g:id>
@@ -376,8 +398,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710812</g:id>
@@ -399,7 +421,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710503</g:id>
@@ -420,8 +442,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710818</g:id>
@@ -443,7 +465,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710521</g:id>
@@ -464,8 +486,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710806</g:id>
@@ -486,8 +508,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710511</g:id>
@@ -508,8 +530,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710800</g:id>
@@ -530,8 +552,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710602</g:id>
@@ -552,8 +574,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Yoga','Bramming']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710110</g:id>
@@ -574,8 +596,8 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Guitar</g:custom_label_3>
-      <g:internal_label>['Guitar','Musik og sang','Strengeinstrumenter','Ribe']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Guitar','Musik og sang','Strengeinstrumenter','Udsolgt','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710801</g:id>
@@ -597,7 +619,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710605</g:id>
@@ -662,8 +684,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710539</g:id>
@@ -685,7 +707,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Varde']</g:internal_label>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710106</g:id>
@@ -706,8 +728,8 @@
       <g:custom_label_2>Sammenspil og orkestre</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Musik og sang</g:custom_label_3>
-      <g:internal_label>['Musik og sang','Sammenspil og orkestre','Ribe']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Musik og sang','Sammenspil og orkestre','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710536</g:id>
@@ -728,8 +750,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710336</g:id>
@@ -750,8 +772,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Syning','Kreative kurser','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Fanø','Syning','Kreative kurser','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710320</g:id>
@@ -773,29 +795,7 @@
       <g:custom_label_4>Højer</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Højer']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710507</g:id>
-      <g:title><![CDATA[Yoga, yoga nidra og meditation for øvede]]></g:title>
-      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710507</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1640.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ribe</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Ribe']</g:internal_label>
+      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710111</g:id>
@@ -816,40 +816,18 @@
       <g:custom_label_2>Blæsere</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Musik og sang</g:custom_label_3>
-      <g:internal_label>['Musik og sang','Blæsere','Ribe']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Musik og sang','Blæsere','Ribe']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710642</g:id>
-      <g:title><![CDATA[Hensyntagende yoga og meditation]]></g:title>
-      <g:description><![CDATA[Hensyntagende yoga for dig med særlige behov i Esbjerg, Bramming. Varde og på Fanø med fokus på ro, balance og kropsbevidsthed. Læs mere her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/hensyntagende-yoga-skaansom-yoga-i-trygge-rammer?holdnr=2710642</g:link>
-      <g:image_link>https://www.fof.dk/media/xb0n4ui0/yoga-fof-aftenskolen-28.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1738.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Yoga','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710520</g:id>
-      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
+      <g:id>SVJ-2710507</g:id>
+      <g:title><![CDATA[Yoga, yoga nidra og meditation for øvede]]></g:title>
       <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710507</g:link>
       <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1450.00 DKK</g:price>
+      <g:price>1640.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydvestjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
@@ -858,10 +836,10 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710802</g:id>
@@ -882,8 +860,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710643</g:id>
@@ -904,8 +882,30 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Yoga','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710520</g:id>
+      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710813</g:id>
@@ -927,7 +927,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710815</g:id>
@@ -948,8 +948,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710628</g:id>
@@ -971,7 +971,7 @@
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Fanø','Yoga']</g:internal_label>
+      <g:internal_label>['Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710464</g:id>
@@ -992,8 +992,8 @@
       <g:custom_label_2>Madteknikker</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Madlavning og drikkevarer','Esbjerg','Ribe']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Madlavning og drikkevarer','Esbjerg','Ribe','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710506</g:id>
@@ -1015,7 +1015,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Ribe']</g:internal_label>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710522</g:id>
@@ -1036,8 +1036,8 @@
       <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Graviditet og barsel','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710102</g:id>
@@ -1058,8 +1058,8 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Guitar</g:custom_label_3>
-      <g:internal_label>['Guitar','Musik og sang','Strengeinstrumenter','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Guitar','Musik og sang','Strengeinstrumenter','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710803</g:id>
@@ -1081,7 +1081,29 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710334</g:id>
+      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
+      <g:description><![CDATA[Kom på keramikkursus for begyndere og øvede i Esbjerg. Lær formgivning, glasering og brænding af ler i et trygt og kreativt læringsmiljø hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-begyndere-skab-med-ler-i-et-roligt-og-kreativt-faellesskab?holdnr=2710334</g:link>
+      <g:image_link>https://www.fof.dk/media/rs4jcwcp/keramik-fof-aftenskolen-08.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2704.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Esbjerg N']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710310</g:id>
@@ -1103,7 +1125,7 @@
       <g:custom_label_4>Outrup</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Outrup']</g:internal_label>
+      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Outrup']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710805</g:id>
@@ -1124,8 +1146,8 @@
       <g:custom_label_2>Koreansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710810</g:id>
@@ -1146,8 +1168,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710816</g:id>
@@ -1212,30 +1234,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710108</g:id>
-      <g:title><![CDATA[Stemmetræning og sang]]></g:title>
-      <g:description><![CDATA[Få professionel sangundervisning hos FOF. Lær at synge frit og sikkert med sund stemmeteknik i Esbjerg. Tilmeld dig i dag!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/stemmetraening-og-sang?holdnr=2710108</g:link>
-      <g:image_link>https://www.fof.dk/media/b50ahcpp/kor-fof-aftenskolen-07.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1560.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Musik og sang</g:custom_label_3>
-      <g:internal_label>['Musik og sang','Sang og stemmetræning','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710432</g:id>
@@ -1256,8 +1256,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710339</g:id>
@@ -1278,8 +1278,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Kreative kurser','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710422</g:id>
@@ -1300,8 +1300,30 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710641</g:id>
+      <g:title><![CDATA[Hensyntagende pilates - Sussi Vincens]]></g:title>
+      <g:description><![CDATA[Rolig og præcis pilates for alle. Styrk kroppens core, bevæg dig sikkert og deltag på dit niveau. Læs mere og tilmeld dig her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/hensynstagende-pilates?holdnr=2710641</g:link>
+      <g:image_link>https://www.fof.dk/media/d2pjn21b/21.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>773.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Udsolgt</g:custom_label_3>
+      <g:internal_label>['Udsolgt','Hensyntagende','Pilates','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710456</g:id>
@@ -1322,8 +1344,8 @@
       <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710303</g:id>
@@ -1344,8 +1366,8 @@
       <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710319</g:id>
@@ -1366,8 +1388,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710809</g:id>
@@ -1388,8 +1410,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710807</g:id>
@@ -1411,7 +1433,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710439</g:id>
@@ -1432,8 +1454,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Esbjerg','Bagning og søde sager','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Esbjerg','Bagning og søde sager','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710326</g:id>
@@ -1455,7 +1477,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Malekurser</g:custom_label_3>
-      <g:internal_label>['Malekurser','Kreative kurser','Ribe']</g:internal_label>
+      <g:internal_label>['Malekurser','Kreative kurser','Udsolgt','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710808</g:id>
@@ -1476,8 +1498,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710325</g:id>
@@ -1520,8 +1542,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Yoga','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710002</g:id>
@@ -1696,8 +1718,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710543</g:id>
@@ -1741,7 +1763,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Esbjerg']</g:internal_label>
+      <g:internal_label>['Kreative kurser','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710513</g:id>
@@ -1762,8 +1784,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710013</g:id>
@@ -1806,8 +1828,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710400</g:id>
@@ -1828,8 +1850,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710300</g:id>
@@ -1850,8 +1872,8 @@
       <g:custom_label_2>Smykkekurser</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Kreative kurser','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710440</g:id>
@@ -1872,8 +1894,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bagning og søde sager</g:custom_label_3>
-      <g:internal_label>['Bagning og søde sager','Madlavning og drikkevarer','Fanø','Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Bagning og søde sager','Madlavning og drikkevarer','Fanø','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710441</g:id>
@@ -1894,8 +1916,30 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Varde']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710646</g:id>
+      <g:title><![CDATA[Bevægelse, balance og livsglæde - for seniorer]]></g:title>
+      <g:description><![CDATA[Træn din balance, styrke og bevægelighed med motion for seniorer hos FOF. Træn i trygge rammer med musik, varierede øvelser. Læs mere her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/bevaegelse-balance-og-livsglaede-for-seniorer?holdnr=2710646</g:link>
+      <g:image_link>https://www.fof.dk/media/fxpclrsn/yoga-fof-aftenskolen-09.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>588.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
+      <g:internal_label>['Motion og sundhed','Varde','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710406</g:id>
@@ -1916,8 +1960,8 @@
       <g:custom_label_2>Madteknikker</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710423</g:id>
@@ -1938,8 +1982,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710003</g:id>
@@ -1982,8 +2026,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Esbjerg','Motion og sundhed','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Esbjerg','Motion og sundhed','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710465</g:id>
@@ -2004,8 +2048,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710009</g:id>
@@ -2048,8 +2092,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710302</g:id>
@@ -2070,8 +2114,8 @@
       <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710631</g:id>
@@ -2092,8 +2136,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Fanø','Yoga','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710457</g:id>
@@ -2114,8 +2158,8 @@
       <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710648</g:id>
@@ -2136,8 +2180,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Motion og sundhed']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Motion og sundhed','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710650</g:id>
@@ -2158,8 +2202,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Varde','Yoga','Nyhed','Hensyntagende']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Motion og sundhed','Varde','Yoga','Nyhed','Hensyntagende','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710647</g:id>
@@ -2180,8 +2224,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Varde','Yoga','Nyhed','Hensyntagende']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Motion og sundhed','Varde','Yoga','Nyhed','Hensyntagende','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710424</g:id>
@@ -2202,8 +2246,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710408</g:id>
@@ -2224,8 +2268,8 @@
       <g:custom_label_2>Drikkevarer</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Madlavning og drikkevarer','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710311</g:id>
@@ -2246,8 +2290,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Nyhed','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Nyhed','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710331</g:id>
@@ -2268,8 +2312,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Malekurser</g:custom_label_3>
-      <g:internal_label>['Malekurser','Kreative kurser','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Malekurser','Kreative kurser','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710016</g:id>
@@ -2290,8 +2334,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ture og rundvisninger</g:custom_label_3>
-      <g:internal_label>['Ture og rundvisninger','Varde','Nyhed']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Ture og rundvisninger','Varde','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710341</g:id>
@@ -2312,8 +2356,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Kreative kurser','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710200</g:id>
@@ -2334,8 +2378,8 @@
       <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-02-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710531</g:id>
@@ -2357,7 +2401,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Varde']</g:internal_label>
+      <g:internal_label>['Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710433</g:id>
@@ -2378,8 +2422,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710649</g:id>
@@ -2400,8 +2444,8 @@
       <g:custom_label_2>Mental trivsel</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Varde','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710459</g:id>
@@ -2422,8 +2466,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Bagning og søde sager','Esbjerg','Nyhed']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Bagning og søde sager','Esbjerg','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710472</g:id>
@@ -2444,8 +2488,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710340</g:id>
@@ -2466,8 +2510,8 @@
       <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Nyhed','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Nyhed','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710401</g:id>
@@ -2488,8 +2532,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710018</g:id>
@@ -2510,8 +2554,8 @@
       <g:custom_label_2>Naturfag og friluftsliv</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Esbjerg','Ture og rundvisninger','Esbjerg Ø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Esbjerg','Ture og rundvisninger','Esbjerg Ø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710426</g:id>
@@ -2532,8 +2576,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Madlavning og drikkevarer','Nyhed','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Madlavning og drikkevarer','Nyhed','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710438</g:id>
@@ -2554,8 +2598,8 @@
       <g:custom_label_2>Madteknikker</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Madlavning og drikkevarer','Esbjerg','Ribe']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Få pladser tilbage','Fanø','Madlavning og drikkevarer','Esbjerg','Ribe','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710012</g:id>
@@ -2598,8 +2642,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-10T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Nyhed','Madlavning og drikkevarer','Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Nyhed','Madlavning og drikkevarer','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710014</g:id>
@@ -2642,8 +2686,8 @@
       <g:custom_label_2>Drikkevarer</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Madlavning og drikkevarer','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710204</g:id>
@@ -2664,8 +2708,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710451</g:id>
@@ -2686,8 +2730,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710017</g:id>
@@ -2708,8 +2752,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ture og rundvisninger</g:custom_label_3>
-      <g:internal_label>['Ture og rundvisninger']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Ture og rundvisninger']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710466</g:id>
@@ -2730,8 +2774,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710202</g:id>
@@ -2752,8 +2796,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Esbjerg','Motion og sundhed','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Esbjerg','Motion og sundhed','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710330</g:id>
@@ -2774,8 +2818,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Esbjerg','Nyhed','Malekurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Kreative kurser','Esbjerg','Nyhed','Malekurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710427</g:id>
@@ -2796,8 +2840,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Madlavning og drikkevarer','Nyhed']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Madlavning og drikkevarer','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710001</g:id>
@@ -2840,8 +2884,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Kreative kurser','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710312</g:id>
@@ -2862,8 +2906,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-03-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Nyhed','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Nyhed','Kreative kurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710425</g:id>
@@ -2884,8 +2928,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg','In English','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710306</g:id>
@@ -2907,7 +2951,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Ribe']</g:internal_label>
+      <g:internal_label>['Kreative kurser','Udsolgt','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710461</g:id>
@@ -2928,8 +2972,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-04-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710454</g:id>
@@ -2950,8 +2994,8 @@
       <g:custom_label_2>Vegetarisk og vegansk</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Nyhed','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Nyhed','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710402</g:id>
@@ -2972,8 +3016,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710469</g:id>
@@ -2994,8 +3038,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Esbjerg','Madlavning og drikkevarer','Bagning og søde sager']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Esbjerg','Madlavning og drikkevarer','Bagning og søde sager']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710203</g:id>
@@ -3016,8 +3060,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710338</g:id>
@@ -3038,8 +3082,8 @@
       <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
       <g:custom_label_4>Ølgod</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Nyhed','Kreative kurser','Ølgod']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Nyhed','Kreative kurser','Ølgod']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710468</g:id>
@@ -3060,8 +3104,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710463</g:id>
@@ -3082,8 +3126,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-04-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710462</g:id>
@@ -3104,8 +3148,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-04-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bagning og søde sager</g:custom_label_3>
-      <g:internal_label>['Bagning og søde sager','Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Bagning og søde sager','Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710007</g:id>
@@ -3148,8 +3192,8 @@
       <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-04-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710428</g:id>
@@ -3170,8 +3214,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-04-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710523</g:id>
@@ -3193,7 +3237,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Esbjerg']</g:internal_label>
+      <g:internal_label>['Graviditet og barsel','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710447</g:id>
@@ -3214,8 +3258,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-04-10T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710467</g:id>
@@ -3236,8 +3280,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-04-10T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Madlavning og drikkevarer','Fanø','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710011</g:id>
@@ -3280,8 +3324,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710442</g:id>
@@ -3302,8 +3346,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710444</g:id>
@@ -3324,8 +3368,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bagning og søde sager</g:custom_label_3>
-      <g:internal_label>['Bagning og søde sager','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Bagning og søde sager','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710431</g:id>
@@ -3346,8 +3390,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710445</g:id>
@@ -3368,8 +3412,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710534</g:id>
@@ -3391,7 +3435,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-04-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Varde']</g:internal_label>
+      <g:internal_label>['Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710301</g:id>
@@ -3434,8 +3478,8 @@
       <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-04-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710005</g:id>
@@ -3478,8 +3522,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-04-24T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710452</g:id>
@@ -3500,8 +3544,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710429</g:id>
@@ -3522,8 +3566,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-04-29T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>In English</g:custom_label_3>
-      <g:internal_label>['In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710448</g:id>
@@ -3544,8 +3588,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-05-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Få pladser tilbage','Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710010</g:id>
@@ -3588,8 +3632,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-05-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg','Nyhed','Madlavning og drikkevarer','Varde']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Esbjerg','Nyhed','Madlavning og drikkevarer','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710008</g:id>
@@ -3610,8 +3654,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Billum</g:custom_label_4>
       <g:start_date>2027-05-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ture og rundvisninger</g:custom_label_3>
-      <g:internal_label>['Ture og rundvisninger','Billum']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Ture og rundvisninger','Billum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710332</g:id>
@@ -3632,8 +3676,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Malekurser</g:custom_label_3>
-      <g:internal_label>['Malekurser','Kreative kurser','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Malekurser','Kreative kurser','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710006</g:id>
@@ -3654,8 +3698,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø','Ture og rundvisninger']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Fanø','Ture og rundvisninger']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710471</g:id>
@@ -3676,8 +3720,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710470</g:id>
@@ -3698,8 +3742,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bagning og søde sager</g:custom_label_3>
-      <g:internal_label>['Bagning og søde sager','Madlavning og drikkevarer','Fanø']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Bagning og søde sager','Madlavning og drikkevarer','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710304</g:id>
@@ -3742,8 +3786,8 @@
       <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-06-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Varde</g:custom_label_3>
-      <g:internal_label>['Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde','Esbjerg','Fanø','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710532</g:id>
@@ -3765,7 +3809,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-06-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Varde']</g:internal_label>
+      <g:internal_label>['Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710015</g:id>
@@ -3786,8 +3830,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-06-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Fanø','Ture og rundvisninger']</g:internal_label>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Nyhed','Fanø','Ture og rundvisninger']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2720500</g:id>
@@ -3809,7 +3853,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-08-10T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Graviditet og barsel</g:custom_label_3>
-      <g:internal_label>['Graviditet og barsel','Varde']</g:internal_label>
+      <g:internal_label>['Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2720001</g:id>
