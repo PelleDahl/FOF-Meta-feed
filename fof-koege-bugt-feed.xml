@@ -156,7 +156,8 @@
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53502</g:id>
@@ -441,8 +442,52 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>seniorhøjskolen</g:custom_label_3>
-      <g:internal_label>['seniorhøjskolen','Roskilde']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde','1000','ledige pladser seniorhøjskolen','seniorhøjskolen']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-50996</g:id>
+      <g:title><![CDATA[Seniorhøjskole - Lejre]]></g:title>
+      <g:description><![CDATA[Her får du serveret spændende viden hver uge! Sammen med dit hold får du hver uge serveret et foredrag fra en enormt dygtig og vidende foredragsholder. 2026 giver dig foredrag med Jesper Steinmetz, Johannes Langkilde, Anja C. Andersen. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/seniorhoejskolen?holdnr=50996</g:link>
+      <g:image_link>https://www.fof.dk/media/xzijtnj2/seniorhoejskolen-koege-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>800.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Højskoleforløb</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Højskoleforløb</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Lejre</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Lejre','seniorhøjskolen']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53218</g:id>
+      <g:title><![CDATA[Gourmetmad for mænd - begyndere]]></g:title>
+      <g:description><![CDATA[ Et madlavningskursus for seje mænd med god smag. På Madlavning for mænd i Køge, Hvalsø og Hårlev, kan du gå til madlavning og få hyggeligt samvær, ny viden og en helt masse madglæde!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/madlavning-for-maend?holdnr=53218</g:link>
+      <g:image_link>https://www.fof.dk/media/ynclcfgr/madlavning-for-maend-hvalsoe-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Fest- og hverdagsmad</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Partnerskab</g:custom_label_3>
+      <g:internal_label>['Partnerskab','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52703</g:id>
@@ -529,57 +574,14 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Ishøj</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>seniorhøjskolen</g:custom_label_3>
-      <g:internal_label>['seniorhøjskolen','Ishøj']</g:internal_label>
-    </item>
-<item>
-      <g:id>KOE-53432</g:id>
-      <g:title><![CDATA[FOF's litteraturklub]]></g:title>
-      <g:description><![CDATA[Bogklub i Køge, for dig der virkelig kan lide god litteratur. Udvid din læsehorisont og del dine tanker. Deltag i FOF’s Litteraturklub i Køge og fordyb dig i samtaler om samfund, litteratur og idéer med ligesindede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/fofs-litteraturklub?holdnr=53432</g:link>
-      <g:image_link>https://www.fof.dk/media/3b3hkgr5/boeger-koegebugt-fof-aftenskolen-2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1299.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Litteratur</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
-      <g:custom_label_2>Litteratur</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Ishøj','700','ledige pladser seniorhøjskolen','seniorhøjskolen']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52223</g:id>
       <g:title><![CDATA[Yin Yoga]]></g:title>
       <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52223</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1342.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Stenløse</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
-    </item>
-<item>
-      <g:id>KOE-52222</g:id>
-      <g:title><![CDATA[Yin Yoga]]></g:title>
-      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52222</g:link>
       <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -616,8 +618,30 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde','Weekend']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52224</g:id>
+      <g:title><![CDATA[Yin Yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52224</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1342.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Stenløse</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Roskilde']</g:internal_label>
+      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52894</g:id>
@@ -638,7 +662,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53409</g:id>
@@ -659,7 +684,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','1000']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52887</g:id>
@@ -702,7 +728,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53212</g:id>
@@ -877,7 +904,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53206</g:id>
@@ -964,7 +992,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','800']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53201</g:id>
@@ -1051,7 +1080,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52553</g:id>
@@ -1116,7 +1146,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52065</g:id>
@@ -1137,7 +1168,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53410</g:id>
@@ -1932,6 +1964,27 @@
       <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-51927</g:id>
+      <g:title><![CDATA[Jesper Steinmetz - Verden i opbrud]]></g:title>
+      <g:description><![CDATA[Foredrag med Jesper Steinmetz om USA, Europa, Grønland og den nye verdensorden. Få perspektiv på de globale magtforskydninger.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/jesper-steinmetz-verden-i-opbrud?holdnr=51927</g:link>
+      <g:image_link>https://www.fof.dk/media/xoepfdyu/jesper-steinmetz-koege-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Samfund og historie</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Greve</g:custom_label_4>
+      <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Greve']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53880</g:id>
       <g:title><![CDATA[Kom ind bag murene - besøg Københavns politigård ]]></g:title>
       <g:description><![CDATA[Spændende rundvisning i politigården med intern rundviser . Besøg Politigården med FOF Køge Bugt 15/4]]></g:description>
@@ -1972,6 +2025,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-03-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','200 kr']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52877</g:id>

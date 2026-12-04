@@ -46,7 +46,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Korsør</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Korsør']</g:internal_label>
+      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
+      <g:internal_label>['Kalender - Januar','Korsør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-827627</g:id>
@@ -441,7 +442,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Næstved']</g:internal_label>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-180726</g:id>
@@ -532,28 +534,6 @@
       <g:internal_label>['Næstved','Kalender - Januar','Endagskurser','Sandved']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-655527</g:id>
-      <g:title><![CDATA[Blid Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=655527</g:link>
-      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>970.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ringsted</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ringsted</g:custom_label_3>
-      <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-107227</g:id>
       <g:title><![CDATA[Martinus' åndsvidenskab]]></g:title>
       <g:description><![CDATA[Dyk ned i Martinus’ åndsvidenskab på kursus i Slagelse. Lær om kosmisk bevidsthed, livets struktur, symboler og hvordan tanker påvirker vores fysiske og psykiske velbefindende.]]></g:description>
@@ -574,6 +554,28 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar','Foredrag']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-655527</g:id>
+      <g:title><![CDATA[Blid Yoga]]></g:title>
+      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=655527</g:link>
+      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>970.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ringsted</g:custom_label_3>
+      <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-168027</g:id>
@@ -836,6 +838,7 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Sorø</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
       <g:internal_label>['Sorø']</g:internal_label>
     </item>
 <item>
@@ -1259,7 +1262,7 @@
 <item>
       <g:id>SVS-695027</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
-      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Slagelse og Ringsted hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/ai-for-begyndere?holdnr=695027</g:link>
       <g:image_link>https://www.fof.dk/media/gmlfuzjt/ai-for-begyndere-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1303,7 +1306,7 @@
 <item>
       <g:id>SVS-695127</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
-      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Slagelse og Ringsted hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/ai-for-begyndere?holdnr=695127</g:link>
       <g:image_link>https://www.fof.dk/media/gmlfuzjt/ai-for-begyndere-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1539,8 +1542,8 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-03-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Familie</g:custom_label_3>
-      <g:internal_label>['Familie','Næstved']</g:internal_label>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-835227</g:id>
@@ -1561,6 +1564,7 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-03-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
@@ -1582,6 +1586,7 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-03-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
@@ -1605,6 +1610,26 @@
       <g:start_date>2027-03-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-365027</g:id>
+      <g:title><![CDATA[Beskæring af frugttræer og buske]]></g:title>
+      <g:description><![CDATA[Lær om valg, plantning og beskæring af frugttræer og buske. Få kyndig vejledning og hyggelig eftermiddag med kaffe og kage hos FOF i Broby ved Sorø.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/beskaering?holdnr=365027</g:link>
+      <g:image_link>https://www.fof.dk/media/gz3kryir/beskaering-af-frugttraeer-soroe-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Natur og udeliv &gt; Havekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
+      <g:custom_label_2>Havekurser</g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>SVS-665127</g:id>
@@ -1889,6 +1914,7 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-03-17T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
@@ -1982,7 +2008,7 @@
 <item>
       <g:id>SVS-695227</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
-      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Slagelse og Ringsted hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/ai-for-begyndere?holdnr=695227</g:link>
       <g:image_link>https://www.fof.dk/media/gmlfuzjt/ai-for-begyndere-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2004,7 +2030,7 @@
 <item>
       <g:id>SVS-695327</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
-      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Slagelse og Ringsted hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/ai-for-begyndere?holdnr=695327</g:link>
       <g:image_link>https://www.fof.dk/media/gmlfuzjt/ai-for-begyndere-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2221,6 +2247,26 @@
       <g:internal_label>['Sorø','Foredrag']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-705727</g:id>
+      <g:title><![CDATA["Cities for people" på Dansk Arkitektur Center]]></g:title>
+      <g:description><![CDATA[Tag med til København den 14. april 2027. Oplev Cities for People på Dansk Arkitekturcenter og Københavns Museum. Bustur med rundvisninger og frokost.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/cities-for-people?holdnr=705727</g:link>
+      <g:image_link>https://www.fof.dk/media/0yudid2a/tur-til-koebenhavn-2027-ture-aftenskolen-fof.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1395.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Rejser, ture og rundvisninger &gt; Udflugter og dagsture</g:product_type>
+      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
+      <g:custom_label_1>Udflugter og dagsture</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
+    </item>
+<item>
       <g:id>SVS-866427</g:id>
       <g:title><![CDATA[Få styr på dine farver del 3]]></g:title>
       <g:description><![CDATA[Lær farveteori og farvehjulet gennem kreative øvelser i akrylmaling. Skab harmoniske malerier med farver og teknik hos kunstner Svend Høgh i Næstved.]]></g:description>
@@ -2239,8 +2285,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Sandved</g:custom_label_4>
       <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Endagskurser</g:custom_label_3>
-      <g:internal_label>['Endagskurser','Efterår','Sandved']</g:internal_label>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved','Endagskurser','Efterår','Sandved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-685327</g:id>
@@ -2545,6 +2591,48 @@
       <g:start_date>2027-05-23T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Familie','Efterår']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-808027</g:id>
+      <g:title><![CDATA[Sommerhøjskolen i Næstved]]></g:title>
+      <g:description><![CDATA[Tag på højskole i Næstved og oplev højskolestemningen, når du hører spændende foredrag, tager på heldagstur og nyder frokost i godt selskab. Se programmet her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sommerhoejskolen-i-naestved?holdnr=808027</g:link>
+      <g:image_link>https://www.fof.dk/media/l0cph1zj/sommerhoejskole-naestved-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>3500.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Højskoleforløb</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Højskoleforløb</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-05-31T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Næstved']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-108027</g:id>
+      <g:title><![CDATA[Sommerhøjskolen i Slagelse]]></g:title>
+      <g:description><![CDATA[Tag på sommerhøjskole i Slagelse med spændende foredrag, heldagstur, frokost og kaffe og kage. Oplev læring, hyggeligt samvær og historiske omgivelser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sommerhoejskolen-i-slagelse?holdnr=108027</g:link>
+      <g:image_link>https://www.fof.dk/media/wrabb3ey/sommerhoejskole-slagelse-2027-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>3750.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Højskoleforløb</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Højskoleforløb</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-06-07T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-705227</g:id>
