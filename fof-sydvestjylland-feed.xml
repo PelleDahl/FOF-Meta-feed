@@ -6,26 +6,26 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Sydvestjylland</description>
 <language>da-DK</language>
 <item>
-      <g:id>SVJ-262002</g:id>
-      <g:title><![CDATA[Julekoncert på Fanø]]></g:title>
-      <g:description><![CDATA[Kom og oplev Trine Gadeberg i Nordby Kirke på Fanø. Smukke julesalmer, klassikere og varme anekdoter. Kom i julestemning med FOF. Køb billet her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/julekoncert-paa-fanoe?holdnr=262002</g:link>
-      <g:image_link>https://www.fof.dk/media/hg0ly3ai/julekoncert-paa-fanoe-trine-gadeberg-fof-sydvestjylland-04.jpg?width=1200</g:image_link>
+      <g:id>SVJ-2710624</g:id>
+      <g:title><![CDATA[Slidgigt og piskesmæld]]></g:title>
+      <g:description><![CDATA[Skånsom træning ved slidgigt i hofte, knæ, ryg og nakke. Lær øvelser, der mindsker smerter og styrker kroppen. Tryg undervisning – tilmeld dig hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/slidgigt-traening?holdnr=2710624</g:link>
+      <g:image_link>https://www.fof.dk/media/nnkph2ut/slidgigt-traening-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>250.00 DKK</g:price>
+      <g:price>965.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydvestjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Musik og koncerter</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Musik og koncerter</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Fanø</g:custom_label_4>
-      <g:start_date>2026-12-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Fanø</g:custom_label_3>
-      <g:internal_label>['Fanø']</g:internal_label>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710333</g:id>
@@ -48,28 +48,6 @@
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreative kurser</g:custom_label_3>
       <g:internal_label>['Kreative kurser','Skærbæk']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710624</g:id>
-      <g:title><![CDATA[Slidgigt og piskesmæld]]></g:title>
-      <g:description><![CDATA[Skånsom træning ved slidgigt i hofte, knæ, ryg og nakke. Lær øvelser, der mindsker smerter og styrker kroppen. Tryg undervisning – tilmeld dig hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/slidgigt-traening?holdnr=2710624</g:link>
-      <g:image_link>https://www.fof.dk/media/nnkph2ut/slidgigt-traening-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>965.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Varde</g:custom_label_4>
-      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710510</g:id>
@@ -400,28 +378,6 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Bramming']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710812</g:id>
-      <g:title><![CDATA[Spansk for begyndere]]></g:title>
-      <g:description><![CDATA[Lær spansk eller bliv bedre til det i trygge rammer. FOF Aftenskolen tilbyder sjov og varieret undervisning i spansk på flere niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/spansk?holdnr=2710812</g:link>
-      <g:image_link>https://www.fof.dk/media/q4ihv2bx/sprog-spansk-letoevede-vest-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1370.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Spansk</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710503</g:id>
@@ -798,28 +754,6 @@
       <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710111</g:id>
-      <g:title><![CDATA[Saxofon]]></g:title>
-      <g:description><![CDATA[Lær saxofon på dit niveau med personlig undervisning. Trygt, fleksibelt og inspirerende for både begyndere og øvede.  Læs mere og tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/saxofon?holdnr=2710111</g:link>
-      <g:image_link>https://www.fof.dk/media/aa1jtoxj/musik-saxofon-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1300.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Blæsere</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Blæsere</g:custom_label_2>
-      <g:custom_label_4>Ribe</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Musik og sang','Blæsere','Ribe']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710507</g:id>
       <g:title><![CDATA[Yoga, yoga nidra og meditation for øvede]]></g:title>
       <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
@@ -840,6 +774,50 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710111</g:id>
+      <g:title><![CDATA[Saxofon]]></g:title>
+      <g:description><![CDATA[Lær saxofon på dit niveau med personlig undervisning. Trygt, fleksibelt og inspirerende for både begyndere og øvede.  Læs mere og tilmeld dig her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/saxofonundervisning-i-ribe?holdnr=2710111</g:link>
+      <g:image_link>https://www.fof.dk/media/aa1jtoxj/musik-saxofon-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1300.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Blæsere</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Blæsere</g:custom_label_2>
+      <g:custom_label_4>Ribe</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Musik og sang','Blæsere','Ribe']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710520</g:id>
+      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710802</g:id>
@@ -884,28 +862,6 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710520</g:id>
-      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
-      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1450.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710813</g:id>
@@ -1524,6 +1480,28 @@
       <g:internal_label>['Malekurser','Kreative kurser','Ribe']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710812</g:id>
+      <g:title><![CDATA[Spansk for begyndere]]></g:title>
+      <g:description><![CDATA[Lær spansk eller bliv bedre til det i trygge rammer. FOF Aftenskolen tilbyder sjov og varieret undervisning i spansk på flere niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/spansk?holdnr=2710812</g:link>
+      <g:image_link>https://www.fof.dk/media/q4ihv2bx/sprog-spansk-letoevede-vest-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1370.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Spansk</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sprog</g:custom_label_3>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710603</g:id>
       <g:title><![CDATA[Hensyntagende yoga - Birthe Gaj Nielsen]]></g:title>
       <g:description><![CDATA[Hensyntagende yoga for dig med særlige behov i Esbjerg, Bramming. Varde og på Fanø med fokus på ro, balance og kropsbevidsthed. Læs mere her.]]></g:description>
@@ -1920,28 +1898,6 @@
       <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Fanø','Varde']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710646</g:id>
-      <g:title><![CDATA[Bevægelse, balance og livsglæde - for seniorer]]></g:title>
-      <g:description><![CDATA[Træn din balance, styrke og bevægelighed med motion for seniorer hos FOF. Træn i trygge rammer med musik, varierede øvelser. Læs mere her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/bevaegelse-balance-og-livsglaede-for-seniorer?holdnr=2710646</g:link>
-      <g:image_link>https://www.fof.dk/media/fxpclrsn/yoga-fof-aftenskolen-09.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>588.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Varde</g:custom_label_4>
-      <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Varde','Borgens Hjerterum']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710406</g:id>
       <g:title><![CDATA[Ostekursus]]></g:title>
       <g:description><![CDATA[Lær at at forvandle frisk mælk til velsmagende ost.  Bliv klog på håndværket i køkkenet. Læs mere og tilmeld dig her.]]></g:description>
@@ -1962,6 +1918,28 @@
       <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Fanø','Madlavning og drikkevarer']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710544</g:id>
+      <g:title><![CDATA[Bevægelse, balance og livsglæde - for seniorer]]></g:title>
+      <g:description><![CDATA[Træn din balance, styrke og bevægelighed med motion for seniorer hos FOF. Træn i trygge rammer med musik, varierede øvelser. Læs mere her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/bevaegelse-balance-og-livsglaede-for-seniorer?holdnr=2710544</g:link>
+      <g:image_link>https://www.fof.dk/media/fxpclrsn/yoga-fof-aftenskolen-09.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>588.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
+      <g:internal_label>['Motion og sundhed','Varde','Borgens Hjerterum']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710423</g:id>

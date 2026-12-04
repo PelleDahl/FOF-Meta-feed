@@ -6,26 +6,26 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Randers-Favrskov-Mariagerfjord-Viborg</description>
 <language>da-DK</language>
 <item>
-      <g:id>RFMV-628809</g:id>
-      <g:title><![CDATA[Bornholmerkunstnerne]]></g:title>
-      <g:description><![CDATA[Tag med til et spændende foredrag med Anne Valbjørn Odgaard i Viborg, når hun tager os med på en vandretur gennem Sæbys gader og omegn. Foredrag den 2. september 2026 hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/bornholmerkunstnerne?holdnr=628809</g:link>
-      <g:image_link>https://www.fof.dk/media/s1adk54h/portraetfoto-anne-valbjoern-odgaard-web.jpg?width=1200</g:image_link>
+      <g:id>RFMV-621111</g:id>
+      <g:title><![CDATA[Færdselsrelateret førstehjælp]]></g:title>
+      <g:description><![CDATA[Tag dit førstehjælpsbevis på en dag med et 8-timers kursus hos FOF i Randers og Viborg. Et kursus i færdselsrelateret førstehjælp er obligatorisk, når du skal have kørekort.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/faerdselsrelateret-foerstehjaelp?holdnr=621111</g:link>
+      <g:image_link>https://www.fof.dk/media/5vvf254l/faerdselsrelateret-1-hjaelp.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>95.00 DKK</g:price>
+      <g:price>530.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Viborg</g:custom_label_4>
-      <g:start_date>2026-12-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Foredrag</g:custom_label_3>
-      <g:internal_label>['Foredrag','Viborg kurser','Viborg']</g:internal_label>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Førstehjælp</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Førstehjælp</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2026-12-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Randers</g:custom_label_3>
+      <g:internal_label>['Randers','Motion','førstehjælp','Viborg','1 dags kursus','Viborg kurser','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-628819</g:id>
@@ -382,6 +382,29 @@
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
       <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-718813</g:id>
+      <g:title><![CDATA[Groove dans]]></g:title>
+      <g:description><![CDATA[Få sved på panden og bevæg hele kroppen til skøn musik i Viborg. Alle kan være med på dette kursus i Groove - mænd og kvinder (fra 15 år og op), både erfarne og uerfarne indenfor dans. Dorte Brandt guider jer til fri dans ud fra nogle enkle trin.
+]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/groove-dans?holdnr=718813</g:link>
+      <g:image_link>https://www.fof.dk/media/pu4juwpw/groove-dans-hold-motion-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>910.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Viborg</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Viborg</g:custom_label_3>
+      <g:internal_label>['Viborg','Motion']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711839</g:id>
@@ -783,6 +806,28 @@
       <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
+      <g:id>RFMV-717010</g:id>
+      <g:title><![CDATA[Harmonika i Favrskov]]></g:title>
+      <g:description><![CDATA[Gå til harmonika hos Helle Asmild og lær at spille instrumentet. Tilmeld dig hos FOF i Favrskov.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/harmonika-i-favrskov?holdnr=717010</g:link>
+      <g:image_link>https://www.fof.dk/media/ljdl1ydu/harmonika-haand-spiller-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>995.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Hadsten</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Favrskov</g:custom_label_3>
+      <g:internal_label>['Favrskov','Hadsten']</g:internal_label>
+    </item>
+<item>
       <g:id>RFMV-711840</g:id>
       <g:title><![CDATA[Graviditetstræning]]></g:title>
       <g:description><![CDATA[På dette rolige graviditetshold i Randers får du styrketrænet kroppen på en skånsom måde. Du kan være med gennem hele graviditeten, og får hjælp til at tilpasse øvelserne til dine behov og din krops forandringer. ]]></g:description>
@@ -1095,28 +1140,6 @@
       <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-710635</g:id>
-      <g:title><![CDATA[Klaver eller guitar]]></g:title>
-      <g:description><![CDATA[Gå til klaver eller guitar hos musikunderviser Esther Olesen. Du lærer akkorder og at spille efter noder så du kan spille mange forskellige sange, fx akkompagnere til fællessang på dit arbejde eller i familien. FOF aftenskolen har hold i Randers, Spentrup og Hobro.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/klaver-eller-guitar?holdnr=710635</g:link>
-      <g:image_link>https://www.fof.dk/media/0bbbasnv/guitar-og-klaver.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>940.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Mariagerfjord</g:custom_label_3>
-      <g:internal_label>['Mariagerfjord','Randers','Randers NØ']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-710732</g:id>
       <g:title><![CDATA[Gymnastik og bevægelse for 60+]]></g:title>
       <g:description><![CDATA[Hos FOF i Randers kan seniorer 60+ gå til gymnastik og bevægelse. Vi træner kondition, udholdenhed og balance til god musik. ]]></g:description>
@@ -1137,6 +1160,28 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
       <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-710635</g:id>
+      <g:title><![CDATA[Klaver eller guitar]]></g:title>
+      <g:description><![CDATA[Gå til klaver eller guitar hos musikunderviser Esther Olesen. Du lærer akkorder og at spille efter noder så du kan spille mange forskellige sange, fx akkompagnere til fællessang på dit arbejde eller i familien. FOF aftenskolen har hold i Randers, Spentrup og Hobro.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/klaver-eller-guitar?holdnr=710635</g:link>
+      <g:image_link>https://www.fof.dk/media/0bbbasnv/guitar-og-klaver.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>940.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Mariagerfjord</g:custom_label_3>
+      <g:internal_label>['Mariagerfjord','Randers','Randers NØ']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710242</g:id>
@@ -1252,28 +1297,6 @@ På FOF aftenskolen i Randers og Viborg får du en tryg og motiverende undervisn
       <g:internal_label>['Motion','Favrskov','Hammel']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-710404</g:id>
-      <g:title><![CDATA[Engelsk let øvede]]></g:title>
-      <g:description><![CDATA[Til Ewas undervisning på FOF Aftenskolen i Randers kommer du til at opbygge dit ordforråd og blive bedre til at tale og forstå engelsk. Det er et rum, hvor du øver dig i det du allerede kan sammen med andre.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/engelsk?holdnr=710404</g:link>
-      <g:image_link>https://www.fof.dk/media/yesdpael/engelsk-ewa-skriver-paa-tavlen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1295.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Engelsk</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Randers C']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-715564</g:id>
       <g:title><![CDATA[Computerkursus]]></g:title>
       <g:description><![CDATA[Kom med på et gratis kursus og lær de vigtigste ting på din pc. FVU Digital er for dig der er usikker ved det digitale og gerne vil være mere selvkørende. Tilmeld dig hold hos FOF her.]]></g:description>
@@ -1294,6 +1317,28 @@ På FOF aftenskolen i Randers og Viborg får du en tryg og motiverende undervisn
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>FVU</g:custom_label_3>
       <g:internal_label>['FVU','Randers','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-710404</g:id>
+      <g:title><![CDATA[Engelsk let øvede]]></g:title>
+      <g:description><![CDATA[Til Ewas undervisning på FOF Aftenskolen i Randers kommer du til at opbygge dit ordforråd og blive bedre til at tale og forstå engelsk. Det er et rum, hvor du øver dig i det du allerede kan sammen med andre.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/engelsk?holdnr=710404</g:link>
+      <g:image_link>https://www.fof.dk/media/yesdpael/engelsk-ewa-skriver-paa-tavlen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1295.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Engelsk</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Randers</g:custom_label_3>
+      <g:internal_label>['Randers','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710402</g:id>
@@ -2563,6 +2608,28 @@ På FOF aftenskolen i Randers og Viborg får du en tryg og motiverende undervisn
       <g:internal_label>['1 dags kursus','Randers','Motion','kurser under 300kr','Weekend','Randers C']</g:internal_label>
     </item>
 <item>
+      <g:id>RFMV-716601</g:id>
+      <g:title><![CDATA[Figurtegning]]></g:title>
+      <g:description><![CDATA[3 timers tegne workshop, hvor du udforsker at tegne den menneskelige krop. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/figurtegning?holdnr=716601</g:link>
+      <g:image_link>https://www.fof.dk/media/m5rfpd04/figurtegning-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Randers C']</g:internal_label>
+    </item>
+<item>
       <g:id>RFMV-710564</g:id>
       <g:title><![CDATA[Introkursus i drejning]]></g:title>
       <g:description><![CDATA[Lav keramik i Randers, når det passer dig. Tag et opstartskursus hos FOF, og få adgang til det åbne keramikværksted alle ugens dage.]]></g:description>
@@ -2781,6 +2848,28 @@ På FOF aftenskolen i Randers og Viborg får du en tryg og motiverende undervisn
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Randers','1 dags kursus','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716602</g:id>
+      <g:title><![CDATA[Portrættegning]]></g:title>
+      <g:description><![CDATA[Lørdags workshop i Portræt tegning, kom til 3 timers tegne workshop hos FOF Randers]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/portraettegning?holdnr=716602</g:link>
+      <g:image_link>https://www.fof.dk/media/nz5nuz2z/portraettregning-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-718816</g:id>
@@ -3292,6 +3381,28 @@ Kurset er hos FOF i Randers]]></g:description>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>1 dags kursus</g:custom_label_3>
       <g:internal_label>['1 dags kursus','Nyhed','Weekend','Randers','Mindfulness / personlig udvikling','kurser 300-600 kr.','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716603</g:id>
+      <g:title><![CDATA[Lys og skygge tegning]]></g:title>
+      <g:description><![CDATA[Lær en klassisk tegne teknik  for at opnå kontraster i din tegning. 3 timers workshop på en lørdag formiddag hos FOF randers]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/lys-og-skygge-tegning?holdnr=716603</g:link>
+      <g:image_link>https://www.fof.dk/media/msfh5kta/lys-og-skyggetegning-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','1 dags kursus','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711610</g:id>
@@ -3932,6 +4043,28 @@ Kurset er hos FOF i Randers]]></g:description>
       <g:internal_label>['Weekend','Nyhed','1 dags kursus','Randers','Mindfulness / personlig udvikling','kurser under 300kr','Randers C']</g:internal_label>
     </item>
 <item>
+      <g:id>RFMV-716605</g:id>
+      <g:title><![CDATA[Botanisk tegning]]></g:title>
+      <g:description><![CDATA[Tegning af botanik på en kort lørdags workshop hos FOF Randers]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/botanisk-tegning?holdnr=716605</g:link>
+      <g:image_link>https://www.fof.dk/media/bvtmn5l3/botanisk-tegning-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Randers C']</g:internal_label>
+    </item>
+<item>
       <g:id>RFMV-710501</g:id>
       <g:title><![CDATA[Mosaik hækling]]></g:title>
       <g:description><![CDATA[Hos FOF kan du gå på mosaikhækle kursus i 4 uger i Mariagerfjord eller en lørdag i Randers. Du lærer teknikken og at læse og følge et mønsterdiagram.
@@ -4196,6 +4329,28 @@ Kom til Mariager og hør et spændene og inspirerende foredrag med Sisi at sea.]
       <g:start_date>2027-05-24T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Weekend</g:custom_label_3>
       <g:internal_label>['Weekend','Nyhed','1 dags kursus','Randers','Mindfulness / personlig udvikling','kurser under 300kr','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716607</g:id>
+      <g:title><![CDATA[Urban sketching]]></g:title>
+      <g:description><![CDATA[Brug en lørdag på at tegne et øjeblik i din by. Vi tegner skitser af mennesker, steder, situationer på en 3 timers lørdagsworkshop med kunstner Bojan Milic. Urban sketching i Randers.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/urban-sketching?holdnr=716607</g:link>
+      <g:image_link>https://www.fof.dk/media/bdcfv1i2/urban-sketch-umbraco.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-05-29T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711111</g:id>
