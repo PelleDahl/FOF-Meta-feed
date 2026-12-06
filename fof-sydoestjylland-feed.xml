@@ -6,28 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Sydøstjylland</description>
 <language>da-DK</language>
 <item>
-      <g:id>SOJ-269093</g:id>
-      <g:title><![CDATA[Restorativ Yoga med historiefortælling]]></g:title>
-      <g:description><![CDATA[Oplev Restorativ yoga i Vejle med dybe hvilende stillinger, afspænding og mental ro. En workshop med nærvær, fortælling og restitution for krop og sind.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/restorativ-yoga-med-historiefortaelling?holdnr=269093</g:link>
-      <g:image_link>https://www.fof.dk/media/g41j5mcp/restorativ-yoga-med-historiefortaelling.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>340.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2026-12-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Workshops','Nyhed','Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-266012</g:id>
       <g:title><![CDATA[Qigong for alle]]></g:title>
       <g:description><![CDATA[Qi Gong hos FOF i Skanderborg er en fantastisk bevægelsesform, der integrer krop. sind og åndedræt.  ]]></g:description>
@@ -845,27 +823,6 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270544</g:id>
-      <g:title><![CDATA[Porcelænsmaling - Hensyn]]></g:title>
-      <g:description><![CDATA[Lær porcelænsmaling og kreative maleteknikker i Horsens. Et inspirerende kursus med fokus på billedkunst, personlig stil og kreative udtryk.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/porcelaensmaling-hensyn?holdnr=270544</g:link>
-      <g:image_link>https://www.fof.dk/media/ivrkuc4e/porcelaensmaling.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1590.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274023</g:id>
       <g:title><![CDATA[Mindful Yoga og meditation]]></g:title>
       <g:description><![CDATA[Gå til mindful yoga i Skanderborg, Horsens og Daugård. Blid yoga med mindfulness, åndedræt og afspænding for mere ro, balance og velvære i hverdagen.]]></g:description>
@@ -907,6 +864,27 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sommer</g:custom_label_3>
       <g:internal_label>['Sommer','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270544</g:id>
+      <g:title><![CDATA[Porcelænsmaling - Hensyn]]></g:title>
+      <g:description><![CDATA[Lær porcelænsmaling og kreative maleteknikker i Horsens. Et inspirerende kursus med fokus på billedkunst, personlig stil og kreative udtryk.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/porcelaensmaling-hensyn?holdnr=270544</g:link>
+      <g:image_link>https://www.fof.dk/media/ivrkuc4e/porcelaensmaling.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1590.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270245</g:id>
@@ -1557,11 +1535,11 @@
       <g:internal_label>['Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274335</g:id>
-      <g:title><![CDATA[Italiensk Øvet til rutineret B2]]></g:title>
-      <g:description><![CDATA[For dig, der allerede behersker italiensk på et højt niveau og ønsker at styrke din kommunikation, udvide dit ordforråd og fordybe dig i italiensk kultur og samfund.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-oevet-til-rutineret-b2?holdnr=274335</g:link>
-      <g:image_link>https://www.fof.dk/media/5vofvlsd/italiensk-venedig-sprog-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:id>SOJ-274331</g:id>
+      <g:title><![CDATA[Italiensk Let øvet A2]]></g:title>
+      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=274331</g:link>
+      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1195.00 DKK</g:price>
@@ -1578,11 +1556,11 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274331</g:id>
-      <g:title><![CDATA[Italiensk Let øvet A2]]></g:title>
-      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=274331</g:link>
-      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
+      <g:id>SOJ-274335</g:id>
+      <g:title><![CDATA[Italiensk Øvet til rutineret B2]]></g:title>
+      <g:description><![CDATA[For dig, der allerede behersker italiensk på et højt niveau og ønsker at styrke din kommunikation, udvide dit ordforråd og fordybe dig i italiensk kultur og samfund.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-oevet-til-rutineret-b2?holdnr=274335</g:link>
+      <g:image_link>https://www.fof.dk/media/5vofvlsd/italiensk-venedig-sprog-fof-sydoestjylland.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1195.00 DKK</g:price>
@@ -2184,27 +2162,6 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274525</g:id>
-      <g:title><![CDATA[Smertefri bevægelse - Hensyn.]]></g:title>
-      <g:description><![CDATA[Skånsom træning i Vejle for dig med kroniske eller langvarige smerter. Få bedre bevægelighed, balance og større tryghed ved bevægelse.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/smertefri-bevaegelse?holdnr=274525</g:link>
-      <g:image_link>https://www.fof.dk/media/pkepcwbq/smertefri.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>840.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270314</g:id>
       <g:title><![CDATA[Fransk Let øvet A2]]></g:title>
       <g:description><![CDATA[Lær fransk på A2-niveau i Skanderborg. FOF tilbyder franskundervisning for voksne med fokus på samtale, ordforråd, udtale og praktisk sprogbrug i hverdagen og på rejser.]]></g:description>
@@ -2224,6 +2181,27 @@
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274525</g:id>
+      <g:title><![CDATA[Smertefri bevægelse - Hensyn.]]></g:title>
+      <g:description><![CDATA[Skånsom træning i Vejle for dig med kroniske eller langvarige smerter. Få bedre bevægelighed, balance og større tryghed ved bevægelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/smertefri-bevaegelse?holdnr=274525</g:link>
+      <g:image_link>https://www.fof.dk/media/pkepcwbq/smertefri.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>840.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270300</g:id>
@@ -3274,6 +3252,27 @@
       <g:internal_label>['Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-270715</g:id>
+      <g:title><![CDATA[Om at være pårørende til en syg ]]></g:title>
+      <g:description><![CDATA[Oplev Maria Månson i Horsens og hør om livet som pårørende til en syg. Et nærværende foredrag med afsæt i podcasten Din Hånd i Min om omsorg, egenomsorg og sygdom i familien.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/om-at-vaere-paaroerende-til-en-syg?holdnr=270715</g:link>
+      <g:image_link>https://www.fof.dk/media/uxxlbruf/maria-maanson-2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>100.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-03-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-274257</g:id>
       <g:title><![CDATA[Italienske bælgfrugter]]></g:title>
       <g:description><![CDATA[Lær at lave italiensk mad med linser, bønner og kikærter på et hyggeligt madkursus i Vejle. Få opskrifter og inspiration til grøn madlavning. Tilmeld dig!]]></g:description>
@@ -3294,27 +3293,6 @@
       <g:start_date>2027-03-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Workshops</g:custom_label_3>
       <g:internal_label>['Workshops','Gaveidéer','Vejle']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-270715</g:id>
-      <g:title><![CDATA[Om at være pårørende til en syg ]]></g:title>
-      <g:description><![CDATA[Oplev Maria Månson i Horsens og hør om livet som pårørende til en syg. Et nærværende foredrag med afsæt i podcasten Din Hånd i Min om omsorg, egenomsorg og sygdom i familien.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/om-at-vaere-paaroerende-til-en-syg?holdnr=270715</g:link>
-      <g:image_link>https://www.fof.dk/media/uxxlbruf/maria-maanson-2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>100.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-03-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-271701</g:id>
