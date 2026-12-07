@@ -1039,10 +1039,6 @@
     "ogImage": "https://www.fof.dk/media/lhgb0duw/fransk_artiskok_1_1200x1200-fof-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:10.501Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/fransk-konversation-niveau-b2": {
-    "ogImage": "https://www.fof.dk/media/xcahqgos/fransk-by-12_1200x1200-fof-aarhus.jpg?width=1200",
-    "fetchedAt": "2026-12-04T01:20:03.990Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/fransk-uge-a2-b1": {
     "ogImage": "https://www.fof.dk/media/pqwdighl/fransk-by-3_1200x1200-fof-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:22.627Z"
@@ -1775,6 +1771,10 @@
     "ogImage": "https://www.fof.dk/media/ywwdngek/orkest-1.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:51:40.574Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/operarejse-til-koeln": {
+    "ogImage": "https://www.fof.dk/media/udoe4cm4/operarejse-koeln-fof-arrhus-koeln-bro.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:47.686Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/oplev-havet-i-skumringen": {
     "ogImage": "https://www.fof.dk/media/xvbjcfb3/udesidning-fof-aarhus-anna-glavind-krediteres.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:16.524Z"
@@ -1863,9 +1863,13 @@
     "ogImage": "https://www.fof.dk/media/ch4bk3hp/pilates_1-1200x1200-komp-geo.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:51:39.778Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/plida-b1-forberedelseskursus-online": {
+  "https://www.fof.dk/aftenskolen/fof-aarhus/plida-b1-exam-preparation-course-online": {
     "ogImage": "https://www.fof.dk/media/44wodmpv/italiensk-plida-aarhus-fof-aftenskolen-3.jpg?width=1200",
-    "fetchedAt": "2026-12-04T13:55:51.589Z"
+    "fetchedAt": "2026-12-07T08:44:47.707Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/plida-b1-short-exam-preparation-course-online": {
+    "ogImage": "https://www.fof.dk/media/e43fxaqp/italiensk-plida-aarhus-fof-aftenskolen-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:47.713Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/polsk-2": {
     "ogImage": "https://www.fof.dk/media/pftdmhg2/polen-by_2_1200x1200-fof-aarhus.jpg?width=1200",
@@ -4327,6 +4331,10 @@
     "ogImage": "https://www.fof.dk/media/0x5f0vh0/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed-stock-1360275869.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:26.089Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/aqua-jogging-og-vandgymnastik": {
+    "ogImage": "https://www.fof.dk/media/vphhnjwv/svoemme-aqua-hensynstagende-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.856Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/aqua-mindfulness": {
     "ogImage": "https://www.fof.dk/media/pxkbm4wu/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed-stock-1230519961.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:38.389Z"
@@ -4335,9 +4343,21 @@
     "ogImage": "https://www.fof.dk/media/51lfnmjw/arabisk-levantisk-dialekt-slaegtsforskning-fofkn-aftenskolen-sprog.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.327Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/arabisk-levantisk-dialekt-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/roekj5zl/arabisk-fofkn-aftenskolen-sprog-stock-jordan.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.299Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/arabisk-levantisk-dialekt-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/vbddh13t/arabisk-fofkn-aftenskolen-sprog-integreret-levantinsk-266829.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.597Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/arabisk-standardarabisk-begyndere": {
     "ogImage": "https://www.fof.dk/media/zevbenr5/arabisk-fofkn-aftenskolen-sprog-stock-128228.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.714Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/arabisk-standardarabisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/mtcmhkab/arabisk-fofkn-aftenskolen-sprog-oman-nora-stock.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.202Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/argentinsk-tango": {
     "ogImage": "https://www.fof.dk/media/mvifz45n/argentinsk-tango-patrick-renault.jpg?width=1200",
@@ -4415,6 +4435,10 @@
     "ogImage": "https://www.fof.dk/media/b5aj1xhw/madlavning-boern-fofkn-aftenskolen-madlavning-ns-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:37.930Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/balance-og-holdning-styrketraening-for-seniorer-udendoers": {
+    "ogImage": "https://www.fof.dk/media/ww1dnjtc/hensyntagende-motion-fofkn-aftenskolen-motion-og-sundhed-ska-nsom-traening.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.102Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/balance-og-styrketraening-seniorer": {
     "ogImage": "https://www.fof.dk/media/niopo3ss/balance-styrketraening-seniorer-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:28.001Z"
@@ -4427,9 +4451,33 @@
     "ogImage": "https://www.fof.dk/media/51bppypw/20220226_084_fofkbh_ballet7-9aar_210941_mf-kopier.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:39.989Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ballet-med-styrke-og-fleksibilitetstraening-seniorer": {
+    "ogImage": "https://www.fof.dk/media/ttyf1ous/ballet-og-styrketraening-fofkn-aftenskolen-motion-og-sundhed-dans-km-dsc08909.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.563Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ballet-og-fleksibilitet-letoevede": {
+    "ogImage": "https://www.fof.dk/media/nifj0ddu/ballet-og-styrketraening-fofkn-aftenskolen-motion-og-sundhed-dans-km-dsc08812.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.511Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ballet-og-styrketraening": {
+    "ogImage": "https://www.fof.dk/media/14lpdbpp/ballet-fofkn-aftenskolen-motion-og-sundhed-stock1017878089.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.398Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ballet-og-styrketraening-oevede": {
+    "ogImage": "https://www.fof.dk/media/xlyeqhut/ballet-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.206Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/banderelateret-bag-om-historierne-fra-den-kriminelle-underverden": {
+    "ogImage": "https://www.fof.dk/media/eori5owh/banderelateret_carsten-og-kristoffer_foto-podimo1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.180Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bark-koret": {
     "ogImage": "https://www.fof.dk/media/lbibjdzx/bark-koret_farlight-visuals_lars-h-knudsen_kvadrat.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:04.106Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/barre-yoga": {
+    "ogImage": "https://www.fof.dk/media/d00amrx1/barre-yoga-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.254Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bas-oevede-og-viderekomne-intensivt-forloeb": {
     "ogImage": "https://www.fof.dk/media/v5uhgxkw/bas-fofkn-aftenskolen-musik-og-sang-1.jpg?width=1200",
@@ -4515,9 +4563,21 @@
     "ogImage": "https://www.fof.dk/media/wb1amy34/dsc_0850.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:14.607Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blaeser-teori-og-praktik": {
+    "ogImage": "https://www.fof.dk/media/keonfjpr/blaesere-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.851Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blender-3d-modellering-voksne-og-boern-fra-10-aar-vinterferie": {
     "ogImage": "https://www.fof.dk/media/jf3gonko/blender-fof-familie-fofkn-aftenskolen-it-og-foto.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:42.682Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blid-iyengar-yoga-og-aandedraet-sommer": {
+    "ogImage": "https://www.fof.dk/media/k14lwtfp/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-796025488.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.804Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blid-morgenyoga": {
+    "ogImage": "https://www.fof.dk/media/mbcdwizh/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-070jpg.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.576Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blid-yoga": {
     "ogImage": "https://www.fof.dk/media/olqeymy0/yoga-fof-aftenskolen-26.jpg?width=1200",
@@ -4543,6 +4603,10 @@
     "ogImage": "https://www.fof.dk/media/pzeeq4st/bliv-bevidst-om-dig-selv-fofkn-aftenskolen-foredrag-ns.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:57.708Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blixens-sanggruppe-for-kvinder": {
+    "ogImage": "https://www.fof.dk/media/dypi05dg/korsang-fofkn-aftenskolen-musik-og-sang-km-img-6251.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:04.127Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/blod-boedler-og-bordeller": {
     "ogImage": "https://www.fof.dk/media/yd5jakuq/blod-boedler-og-bordeller-fofkn-aftenskolen-ture2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:22.531Z"
@@ -4555,6 +4619,18 @@
     "ogImage": "https://www.fof.dk/media/33jhnjkv/blomsterhaven-private-have-fofkn-aftenskolen-ture-ns.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:29.786Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/body-sds-grundtraening": {
+    "ogImage": "https://www.fof.dk/media/lnajz0l0/ryg-nakke-fofkn-aftenskolen-motion-og-sundhed-istock-933345268.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.576Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bodymindness": {
+    "ogImage": "https://www.fof.dk/media/qv4bgder/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-713186644.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.464Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bodyrestart": {
+    "ogImage": "https://www.fof.dk/media/0udhgw1z/bodymind-fofkn-aftenskolen-motion-og-sundhed-stock-183265184-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.927Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/boernemotorik-og-tumlingeleg": {
     "ogImage": "https://www.fof.dk/media/mwtpa2lu/tumlingeleg-fofkn-aftenskolen-gravid-og-barsel-7.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:22.203Z"
@@ -4563,6 +4639,10 @@
     "ogImage": "https://www.fof.dk/media/teajaz0z/boersen_marianne-bentzen_04.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:52.051Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bogbinding": {
+    "ogImage": "https://www.fof.dk/media/ejjjtc0y/bogbinding-fofkn-aftenskolen-kreative-kurser-stock-4671707.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.721Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bollywood-dans": {
     "ogImage": "https://www.fof.dk/media/yxvirks4/bollywooddans-foto-fra-underviser-divya-chandran.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:36.617Z"
@@ -4570,6 +4650,26 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-begyndere": {
     "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.432Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.987Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-niveau-a1plus": {
+    "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.540Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.978Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.961Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brasiliansk-portugisisk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/cecnuydn/portugisisk-brasiliansk-fofkn-aftenskolen-sprog-stock-11037676.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.154Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/breathwork": {
     "ogImage": "https://www.fof.dk/media/ay2h5uw4/bodymind-meditation-fofkn-aftenskolen-motion-og-sundhed-stock-234410752-1.jpg?width=1200",
@@ -4583,6 +4683,14 @@
     "ogImage": "https://www.fof.dk/media/winf3pcl/spil-bridge-hos-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:56.315Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bridge-letoevede": {
+    "ogImage": "https://www.fof.dk/media/jmfo30m5/bridge-fofkn-aftenskolen-kultur-og-samfund-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:55.414Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bridge-oevede": {
+    "ogImage": "https://www.fof.dk/media/uatpsjib/bridge-aktiv-fritid-levering-blakset-051115-8583.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:55.503Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/broderi-begynd-at-brodere-frit": {
     "ogImage": "https://www.fof.dk/media/dmoph3ix/broderi-fofkn-aftenskolen-kreative-kurser-bettina-popp-madsen-ns-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:37.933Z"
@@ -4594,6 +4702,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brug-hjernen-optimalt": {
     "ogImage": "https://www.fof.dk/media/f1chsrmx/brug-hjernen-optimalt-fofkn-aftenskolen-foredrag.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:18.343Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/brugsklaver-og-akkompagnement": {
+    "ogImage": "https://www.fof.dk/media/fynlom0m/25.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.044Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bukethaven-paa-alle-aarstider": {
     "ogImage": "https://www.fof.dk/media/2u0lss31/bukethaven-foto.jpg?width=1200",
@@ -4647,6 +4759,10 @@
     "ogImage": "https://www.fof.dk/media/3ecfhw3q/christianshavn-kanal-pexels.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:25.467Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/cirkeltraening-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/uxip1rm5/frb-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-sv-33.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.357Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/classic-singing": {
     "ogImage": "https://www.fof.dk/media/5txbt04s/leila-sherzai-fofkn-aftenskolen-musik-og-sang-2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:46.037Z"
@@ -4675,6 +4791,10 @@
     "ogImage": "https://www.fof.dk/media/ibob35y3/moderne-dans-fofkn-aftenskolen-motion-og-sundhed-stock-815129782.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:19.352Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/crazy-ladies-dansehold-for-oevede": {
+    "ogImage": "https://www.fof.dk/media/kxdfo5xq/sidse-koppel-crazy-ladies-dansehold-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:12.507Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/creative-writing-1": {
     "ogImage": "https://www.fof.dk/media/trhpedca/skrivekursus-creative-writing-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:25.646Z"
@@ -4686,6 +4806,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/croquismodellering": {
     "ogImage": "https://www.fof.dk/media/yioii2da/keramik-fofkn-aftenskolen-kreative-kurser-stock-4.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:49.669Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/crossdance": {
+    "ogImage": "https://www.fof.dk/media/z20d0gwu/dans-dig-slank-fofkn-aftenskolen-dansemotion-km-dsc06914.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.231Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/crossdance-soft": {
+    "ogImage": "https://www.fof.dk/media/jmek4rbb/seniorbevaegelse-og-dans-fofkn-aftenskolen-motion-og-sundhed-km-dsc04478.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:21.171Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/cyanotypi-1-grafisk-workshop": {
     "ogImage": "https://www.fof.dk/media/el5lsu34/foto-cyanotype-heidi-borg-fofkn-aftenskolen-it-og-foto.jpg?width=1200",
@@ -4699,9 +4827,17 @@
     "ogImage": "https://www.fof.dk/media/x5dltiu5/filosofi-hos-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-04T23:25:28.448Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dance-fit": {
+    "ogImage": "https://www.fof.dk/media/3byl5jmn/dans-dig-slank-fofkn-aftenskolen-dansemotion-km-dsc06740.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.777Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/danmarks-historie-i-kvindeperspektiv": {
     "ogImage": "https://www.fof.dk/media/glvdjdts/king_christian_i_of_denmark_and_queen_dorothea2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:16.211Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dans-dig-glad": {
+    "ogImage": "https://www.fof.dk/media/0hspa2wm/emilie-milling-dans-fofkn-aftenskolen-motion-og-sundhed_2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.380Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/de-ydmyge-steder": {
     "ogImage": "https://www.fof.dk/media/4sjhmnqq/de-ydmyge-steder-fofkn-aftenskolen-ture-ns.jpg?width=1200",
@@ -4726,6 +4862,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/den-vilde-have-naturhaven": {
     "ogImage": "https://www.fof.dk/media/zl5f3zhf/smukt-staudebed-fofkn-aftenskolen-udeliv-1.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:57.571Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dennis-noermark-harare-naar-gode-mennesker-handler-ondt": {
+    "ogImage": "https://www.fof.dk/media/lznh4vam/dennis-noermark-hero.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.201Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/der-er-ingen-grund-til-at-vaere-glad": {
     "ogImage": "https://www.fof.dk/media/510fgmmb/mette-rud3.jpg?width=1200",
@@ -4795,6 +4935,10 @@
     "ogImage": "https://www.fof.dk/media/fsekd2uo/vietnamesisk-madlavning-stock-fof.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:47.047Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/diabetes-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/1xxpngo4/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-forebyggelse-og-traening-23.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.590Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/digitalkamera-med-og-uden-spejl": {
     "ogImage": "https://www.fof.dk/media/luifhun0/foto-fofkn-aftenskolen-stock-365274140.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:49.224Z"
@@ -4802,6 +4946,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/din-historie-skriv-paa-dine-erindringer": {
     "ogImage": "https://www.fof.dk/media/gurotsyw/skrivekurser-fofkn-aftenskolen-kultur-og-samfund-stock-261510.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.003Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/disco-motion": {
+    "ogImage": "https://www.fof.dk/media/g2jc5tpj/dans-fofkn-aftenskolen-motion-og-sundhed-stock-372560536.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.136Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dissonans-koret-paa-riget": {
     "ogImage": "https://www.fof.dk/media/brqnzwy2/dissonans-koret-paa-riget.jpg?width=1200",
@@ -4814,6 +4962,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dit-livs-historier-kom-i-gang-paa-en-weekend": {
     "ogImage": "https://www.fof.dk/media/ajgjvpc5/helle-smedegaard-skrivekursus-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:42.487Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dit-livs-historier-skrivegruppen": {
+    "ogImage": "https://www.fof.dk/media/x3xfqx2g/kirk-cameron-mi-9juwek3i-unsplash.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.751Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dit-selvhelbredende-sind": {
+    "ogImage": "https://www.fof.dk/media/kutnc1pf/mette-louse-holland.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.261Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ditte-hansen-om-selvkritik-fejl-og-kaerlighed": {
     "ogImage": "https://www.fof.dk/media/k5xhu4u0/ditte-hansen-fotograf-petra-kleis-skal-krediteres-ved-brug.jpg?width=1200",
@@ -4830,6 +4986,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/drama-og-improvisation-for-begyndere-og-let-oevede": {
     "ogImage": "https://www.fof.dk/media/vwala1dx/impro-drama-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:41.021Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/drama-og-improvisation-for-oevede": {
+    "ogImage": "https://www.fof.dk/media/14en1vb3/skuespil-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:21.778Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dramakursus-for-boern-9-12-aar": {
+    "ogImage": "https://www.fof.dk/media/1l5bdnc0/drama-fofkn-aftenskolen-boern-og-unge-stock-916523528.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.196Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/dramakursus-for-unge-13-16-aar": {
     "ogImage": "https://www.fof.dk/media/hd1mwlyl/drama-fofkn-aftenskolen-boern-og-unge-stock-511810363.jpg?width=1200",
@@ -4915,9 +5079,17 @@
     "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:47.512Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.817Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-a2-plus": {
     "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:48.696Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.492Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b1-b2-intensivt-kursus": {
     "ogImage": "https://www.fof.dk/media/o4sphfjl/engelsk-fofkn-aftenskolen-sprog-stock-442234.jpg?width=1200",
@@ -4926,6 +5098,22 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b1-b2-job-og-studie": {
     "ogImage": "https://www.fof.dk/media/2viov55e/engelsk-fofkn-aftenskolen-sprog-stock-1496501956688-b2b505df8c6d.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:47.295Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.158Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b1plus-konversation": {
+    "ogImage": "https://www.fof.dk/media/4dfnt12b/engelsk-fofkn-aftenskolen-sprog-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.565Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.559Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-niveau-b2-plus": {
+    "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.902Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/engelsk-utraditionel-konversation": {
     "ogImage": "https://www.fof.dk/media/rifm0pks/engelsk-fofkn-aftenskolen-sprog-big-ben-stock-89432.jpg?width=1200",
@@ -4938,6 +5126,26 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-begyndere": {
     "ogImage": "https://www.fof.dk/media/0hwhnbbk/portugisisk-fofkn-aftenskolen-sprog-stock-661151.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.092Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/0hwhnbbk/portugisisk-fofkn-aftenskolen-sprog-stock-661151.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.313Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/0hwhnbbk/portugisisk-fofkn-aftenskolen-sprog-stock-661151.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.389Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/0hwhnbbk/portugisisk-fofkn-aftenskolen-sprog-stock-661151.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.333Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/0hwhnbbk/portugisisk-fofkn-aftenskolen-sprog-stock-661151.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.280Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/europaeisk-portugisisk-niveau-c1": {
+    "ogImage": "https://www.fof.dk/media/bwap1551/portugisisk-fofkn-aftenskolen-sprog-stock-436796.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.937Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/evaloa-schou-traumer-kroppen-husker-det-sindet-har-glemt": {
     "ogImage": "https://www.fof.dk/media/kqdfyzy5/evaloa-schou.jpg?width=1200",
@@ -4970,6 +5178,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/faelles-boern-to-hjem": {
     "ogImage": "https://www.fof.dk/media/3ktlgdqx/tina-faurholdt2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:23.209Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/faellessang": {
+    "ogImage": "https://www.fof.dk/media/p0dccben/faellessang-november-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.053Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/faellessang-for-herrestemmer": {
     "ogImage": "https://www.fof.dk/media/zwnbqj55/faellessang-for-herrestemmer-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
@@ -5015,6 +5227,18 @@
     "ogImage": "https://www.fof.dk/media/i3sarta0/finsk-fofkn-aftenskolen-sprog-stock-gbe78a9bfa-1280-nature.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:41.327Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/finsk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/ojxbb3c1/finsk-fofkn-aftenskolen-sprog-stock-1086938606-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.336Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/finsk-niveau-a2plus": {
+    "ogImage": "https://www.fof.dk/media/nzbhza3w/finsk-sprogkursus-finland-fof.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.061Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/flad-mave": {
+    "ogImage": "https://www.fof.dk/media/2wyeudc3/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-061.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.270Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/floedebollekursus-hjemmelavet-luksus": {
     "ogImage": "https://www.fof.dk/media/t2ghstft/floedeboller-fofkn-aftenskolen-madlavning.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:27.696Z"
@@ -5046,6 +5270,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/forberedt-paa-foedslen-med-afsaet-i-kroppen-workshop-med-partner": {
     "ogImage": "https://www.fof.dk/media/gljjt1q4/foedselsforberedelse-fofkn-aftenskolen-gravid-og-barsel-stock-1.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:17.114Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/forebyg-faldskader-med-salsamotion-for-seniorer": {
+    "ogImage": "https://www.fof.dk/media/f33fzxcw/dans-i-dansekapellet-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:04.526Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/forfattervaerksted": {
     "ogImage": "https://www.fof.dk/media/itbpcuk5/skrivekurser-fofkn-aftenskolen-kultur-og-samfund-stock-183304802.jpg?width=1200",
@@ -5147,9 +5375,53 @@
     "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:39.197Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.931Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-a2": {
     "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:44.650Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:52.900Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.734Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-b1-b2-kultur-og-litteratur": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.519Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.038Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.705Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-b2-plus": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.864Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-c1": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.176Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-c1-c2": {
+    "ogImage": "https://www.fof.dk/media/nylchjvs/fransk-fofkn-aftenskolen-sprog-niveau-c1-c2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.184Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-c1-plus": {
+    "ogImage": "https://www.fof.dk/media/g4zhhur4/fransk-fofkn-aftenskolen-sprog-stock-75110.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.439Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fransk-niveau-c2": {
+    "ogImage": "https://www.fof.dk/media/xbtb3wh5/fransk-fofkn-aftenskolen-sprog-stock-346731.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.751Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/franske-kvindelige-kunstnere-paa-rejse-moedet-med-fjerne-lande": {
     "ogImage": "https://www.fof.dk/media/jvdcf5l0/cousturier_-_la_for%C3%AAt_du_haut-niger-_1923_-page_75_crop.jpg?width=1200",
@@ -5167,6 +5439,10 @@
     "ogImage": "https://www.fof.dk/media/psrd24bq/riddersalen-paa-frederiksborg-foto-anders-sune-berg-for-frederiksborg.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:18.536Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/frej-prahl-parterapi-live": {
+    "ogImage": "https://www.fof.dk/media/p0kplrvl/9601927a-fff4-4fac-901b-06e5e15bf5fb2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:21.643Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/frem-med-sjoveren-en-bramfri-byvandring": {
     "ogImage": "https://www.fof.dk/media/hxqh4vax/01-dorte-persson-frem-med-sjoveren-fofkn-aftenskolen-ture.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:56.103Z"
@@ -5174,6 +5450,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/friluftsliv": {
     "ogImage": "https://www.fof.dk/media/guyicls3/leslie-cross-i-tgopaq-1a-unsplash1.jpg?width=1200",
     "fetchedAt": "2026-12-04T23:25:28.340Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/frisk-motion": {
+    "ogImage": "https://www.fof.dk/media/2wyeudc3/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-061.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.868Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fugletur-i-botanisk-have": {
     "ogImage": "https://www.fof.dk/media/yf3fm51y/fugleture-fof-kn-roerhoene.jpg?width=1200",
@@ -5183,6 +5463,10 @@
     "ogImage": "https://www.fof.dk/media/3aslyvwg/fugleture-fof-kn-groenirisk.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:27.993Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/full-body-workout-in-english": {
+    "ogImage": "https://www.fof.dk/media/2wyeudc3/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-061.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.080Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/funktionel-hjernetraening-workshop": {
     "ogImage": "https://www.fof.dk/media/au5nzmaq/hjernetraening-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:56.190Z"
@@ -5190,6 +5474,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/funktionel-traening": {
     "ogImage": "https://www.fof.dk/media/yd5je2fu/motion-funktionel-traening-fofkn-aftenskolen-motion-og-sundhed-stock-164474051.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:40.015Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fusion-pilates-effektiv-traening": {
+    "ogImage": "https://www.fof.dk/media/2oxdgahz/pilates-fofkn-aftenskolen-motion-og-sundhed-motion-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.960Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fyldte-chokolader": {
     "ogImage": "https://www.fof.dk/media/efoe34in/chokolade-konfekt-fofkn-aftenskolen-madlavning-stock-123360676.jpg?width=1200",
@@ -5210,6 +5498,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fyldte-chokolader-voksne-og-boern-fra-8-aar": {
     "ogImage": "https://www.fof.dk/media/mcnfraik/fyldte-chokolader-konfekt-fofkn-aftenskolen-madlavning.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:17.744Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/fysisk-traening-til-diabetespatienter": {
+    "ogImage": "https://www.fof.dk/media/oqdblg4v/hensyntagende-fofkn-aftenskolen-motion-og-sundhed-stock-510610544.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.997Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/gaa-og-skriv-paa-det-magiske-sommersolhverv-i-jaegersborg-dyrehave": {
     "ogImage": "https://www.fof.dk/media/wmgmdptn/praesteslette-dyrehaven-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
@@ -5238,6 +5530,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/genstandstegning": {
     "ogImage": "https://www.fof.dk/media/axrapfyf/genstandstegning.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:29.085Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/gentle-vinyasa": {
+    "ogImage": "https://www.fof.dk/media/xuwbcnba/yoga-fofkn-aftenskolen-motion-og-sundhed-hanne-fuglbjerg-6807-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.056Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/giv-tid-2-kunstvaerker-60-minutter": {
     "ogImage": "https://www.fof.dk/media/1kzpz5cn/glyptoteket-stock.jpg?width=1200",
@@ -5275,6 +5571,10 @@
     "ogImage": "https://www.fof.dk/media/nlxdkvdf/gotved-qigong-fofkn-aftenskolen-motion-og-sundhed-ns-ullamai.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:58.937Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/gotved-yoga": {
+    "ogImage": "https://www.fof.dk/media/b4balxzw/gotved-yoga-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.424Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/gotvedgymnastik": {
     "ogImage": "https://www.fof.dk/media/4rne1fbb/godtvedgymnastik-fofkn-aftenskolen-motion-og-sundhed-stock-513947982.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:42.403Z"
@@ -5282,6 +5582,26 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-begyndere": {
     "ogImage": "https://www.fof.dk/media/3njhnwxv/graesk-fofkn-aftenskolen-sprog-stock-367395.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.379Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/nx5jevmb/graesk-fofkn-aftenskolen-sprog-stock-407026.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:08.936Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/i01f5r04/graesk-fofkn-aftenskolen-sprog-stock-349907.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.241Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/0q1e0opn/graesk-fofkn-aftenskolen-sprog-stock-356683.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.078Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/tewau1el/graesk-fofkn-aftenskolen-sprog-stock-345722.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:09.451Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graesk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/wo3j1qme/graesk-fofkn-aftenskolen-sprog-stock-36213.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.735Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graviditetstraening-paa-reformer": {
     "ogImage": "https://www.fof.dk/media/jtopoyzb/yoga-og-pilates-fofkn-aftenskolen-gravid-og-barsel-stock-424903810.jpg?width=1200",
@@ -5291,9 +5611,21 @@
     "ogImage": "https://www.fof.dk/media/b4nfdrey/yoga-for-gravide-fofkn-aftenskolen-gravid-og-barsel-km-dsc09255.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:37.053Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/groove": {
+    "ogImage": "https://www.fof.dk/media/k2ffeln0/groove-kun-til-groove-hold-fofkn-aftenskolen-motion-og-sundhed-tilladelse-jeanette-sandberg-andersen.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.953Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/groove-fit": {
+    "ogImage": "https://www.fof.dk/media/k2ffeln0/groove-kun-til-groove-hold-fofkn-aftenskolen-motion-og-sundhed-tilladelse-jeanette-sandberg-andersen.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.519Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/grundtvigskirken": {
     "ogImage": "https://www.fof.dk/media/pvedytlx/grundtvigkirken-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:48.982Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/guidede-gallerivandringer": {
+    "ogImage": "https://www.fof.dk/media/zujp5kpi/guidede-gallerivandringer-fotokredit-nammagorium.jpeg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.938Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/guitar": {
     "ogImage": "https://www.fof.dk/media/xodgwjqb/akustisk-guitar-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
@@ -5306,6 +5638,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/guitar-og-musikteori": {
     "ogImage": "https://www.fof.dk/media/pvmjofd4/guitar-fofkn-aftenskolen-musik-og-sang-stock-1011588985.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:48.871Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/guitar-og-sang": {
+    "ogImage": "https://www.fof.dk/media/ti3nckjd/guitar-fofkn-aftenskolen-musik-og-sang-stock-342335024.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.278Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/guitar-voksne-og-boern-fra-6-aar": {
     "ogImage": "https://www.fof.dk/media/3qjhdtpv/guitar-fofkn-aftenskolen-familie-stock-243988525.jpg?width=1200",
@@ -5359,6 +5695,10 @@
     "ogImage": "https://www.fof.dk/media/reqja30v/harmonika-fofkn-aftenskolen-musik-og-sang-1-ns.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:50.977Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-flow": {
+    "ogImage": "https://www.fof.dk/media/cl4bxfd4/yoga-fof-aftenskolen-16.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.996Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-og-yin-yoga": {
     "ogImage": "https://www.fof.dk/media/p0qppv2h/blid-yoga-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:27.340Z"
@@ -5378,6 +5718,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-in-english": {
     "ogImage": "https://www.fof.dk/media/ychphzuh/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-085.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:41.224Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-og-meditation": {
+    "ogImage": "https://www.fof.dk/media/5b3pkrbs/yoga-og-meditation-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.375Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-og-yoga-nidra": {
     "ogImage": "https://www.fof.dk/media/wyrczaza/yoga-fofkn-aftenskolen-motion-og-sundhed-ns-3.jpg?width=1200",
@@ -5403,6 +5747,14 @@
     "ogImage": "https://www.fof.dk/media/sijm2jya/hebrarisk-fofkn-aftenskolen-sprog-stock-103200.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.702Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hebraisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/g4njyym2/hebraisk-undervisning.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.009Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hebraisk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/g4njyym2/hebraisk-undervisning.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.718Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-aqua-jogging-og-vandgymnastik": {
     "ogImage": "https://www.fof.dk/media/vphhnjwv/svoemme-aqua-hensynstagende-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-06T22:51:23.587Z"
@@ -5419,13 +5771,33 @@
     "ogImage": "https://www.fof.dk/media/5urfp1lr/yoga-hensyntagende-blid-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:40.551Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-blid-yoga-seniorer": {
+    "ogImage": "https://www.fof.dk/media/rsdcw4rj/bodymind-fofkn-aftenskolen-motion-og-sundhed-stock-690716868.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.392Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-fysio-pilates": {
+    "ogImage": "https://www.fof.dk/media/bbdgk4oy/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-618252980.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.662Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-hatha-yoga": {
     "ogImage": "https://www.fof.dk/media/wjfm1zc1/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-512203090.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:40.051Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-hatha-yoga-for-en-bedre-ryg": {
+    "ogImage": "https://www.fof.dk/media/iv3khw3i/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-076.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.030Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-motion-i-vand": {
     "ogImage": "https://www.fof.dk/media/i3cb1o2j/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed-stock-509106582.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:37.273Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-pilates": {
+    "ogImage": "https://www.fof.dk/media/3ndlf1aw/pilates-fofkn-aftenskolen-motion-og-sundhed-mf-44.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:04.190Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-traening-foedder-ben-kredsloeb": {
+    "ogImage": "https://www.fof.dk/media/a2gjrvci/foedder-ben-kredsloeb-fofkn-aftenskolen-motion-og-sundhed-stock.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:14.695Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-traening-i-vand-ca-26-grader": {
     "ogImage": "https://www.fof.dk/media/0x5f0vh0/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed-stock-1360275869.jpg?width=1200",
@@ -5435,6 +5807,10 @@
     "ogImage": "https://www.fof.dk/media/53whitep/hensyntagende-motion-fofkn-aftenskolen-motion-og-sundhed-stock28934076.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:37.061Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-traening-rygnakkeskuldre": {
+    "ogImage": "https://www.fof.dk/media/es3dxuv1/hensynstagende-nakke-skulder-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.528Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-traening-slidgigt": {
     "ogImage": "https://www.fof.dk/media/awdlhinq/hensyntagende-fofkn-aftenskolen-motion-og-sundhed-stock-452796736.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:39.926Z"
@@ -5443,9 +5819,17 @@
     "ogImage": "https://www.fof.dk/media/wjfm1zc1/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-512203090.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:40.111Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hensyntagende-yoga-for-en-bedre-ryg": {
+    "ogImage": "https://www.fof.dk/media/crugngdc/yoga-ryg-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.080Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/here-comes-the-sun-sommerkor": {
     "ogImage": "https://www.fof.dk/media/50bj2iqq/here-comes-the-sun-sommerkor-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:06.150Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/highlights-paa-museer": {
+    "ogImage": "https://www.fof.dk/media/fjudmvuz/highlights-paa-museer.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.085Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hilleroed-brass-band": {
     "ogImage": "https://www.fof.dk/media/yfebf5ox/hilleroed-brassband-fofkn-aftenskolen-musik-og-sang-ns.jpg?width=1200",
@@ -5454,6 +5838,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hindi-begyndere": {
     "ogImage": "https://www.fof.dk/media/5lxbvqhd/hindi-fofkn-aftenskolen-sprog-stock-392709.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.460Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hiphop-og-kreativ-dans-boern": {
+    "ogImage": "https://www.fof.dk/media/z3snftxk/dans-og-hip-hop-fofkn-aftenskolen-boern-og-unge-stock.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.797Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/historien-bid-for-bid-cafe-nordoe-paa-spidsen": {
     "ogImage": "https://www.fof.dk/media/m2qdgmx0/credit-marianne-bentzen.jpg?width=1200",
@@ -5479,6 +5867,10 @@
     "ogImage": "https://www.fof.dk/media/04jp12cw/raadvad-vandrehjem_krediteres-marianne-bentzen.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:04.181Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hjerte-og-diabetestraening-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/3s0nygj5/hensyntagende-traening-i-maskiner-fofkn-aftenskolen-motion-og-sundhed-km-sundhedscenter-5.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.099Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hjertetraening": {
     "ogImage": "https://www.fof.dk/media/otuhefsg/ska-nsom-motion-fofkn-aftenskolen-motion-og-sundhed-ns-5.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:21.296Z"
@@ -5490,6 +5882,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hofteknae-gentofte-kommune": {
     "ogImage": "https://www.fof.dk/media/21qfnkke/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-forebyggelse-og-traening-28.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.749Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hofteknaeankel-koebenhavns-kommune-amager": {
+    "ogImage": "https://www.fof.dk/media/33zombhd/hensyntagende-traening-i-maskiner-fofkn-aftenskolen-motion-og-sundhed-km-sundhedscenter-4.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.037Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hold-dig-i-form-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/b5fjorm3/frb-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-sv-5.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.946Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hold-dig-skarp-tips-til-hjernen-i-en-moden-alder": {
     "ogImage": "https://www.fof.dk/media/kixct4yh/stock-hold-hjernen-skarp.jpg?width=1200",
@@ -5523,6 +5923,10 @@
     "ogImage": "https://www.fof.dk/media/bngevzsw/dorthe-carlsen-og-frederik-walther-loeth-christensen.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:54.190Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/i-form-med-naturen": {
+    "ogImage": "https://www.fof.dk/media/i1ydjygl/traening-i-naturen-fofkn-aftenskolen-motion-og-sundhed-stock-13577971.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.985Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/i-oellets-fodspor": {
     "ogImage": "https://www.fof.dk/media/enpkia3w/i-oellets-fodspor-fofkn-aftenskolen-ture-ns.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:25.035Z"
@@ -5534,6 +5938,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/improvisation-og-teatersport": {
     "ogImage": "https://www.fof.dk/media/y3abk1lm/drama-og-impro-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:41.025Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/improvisation-paaskeworkshop": {
+    "ogImage": "https://www.fof.dk/media/zmkcaihx/valerie-titova-rjlkqw-goxk-unsplash.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:21.497Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/imran-rashid-sanseloes-om-ai-og-kampen-for-det-frie-sind": {
     "ogImage": "https://www.fof.dk/media/gs3d40tj/imran-rashid.jpg?width=1200",
@@ -5587,6 +5995,10 @@
     "ogImage": "https://www.fof.dk/media/x5nnaqgr/italiensk-fofkn-aftenskolen-sprog-stock-193746.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:42.520Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/zpbjv51t/italiensk-fofkn-aftenskolen-sprog-stock-2178.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.285Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a1-intensivkursus": {
     "ogImage": "https://www.fof.dk/media/sqafs222/italiensk-fofkn-aftenskolen-sprog-stock-149032.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:57.904Z"
@@ -5594,6 +6006,42 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a1-lynkursus": {
     "ogImage": "https://www.fof.dk/media/0urb1uq4/italiensk-fofkn-aftenskolen-sprog-stock-353056.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:29.627Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/bf1g5zx2/italiensk-fofkn-aftenskolen-sprog-stock-405374.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.876Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/wgfbby0j/italiensk-fofkn-aftenskolen-sprog-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.783Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/mbif01dd/italiensk-kursus-fofkn-aftenskolen-sprog-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.670Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/x2ibtper/italiensk-kursusfofkn-aftenskolen-sprog-4.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.111Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/zbvorcul/italiensk-kursus-fofkn-aftenskolen-sprog-5.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:04.345Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/311loag2/italiensk-kursus-fofkn-aftenskolen-7.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.946Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-b2-plus": {
+    "ogImage": "https://www.fof.dk/media/vowkhv04/italiensk-kursusfofkn-aftenskolen-sprog-8.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.829Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/italiensk-niveau-c2": {
+    "ogImage": "https://www.fof.dk/media/qqupkej0/italiensk-kursusfofkn-aftenskolen-sprog-10.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.948Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/iyengar-yoga": {
+    "ogImage": "https://www.fof.dk/media/xuwbcnba/yoga-fofkn-aftenskolen-motion-og-sundhed-hanne-fuglbjerg-6807-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.443Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/iyengar-yoga-softblid": {
     "ogImage": "https://www.fof.dk/media/xwyjkeax/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-038.jpg?width=1200",
@@ -5627,9 +6075,37 @@
     "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:44.450Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-a1-funktionelt-japansk": {
+    "ogImage": "https://www.fof.dk/media/1danommf/japansk-fofkn-aftenskolen-sprog-stock-250740.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.600Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.550Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.678Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.717Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.783Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/japansk-niveau-b2plus": {
+    "ogImage": "https://www.fof.dk/media/bjclz51o/japansk-fofkn-aftenskolen-sprog-stock-377461.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.842Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/jazz-guitar": {
     "ogImage": "https://www.fof.dk/media/qmybvxit/guitar-fofkn-aftenskolen-musik-og-sang-stock-740713372.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:48.853Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/jazz-og-blues-klaver": {
+    "ogImage": "https://www.fof.dk/media/2ndeqiwo/klaver-og-keyboard-fofkn-aftenskolen-musik-og-sang-km-img-2294.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.561Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/jazz-og-latin": {
     "ogImage": "https://www.fof.dk/media/mkypqrd2/jazz-latin-dans-fofkn-aftenskolen-motion-og-sundhed-ns-pia-ditlevsen-jazz-latin-3.jpg?width=1200",
@@ -5715,6 +6191,10 @@
     "ogImage": "https://www.fof.dk/media/pa1fir1y/keramik-fofkn-aftenskolen-kreative-kurser-stock-11.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:38.243Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/keyboard-i-laboratorium": {
+    "ogImage": "https://www.fof.dk/media/iq0dx1mi/klaver-og-keyboard-fofkn-aftenskolen-musik-og-sang-km-dsc07669.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.227Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kickstart-din-roman": {
     "ogImage": "https://www.fof.dk/media/rd1pmeae/skrivekurser-fofkn-aftenskolen-kultur-og-samfund-stock-412045738.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:12.429Z"
@@ -5726,6 +6206,22 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kinesisk-begyndere": {
     "ogImage": "https://www.fof.dk/media/y3oitiq0/kinesisk-fofkn-aftenskolen-sprog-stock-489635.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.416Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kinesisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/pt0h0dgd/kinesisk-fofkn-aftenskolen-sprog-stock-19872.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.315Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kinesisk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/s4qbuzkx/kinesisk-fofkn-aftenskolen-sprog-stock-100455.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.210Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kinesisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/ik2ac2od/kinesisk-fofkn-aftenskolen-sprog-stock-423362-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.846Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kinesisk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/2qvo10pb/kinesisk-fofkn-aftenskolen-sprog-stock-469985.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.955Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/klarinet": {
     "ogImage": "https://www.fof.dk/media/dnxlfjlv/klarinet-fofkn-aftenskolen-musik-og-sang-stock-641694175.jpg?width=1200",
@@ -5779,6 +6275,10 @@
     "ogImage": "https://www.fof.dk/media/0t1n1ouw/den-spiselige-have-fofkn-aftenskolen-udeliv-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.509Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kolhjerte-koebenhavns-kommune": {
+    "ogImage": "https://www.fof.dk/media/3cqf54d0/hensyntagende-traening-i-maskiner-fofkn-aftenskolen-motion-og-sundhed-km-sundhedscenter-14.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.083Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kom-i-gang-med-at-bruge-foedderne-workshop": {
     "ogImage": "https://www.fof.dk/media/3gkpvlxh/brug-foedderne-workshop-fofkn-aftenskolen-motion-og-sundhed-1.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:02.789Z"
@@ -5786,6 +6286,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kom-i-gang-med-at-skrive": {
     "ogImage": "https://www.fof.dk/media/0qhlkd35/hul-pa-skriveprocessen-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:18.371Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kom-videre-efter-stress-med-yoga-koebenhavns-kommune": {
+    "ogImage": "https://www.fof.dk/media/vj5ozrgk/hensyntagende-yoga-fofkn-aftenskolen-motion-og-sundhed-km-09467.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:52.957Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kompetent-gast": {
     "ogImage": "https://www.fof.dk/media/etnp3bux/1470-980-max.jpg?width=1200",
@@ -5802,6 +6306,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/komposition-til-film-og-andre-visuelle-medier": {
     "ogImage": "https://www.fof.dk/media/l0fpwu2f/komposition-af-filmmusik-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
     "fetchedAt": "2026-12-04T23:25:27.617Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kondition-og-styrke-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/b1dd51hm/hensyntagende-traening-i-maskiner-fofkn-aftenskolen-motion-og-sundhed-km-sundhedscenter-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:53.101Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kongernes-kirke-rundvisning-i-roskilde-domkirke": {
     "ogImage": "https://www.fof.dk/media/omgn3kam/roskilde-domkirke-fofkn-aftenskolen-ture.jpg?width=1200",
@@ -5822,6 +6330,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/koreansk-begyndere": {
     "ogImage": "https://www.fof.dk/media/qwapo1a4/koreansk-fofkn-aftenskolen-sprog-stock-290604.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.635Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/koreansk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/zpnhxhri/koreansk-fofkn-aftenskolen-sprog-korea-stock-2314457.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.127Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/koreansk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/a0xpik0f/koreansk-sprog-og-kommunikation-steve-roe-678969-unsplash.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.770Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/koret-sing-city": {
     "ogImage": "https://www.fof.dk/media/h1flroga/pexels-peg1997-34060333.jpg?width=1200",
@@ -5858,6 +6374,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/krimi-og-cocktails": {
     "ogImage": "https://www.fof.dk/media/1rpism2n/lone-theils-og-stephanie-caruana.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:47.279Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/krop-i-bevaegelse": {
+    "ogImage": "https://www.fof.dk/media/x0ofqtuj/hensyntagende-bevaegelse-fofkn-aftenskolen-motion-og-sundhed-ns-jeannie-langvad-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.883Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/kropsterapeutisk-traening": {
     "ogImage": "https://www.fof.dk/media/c1lmegyk/yoga-fofkn-aftenskolen-motion-og-sundhed-stock-207559462-1.jpg?width=1200",
@@ -5955,9 +6475,29 @@
     "ogImage": "https://www.fof.dk/media/gumf0xg5/italiensk-fofkn-aftenskolen-sprog-stock-5928-1.jpg?width=1200",
     "fetchedAt": "2026-12-04T23:25:26.709Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-dance-fit": {
+    "ogImage": "https://www.fof.dk/media/vycpwunj/dans-dig-slank-fofkn-aftenskolen-dansemotion-km-dsc07024.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.769Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-dance-mix": {
     "ogImage": "https://www.fof.dk/media/sqfk1nlj/vild-med-dans-stock-589437272.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:37.574Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-masterclass": {
+    "ogImage": "https://www.fof.dk/media/11joov33/italiensk-fofkn-aftenskolen-sprog-stock-1957603.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.042Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-niveau-2": {
+    "ogImage": "https://www.fof.dk/media/qq0kpw0j/italiensksprog-og-kommunikationsicilien-colourbox2363550.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.001Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-niveau-4": {
+    "ogImage": "https://www.fof.dk/media/uwen21c2/italiensk-fofkn-aftenskolen-sprog-stock-355103.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.768Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/latin-niveau-6": {
+    "ogImage": "https://www.fof.dk/media/0znbdl1z/italiensk-fofkn-aftenskolen-sprog-stock-105764009.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.697Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/letbanen-byen-forbundet-fra-nord-til-syd": {
     "ogImage": "https://www.fof.dk/media/34hown4b/hovedstadens-letbane_gottlieb-paludan-architects.jpg?width=1200",
@@ -6035,6 +6575,14 @@
     "ogImage": "https://www.fof.dk/media/xylpsvqc/kreative-kurser-fofkn-aftenskolen-boern-og-unge-stock-18064075.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:05.270Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/manuvision-nakkeskulder": {
+    "ogImage": "https://www.fof.dk/media/b4vp3azj/yoga-ryg-nakke-fofkn-aftenskolen-motion-og-sundhed-stock-487959049.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:12.501Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/marseille-mellem-lys-og-moerke": {
+    "ogImage": "https://www.fof.dk/media/jmogftfp/marseille_unsplash.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:23.269Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/martin-kreutzer-saet-gaflen-i-gigten": {
     "ogImage": "https://www.fof.dk/media/vr3dytzx/louis-hansel-vv4jcoxo9va-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:14.050Z"
@@ -6042,6 +6590,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/matilde-kimer-rusland-mere-end-bare-putin": {
     "ogImage": "https://www.fof.dk/media/opnj1asw/6818-mathildekimer_tilrettet.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:26.057Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mavedans-belly-dance": {
+    "ogImage": "https://www.fof.dk/media/1amlyr4l/mavedans-fofkn-aftenskolen-motion-og-sundhed-stock-483480109.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.482Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mavedansorientalsk-dans": {
     "ogImage": "https://www.fof.dk/media/pokjqj5n/mavedans-fofkn-aftenskolen-motion-og-sundhed-stock-791235541.jpg?width=1200",
@@ -6083,6 +6635,10 @@
     "ogImage": "https://www.fof.dk/media/flafgrn2/middelhavskoekkenet-fof-kn-stock.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:22.665Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mindful-yoga-ekstra-lange-hold": {
+    "ogImage": "https://www.fof.dk/media/qayg0sr5/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-084.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.659Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mindful-yoga-og-vejrtraekningsoevelser": {
     "ogImage": "https://www.fof.dk/media/fhrah20o/kundalini-yoga-fofkn-aftenskolen-motion-og-sundhed-ns.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:20.838Z"
@@ -6114,6 +6670,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/modellering-fra-model-til-skulptur-helfigur": {
     "ogImage": "https://www.fof.dk/media/uzblnmka/keramik-modellering-fofkn-aftenskolen-kreative-kurser.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:17.794Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/moderne-dans-for-60plus": {
+    "ogImage": "https://www.fof.dk/media/f33fzxcw/dans-i-dansekapellet-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.969Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/moderne-jazz": {
     "ogImage": "https://www.fof.dk/media/mf1kniq4/blaeseinstrumenter-fofkn-aftenskolen-musik-og-sang-stock-3131081-1.jpg?width=1200",
@@ -6155,9 +6715,17 @@
     "ogImage": "https://www.fof.dk/media/b3gbvorz/puls-styrke-fofkn-aftenskolen-motion-og-sundhed-ns-5.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:50.110Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/motion-i-naturen": {
+    "ogImage": "https://www.fof.dk/media/vzrnovm2/traening-i-naturen-fofkn-aftenskolen-motion-og-sundhed-stock-12161663.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:21.632Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/motion-i-vand": {
     "ogImage": "https://www.fof.dk/media/xrglampy/vandgymnastik-fofkn-aftenskolen-gravid-og-barsel-km-12.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:24.861Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/motion-i-vand-for-store-kvinder": {
+    "ogImage": "https://www.fof.dk/media/zxccr1wm/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.093Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/motion-straek-og-afspaending": {
     "ogImage": "https://www.fof.dk/media/xbaevwbk/bevaegelse-afspaending-fofkn-aftenskolen-motion-og-sundhed-ns-5.jpg?width=1200",
@@ -6171,6 +6739,10 @@
     "ogImage": "https://www.fof.dk/media/z2jjv10q/diatonisk-og-kromatisk-mundharpe.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:36.765Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/musikoplevelser-klassisk-musik": {
+    "ogImage": "https://www.fof.dk/media/3f4l5n4s/musik-og-sang-fofkn-aftenskolen-musik-og-sang-stock-33164098.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:11.466Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mysteriet-om-den-sovende-hjerne": {
     "ogImage": "https://www.fof.dk/media/m0fbysi3/9913283.webp?width=1200",
     "fetchedAt": "2026-12-02T21:53:15.739Z"
@@ -6183,9 +6755,21 @@
     "ogImage": "https://www.fof.dk/media/su5mdxcr/fuglefofkn-aftenskolen-ture-nattergal-stock-10112363.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:56.271Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/naturhold-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/a4ahbate/traeningshaven-frederiksberg-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.699Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/naverhulen-i-helsingoer": {
     "ogImage": "https://www.fof.dk/media/tu2hyrt4/naverhulen-fofkn-aftenskolen-ture-1.png?width=1200",
     "fetchedAt": "2026-12-02T21:53:10.592Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/neurohold-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/ccspdc0a/neurohold-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:54.477Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/neurohold-via-sundhedscenter-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/aapor2ij/frb-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-sv-37.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.204Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/nicklas-brendborg-de-elleve-saadan-holder-du-kroppen-yngre": {
     "ogImage": "https://www.fof.dk/media/v33nro3q/nicklas-brendborg-foto-les-kaner.jpg?width=1200",
@@ -6246,6 +6830,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/oldgraesk-begyndere": {
     "ogImage": "https://www.fof.dk/media/h5odooqj/graesk-fofkn-aftenskolen-sprog-stock-429822.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:40.726Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/oldgraesk-fortsaettere": {
+    "ogImage": "https://www.fof.dk/media/5jigzjy2/oldgraesk-fofkn-aftenskolen-sprog-4.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.553Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/oldgraesk-niveau-2": {
+    "ogImage": "https://www.fof.dk/media/tewau1el/graesk-fofkn-aftenskolen-sprog-stock-345722.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.971Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/ole-roemer-og-den-store-opdagelse": {
     "ogImage": "https://www.fof.dk/media/tykpcgu5/rundetaarn-pexels.jpg?width=1200",
@@ -6347,9 +6939,21 @@
     "ogImage": "https://www.fof.dk/media/lnig2mrh/pilates-fofkn-aftenskolen-motion-og-sundhed-ns-5.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:31.799Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pilates-reformer-grounding": {
+    "ogImage": "https://www.fof.dk/media/2vsd5z1w/pilates-reformer-fofkn-aftenskolen-motion-og-sundhed-stock-157693019.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:52.877Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pilates-reformer-seniorer": {
     "ogImage": "https://www.fof.dk/media/fpsh4d1y/senior-reformer-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:39.192Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pilates-ugekursus-sommerhold": {
+    "ogImage": "https://www.fof.dk/media/o1dcsfh2/pilates-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:23.107Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pilatesinspireret-traening": {
+    "ogImage": "https://www.fof.dk/media/y0obzf2g/pilates-fofkn-aftenskolen-motion-og-sundhed-stock-497393914.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.696Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pilatesinspireret-yoga": {
     "ogImage": "https://www.fof.dk/media/nprnpjbc/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-049.jpg?width=1200",
@@ -6378,6 +6982,18 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-begyndere": {
     "ogImage": "https://www.fof.dk/media/p4opjdhw/reiseuhu-meq5fsje1ei-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.414Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/bewpxehu/sprog-sprog-og-kommunikation-shutterstock-30737965.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.077Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/zgepnxiw/polsk-flag-fofkn-aftenskolen-sprog.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.333Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-niveau-a2plus": {
+    "ogImage": "https://www.fof.dk/media/zgepnxiw/polsk-flag-fofkn-aftenskolen-sprog.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.519Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/pop-kor": {
     "ogImage": "https://www.fof.dk/media/w2ibrq51/tirsdagskoret-fofkn-aftenskolen-musik-og-sang-2-20220927-005.jpg?width=1200",
@@ -6415,10 +7031,6 @@
     "ogImage": "https://www.fof.dk/media/20qeib5l/rasmus_bagger_portraet.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:46.512Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rasmus-tantholdt-fra-verdens-braendpunkter": {
-    "ogImage": "https://www.fof.dk/media/lrqhj2vo/rasmus-tantholdt.jpg?width=1200",
-    "fetchedAt": "2026-12-02T21:52:18.178Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/refshaleoeen-amager-bakke-oeens-have-og-reffen": {
     "ogImage": "https://www.fof.dk/media/vmhlojdk/amager-bakke-reffen-fofkn-aftenskolen-ture.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:30.431Z"
@@ -6426,6 +7038,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/restorativ-iyengar-yoga": {
     "ogImage": "https://www.fof.dk/media/rtahv0v1/yin-yoga-fofkn-aftenskolen-motion-og-sundhed-ns-3.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:38.947Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/restorativ-iyengar-yoga-sommerhold": {
+    "ogImage": "https://www.fof.dk/media/rtahv0v1/yin-yoga-fofkn-aftenskolen-motion-og-sundhed-ns-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.418Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/restorativ-yoga-for-oeget-velvaere-og-bedre-soevn": {
     "ogImage": "https://www.fof.dk/media/gpudq2hp/restorativ-yoga-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
@@ -6442,6 +7058,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rockband": {
     "ogImage": "https://www.fof.dk/media/khilyrex/rytmisk-sommercamp-2018-fofkn-aftenskolen-musik-og-sang-km-dsc07808.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:00.494Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/romanen": {
+    "ogImage": "https://www.fof.dk/media/h4mamkzr/skrivekurser-fofkn-aftenskolen-kultur-og-samfund-373465.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:23.032Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rose-yoga": {
+    "ogImage": "https://www.fof.dk/media/vj5ozrgk/hensyntagende-yoga-fofkn-aftenskolen-motion-og-sundhed-km-09467.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.517Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rundt-om-kronborg": {
     "ogImage": "https://www.fof.dk/media/hqpmahps/kronborg-rundvisning-fofkn-aftenskolen-ture.jpg?width=1200",
@@ -6483,6 +7107,22 @@
     "ogImage": "https://www.fof.dk/media/0f5npsrb/russisk-fofkn-aftenskolen-sprog-stock-255974.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:41.109Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/russisk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/otqnxwtv/russisk-fofkn-aftenskolen-sprog-stock-attraction-basilica-church-33539.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:14.377Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/russisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/pzxeyt14/russisk-sprog-og-kommunikation-colourbox1330346.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.123Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rygtraening-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/fkwopll1/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-motion-kmsundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.867Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rytmisk-klaver": {
+    "ogImage": "https://www.fof.dk/media/tzocx1ra/klaver-og-keyboard-fofkn-aftenskolen-musik-og-sang-stock-66191.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.959Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/rytmisk-sammenspil": {
     "ogImage": "https://www.fof.dk/media/r41lbhnb/sammenspil-fofkn-aftenskolen-musik-og-sang-stock-681809980.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:02.049Z"
@@ -6503,9 +7143,17 @@
     "ogImage": "https://www.fof.dk/media/qbrbhxb1/kor-fof-aftenskolen-06.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:19.434Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sang-og-stemmetraening-med-kol-aabne-tider": {
+    "ogImage": "https://www.fof.dk/media/iladboxg/sang-fofkn-aftenskolen-musik-og-sang-2-ns.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:12.318Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sang-udtryk-rytme-og-improvisation": {
     "ogImage": "https://www.fof.dk/media/b50ahcpp/kor-fof-aftenskolen-07.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:46.391Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sange-og-viser": {
+    "ogImage": "https://www.fof.dk/media/afsedrd4/musik-og-sang-noder-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.666Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sangerkroptraening": {
     "ogImage": "https://www.fof.dk/media/xdsf3q3g/sangundervisning-fofkn-aftenskolen-musik-og-sang-stock-198040376.jpg?width=1200",
@@ -6519,9 +7167,17 @@
     "ogImage": "https://www.fof.dk/media/cidlev0f/sanghjerterne.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:04.241Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sangskrivning": {
+    "ogImage": "https://www.fof.dk/media/0cbajcxd/guitar-fofkn-aftenskolen-musik-og-sang-stock-426158017.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.679Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sangskrivning-med-udgangspunkt-i-logic-pro-x": {
     "ogImage": "https://www.fof.dk/media/ex1d3520/sangskrivning-med-udgangspunkt-i-logic-pro-x.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:48.031Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sangvinum": {
+    "ogImage": "https://www.fof.dk/media/r5bfta0e/kor-og-sang-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.619Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sanketur-naturens-vilde-spisekammer": {
     "ogImage": "https://www.fof.dk/media/vkgnhcjw/sanketure-fofkn-aftenskolen-ture-johannes-ruggaard-kvadrat02.jpg?width=1200",
@@ -6539,10 +7195,6 @@
     "ogImage": "https://www.fof.dk/media/gthk2bct/vicky-knudsen-og-morten-dd-hansen.jpg?width=1200",
     "fetchedAt": "2026-12-04T23:25:28.342Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/se-verden-i-sorthvid-med-ai-som-sparringspartner": {
-    "ogImage": "https://www.fof.dk/media/bztjl0rg/foto-fofkn-aftenskolen-stock-2.jpg?width=1200",
-    "fetchedAt": "2026-12-01T22:57:50.180Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/selvforsvar-drenge-13-16-aar": {
     "ogImage": "https://www.fof.dk/media/kgbaadeb/selvforsvar-drenge-fofkn-aftenskolen-boern-og-unge-stock-1225594864.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:28.708Z"
@@ -6559,9 +7211,25 @@
     "ogImage": "https://www.fof.dk/media/v3kjf50j/selvforsvar-fofkn-aftenskolen-boern-og-unge-mf-071.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:11.868Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/senior-fitness-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/pjmhweno/senior-fitness-fofkn-aftenskolen-motion-og-sundhed-km-5647.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:52.594Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/senior-fitness-koebenhavns-kommune": {
+    "ogImage": "https://www.fof.dk/media/fkwopll1/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-motion-kmsundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:52.959Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/senior-fitness-paa-sophie-amalie-gaarden-frederiksberg-kommune": {
+    "ogImage": "https://www.fof.dk/media/t5kley5r/hensyntagende-traening-i-maskiner-fofkn-aftenskolen-motion-og-sundhed-km-sundhedscenter-21.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.860Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/senior-rock": {
     "ogImage": "https://www.fof.dk/media/acuizzqs/sammenspil-fofkn-aftenskolen-musik-og-sang-stock-346418642.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:56:01.597Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/seniorbevaegelse-og-latin-dansemotion": {
+    "ogImage": "https://www.fof.dk/media/4s1l035m/senior-straek-og-styrk-fofkn-aftenskolen-motion-og-sundhed-km-dsc04163.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:04.562Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/seniorkoret-brug-din-stemme": {
     "ogImage": "https://www.fof.dk/media/htspffvq/seniorkoret-brug-din-stemme-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
@@ -6571,6 +7239,14 @@
     "ogImage": "https://www.fof.dk/media/qh4l3uwh/strygere-fofkn-aftenskolen-musik-og-sang-stock-601558-1.jpg?width=1200",
     "fetchedAt": "2026-12-04T13:55:59.987Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/seniortraening-med-traeningsmaskiner-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/4yplcuu2/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-forebyggelse-og-traening-6.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:53.322Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/seniortraening-uden-traeningsmaskiner-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/i55l5lh5/hensyntagende-sundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-motion-kmsundhedscenter-fofkn-aftenskolen-motion-og-sundhed-km-naergymnastik-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:56.182Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/serioese-vine-fra-turistoeen-mallorca": {
     "ogImage": "https://www.fof.dk/media/r0ihldaw/serra-de-tramuntana.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:25.644Z"
@@ -6579,9 +7255,17 @@
     "ogImage": "https://www.fof.dk/media/gdejaau4/gotved-fofkn-aftenskolen-motion-og-sundhed-ns-helle-hein-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:37.089Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skaansom-gotvedgymnastik-sommerhold": {
+    "ogImage": "https://www.fof.dk/media/gdejaau4/gotved-fofkn-aftenskolen-motion-og-sundhed-ns-helle-hein-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.992Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skaansom-pilates-og-straek": {
     "ogImage": "https://www.fof.dk/media/ykmjd4gr/pilates-straek-fofkn-aftenskolen-motion-og-sundhed-ns-2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:35.894Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skaansom-restorativ-lyengar-yoga-sommerhold": {
+    "ogImage": "https://www.fof.dk/media/phgf1ozk/yin-yoga-fofkn-aftenskolen-motion-og-sundhed-ns-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.647Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skaansom-stoleyoga": {
     "ogImage": "https://www.fof.dk/media/0x5f0vh0/traening-i-vand-fofkn-aftenskolen-motion-og-sundhed-stock-1360275869.jpg?width=1200",
@@ -6594,6 +7278,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skak-for-begyndere": {
     "ogImage": "https://www.fof.dk/media/b3anzuuu/skak-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.206Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skak-for-letoevede": {
+    "ogImage": "https://www.fof.dk/media/b3anzuuu/skak-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:17.777Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/skriv-en-fagbog": {
     "ogImage": "https://www.fof.dk/media/dknhamm3/skriv-fagbog-fofkn-aftenskolen-kultur-og-samfund.jpg?width=1200",
@@ -6635,6 +7323,10 @@
     "ogImage": "https://www.fof.dk/media/iylb5nz1/slaegtsforskning-fofkn-aftenskolen-kultur-og-samfund-torben-albret-kristensen-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:46.828Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/slaegtsforskning-oevede": {
+    "ogImage": "https://www.fof.dk/media/dujf05sw/slaegtsforskning-hos-fof-aftenskolen.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.586Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/smutveje-passager-og-genveje-i-koebenhavn": {
     "ogImage": "https://www.fof.dk/media/th0pz4ze/smutveje-fofkn-aftenskolen-ture-ns.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:57.737Z"
@@ -6647,6 +7339,10 @@
     "ogImage": "https://www.fof.dk/media/rkcfmdlk/smykkekursus-fofkn-aftenskolen-kreative-kurser-1.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:53.553Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/smykkekursus-oevede": {
+    "ogImage": "https://www.fof.dk/media/0z2bzyp5/smykkekursus-fofkn-aftenskolen-kreative-kurser-5016-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.781Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/snedkeri-for-alle": {
     "ogImage": "https://www.fof.dk/media/irkbdspz/snedkeri-fof-aftenskolen-05.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:51.132Z"
@@ -6655,6 +7351,10 @@
     "ogImage": "https://www.fof.dk/media/wkubokhk/snublesten.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:28.649Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/soeborg-synger-sammen": {
+    "ogImage": "https://www.fof.dk/media/iy1n0prk/soeborg-synger-sammen-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.243Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/soede-kys-og-knuste-hjerter": {
     "ogImage": "https://www.fof.dk/media/immfwzlm/the_kiss_-_gustav_klimt_-_google_cultural_institute.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:58.545Z"
@@ -6662,6 +7362,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/soendagskrea-for-boern": {
     "ogImage": "https://www.fof.dk/media/tn2dzblv/soendagskrea2.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:30.086Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/soloundervisning-akustisk-og-rytmisk-guitar": {
+    "ogImage": "https://www.fof.dk/media/qmybvxit/guitar-fofkn-aftenskolen-musik-og-sang-stock-740713372.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.349Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/solsikkekoret": {
     "ogImage": "https://www.fof.dk/media/j4bd4mu1/solsikkekoret-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
@@ -6691,6 +7395,14 @@
     "ogImage": "https://www.fof.dk/media/zrrncw2c/spansk-fofkn-aftenskolen-sprog-3.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:57.151Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/zrrncw2c/spansk-fofkn-aftenskolen-sprog-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.070Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/qiudyjyd/spansk-fofkn-aftenskolen-sprog-flag-flutter-spanish-stock-54097.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:06.203Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-a2": {
     "ogImage": "https://www.fof.dk/media/zatbglvs/spansk-fofkn-aftenskolen-sprog-stock-111751.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:55.926Z"
@@ -6698,6 +7410,34 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-a2-b1-intensivt-kursus-sommerhold": {
     "ogImage": "https://www.fof.dk/media/xmvcam3g/spansk-fofkn-aftenskolen-sprog-18.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:57.422Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/ox4f01mb/spansk-fofkn-aftenskolen-sprog-stock-5194493.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.985Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/q5ckzftf/globus-fofkn-aftenskolen-sprog-stock-966054.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:08.300Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/uvbbj1pq/sprog-fofkn-aftenskolen-stock-1070122.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.370Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/zrrncw2c/spansk-fofkn-aftenskolen-sprog-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.606Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-b2-plus": {
+    "ogImage": "https://www.fof.dk/media/s5qbq1gb/sprogkursus-fofkn-aftenskolen-sprog-stockstock-45891850.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.089Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-b2plus-conversacion": {
+    "ogImage": "https://www.fof.dk/media/1mqbqrjh/spansk-fofkn-aftenskolen-sprog-stock-65719.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.123Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spansk-niveau-c2": {
+    "ogImage": "https://www.fof.dk/media/zrrncw2c/spansk-fofkn-aftenskolen-sprog-3.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.043Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/spejderhagl": {
     "ogImage": "https://www.fof.dk/media/occjphcn/spejderhagl-fofkn-aftenskolen-musik-og-sang-kvadrat.jpg?width=1200",
@@ -6710,6 +7450,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/staerke-kvinder-paa-christiansborg": {
     "ogImage": "https://www.fof.dk/media/havpwmnd/christiansborg-folketinget-fofkn-aftenskolen-ture-mf-20211125-003.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:44.071Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/standardarabisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/jl3ppgtj/standardarabisk-a2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.568Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/steffen-kretz-usa-vesten-vakler": {
     "ogImage": "https://www.fof.dk/media/2ohhbsc2/steffen-kretz-fofkn-aftenskolen-foredrag-og-debat-foto-dr.jpg?width=1200",
@@ -6734,6 +7478,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/stil-mod-stil-kend-kunstens-stilarter": {
     "ogImage": "https://www.fof.dk/media/qjpbr0ob/kvadrat-pressefoto-smk-2023-joakimzueger00697.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:26.635Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/stillevandring-med-yoga-og-meditationsoevelser": {
+    "ogImage": "https://www.fof.dk/media/pv3jb01n/bodymind-stilleyoga-fofkn-aftenskolen-motion-og-sundhed-stock-742830037.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.411Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/store-vinoplevelser": {
     "ogImage": "https://www.fof.dk/media/2mnb1kvs/vinsmagning-fofkn-aftenskolen-madlavning-km-14.jpg?width=1200",
@@ -6771,6 +7519,30 @@
     "ogImage": "https://www.fof.dk/media/2jdb4ydd/ryg-traening-fofkn-aftenskolen-motion-og-sundhed-ns-1.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:35.611Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrke-allround": {
+    "ogImage": "https://www.fof.dk/media/dcod1fyq/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-081.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.584Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrke-og-straek-for-kvinder": {
+    "ogImage": "https://www.fof.dk/media/ucbhjkgz/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-074.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:08.975Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrketraening-60plus": {
+    "ogImage": "https://www.fof.dk/media/tqwfzozi/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-013.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.210Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrketraening-i-maskiner": {
+    "ogImage": "https://www.fof.dk/media/kzcdevqb/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-011.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:08.003Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrketraening-i-maskiner-seniorer": {
+    "ogImage": "https://www.fof.dk/media/lbbaw05r/traening-pa-maskiner-fofkn-aftenskolen-motion-og-sundhed-stock-5062153-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.915Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/styrketraening-paa-gulv-rygtraening": {
+    "ogImage": "https://www.fof.dk/media/n3olc0yb/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-056.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:01.404Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sund-mad-i-boernehoejde-familiehold": {
     "ogImage": "https://www.fof.dk/media/nqwo2aek/madbilleder-groentsager-fofkn-aftenskolen-madkurser-mf-kk-20220929-009.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:43.563Z"
@@ -6791,6 +7563,10 @@
     "ogImage": "https://www.fof.dk/media/bd0l0mkv/sushikursus-fofkn-aftenskolen-madlavning.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:38.065Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/svensk-fortsaettere": {
+    "ogImage": "https://www.fof.dk/media/02gjlorm/svensk-fofkn-aftenskolen-sprog-stock-42712.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.301Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/svensk-niveau-a2plus-b2-om-sverige-paa-svensk": {
     "ogImage": "https://www.fof.dk/media/z4iptged/sverige1.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:37.404Z"
@@ -6798,6 +7574,14 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/sy-og-design": {
     "ogImage": "https://www.fof.dk/media/2tpbtdov/12.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:55.792Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/syng-dig-glad": {
+    "ogImage": "https://www.fof.dk/media/miaover5/korsang-fofkn-aftenskolen-musik-og-sang-km-img-6216.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:03.124Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/syng-i-vilden-sky": {
+    "ogImage": "https://www.fof.dk/media/xhdhfg40/sangundervisning-fofkn-aftenskolen-musik-og-sang-stock-544236274.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.687Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/syng-som-du-er": {
     "ogImage": "https://www.fof.dk/media/vole2hvx/syng-som-du-er-sangundervisning-fofkn-aftenskolen-musik-og-sang.jpg?width=1200",
@@ -6859,6 +7643,10 @@
     "ogImage": "https://www.fof.dk/media/dq1lh3af/tegnecamp-for-boern-fofkn-aftenskolen-boern-og-unge-km-dsc02837.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:42.314Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tegnekursus-for-voksne-og-boern-6-9-aar": {
+    "ogImage": "https://www.fof.dk/media/js4dspla/tegnecamp-for-boern-fofkn-aftenskolen-boern-og-unge-km-dsc02804.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:19.843Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tegnekursus-for-voksne-og-boern-9-12-aar": {
     "ogImage": "https://www.fof.dk/media/xisnpzgw/tegnecamp-for-boern-fofkn-aftenskolen-boern-og-unge-km-dsc02847.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:12.776Z"
@@ -6891,6 +7679,18 @@
     "ogImage": "https://www.fof.dk/media/odhbwfao/thai-fofkn-aftenskolen-sprog-stock-2290838.png?width=1200",
     "fetchedAt": "2026-12-01T22:57:48.229Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thai-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/lg0olzpq/thai-sprogkursus-fofkn-aftenskolen-sprog-stock-272996.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.976Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thai-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/iuvn2cqc/thai-sprogkursus-fofkn-aftenskolen-sprog-stock-354703.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.789Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thai-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/lg0olzpq/thai-sprogkursus-fofkn-aftenskolen-sprog-stock-272996.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:20.938Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thailandsk-koekken-voksne-og-boern-efteraarsferie": {
     "ogImage": "https://www.fof.dk/media/fwgbox5s/madkursus-thailandsk-fof-aftenskolen-10.jpg?width=1200",
     "fetchedAt": "2026-12-05T08:12:27.059Z"
@@ -6902,6 +7702,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thit-jensen-kvinden-der-satte-danmark-i-kog": {
     "ogImage": "https://www.fof.dk/media/u10dpkw3/9a9f111b-44f5-4531-9dba-059f6b125d48.png?width=1200",
     "fetchedAt": "2026-12-02T21:53:17.675Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thomas-telving-bliver-du-dummere-af-ai": {
+    "ogImage": "https://www.fof.dk/media/cypnyda0/2da9cd38-7603-4433-8a3a-8a80cfe15b3b.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.216Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/thornaes-destilleri-rundvisning-og-smagning": {
     "ogImage": "https://www.fof.dk/media/1lspne13/thornaes-destilleri-fofkn-aftenskolen-ture-ns-2.jpg?width=1200",
@@ -6943,6 +7747,18 @@
     "ogImage": "https://www.fof.dk/media/r22nls1y/traedrejning-fofkn-aftenskolen-kreative-kurser-flemming-nielsen-0293.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:42.324Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/traening-for-rigtige-kvinder": {
+    "ogImage": "https://www.fof.dk/media/w3rppqdc/traening-rigtige-kvinder-fofkn-aftenskolen-motion-og-sundhed-km-08656.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.726Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/traening-i-foraarsskoven": {
+    "ogImage": "https://www.fof.dk/media/qepcnvnc/traening-i-naturen-fofkn-aftenskolen-motion-og-sundhed-stock-635547851.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:22.375Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/traening-ude-og-inde-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/sekdawm0/traening-i-naturen-fofkn-aftenskolen-motion-og-sundhed-stock-515519611-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.121Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tranedans-ved-hornborgasoeen-sverige-2027": {
     "ogImage": "https://www.fof.dk/media/tkddlot1/tranedans-fofkn-aftenskolen-ture.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:20.570Z"
@@ -6975,6 +7791,10 @@
     "ogImage": "https://www.fof.dk/media/xvqiazky/tyrkisk-sprog-og-kommunikation-blaque-x-338387.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:45.600Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tyrkisk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/vrmdqjva/tyrkisk-sprogundervisning-fof-kn-unsplash.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:15.984Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-begyndere": {
     "ogImage": "https://www.fof.dk/media/31xebcjo/tysk-fofkn-aftenskolen-sprog-4.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.583Z"
@@ -6982,6 +7802,42 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-a1": {
     "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
     "fetchedAt": "2026-12-01T22:57:43.212Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-a1-plus": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:09.537Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:09.007Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-a2-plus": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.428Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-b1": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:08.570Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-b1-plus": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:18.394Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-b2": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.729Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-b2-plus": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:09.026Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-c1": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:14.886Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tysk-niveau-c1plus": {
+    "ogImage": "https://www.fof.dk/media/zjxbxf40/tysk-fofkn-aftenskolen-sprog-stock-1444838639505-f9042c5d2386.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:07.796Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/tyske-hvidvine-ud-over-riesling": {
     "ogImage": "https://www.fof.dk/media/c43jlpv0/vinsmagning-fofkn-aftenskolen-madlavning-stock-389ec6994cbd-1.jpg?width=1200",
@@ -7031,6 +7887,18 @@
     "ogImage": "https://www.fof.dk/media/p04l5ayv/vietnamesisk-fofkn-aftenskolen-sprog-vietnam.png?width=1200",
     "fetchedAt": "2026-12-01T22:57:42.822Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/vietnamesisk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/i4rnmi0x/vietnamesisk-fofkn-aftenskolen-sprog-vietnam-3-stock-11755163.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:13.833Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/vietnamesisk-niveau-a2": {
+    "ogImage": "https://www.fof.dk/media/i4rnmi0x/vietnamesisk-fofkn-aftenskolen-sprog-vietnam-3-stock-11755163.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:14.599Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/vietnamesisk-niveau-b2-business-vietnamese-in-english": {
+    "ogImage": "https://www.fof.dk/media/b0wisqor/vietnamesisk-fofkn-aftenskolen-sprog-stock-6074133.png?width=1200",
+    "fetchedAt": "2026-12-07T08:45:16.439Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/vild-med-dans": {
     "ogImage": "https://www.fof.dk/media/2xbf5jak/vild-med-dans-fofkn-aftenskolen-motion-og-sundhed-shutterstock-1054439294.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:20:41.488Z"
@@ -7046,6 +7914,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/villum-window-collection-vinduets-historie": {
     "ogImage": "https://www.fof.dk/media/vcpowfg4/kimwendt-28007.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:21.549Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/vinyasa-flow-yoga": {
+    "ogImage": "https://www.fof.dk/media/ec1mfdbm/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-055jpg.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.450Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/violin": {
     "ogImage": "https://www.fof.dk/media/y4shkonw/violin-fof.jpg?width=1200",
@@ -7075,17 +7947,37 @@
     "ogImage": "https://www.fof.dk/media/u0md2qgm/it-kurser-wordpress-fofkn-aftenskolen-it-og-foto-265132.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:08.493Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/world-jazz": {
+    "ogImage": "https://www.fof.dk/media/g41b4wdv/blaeseinstrumenter-fofkn-aftenskolen-musik-og-sang-stock-359995.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:05.734Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga": {
     "ogImage": "https://www.fof.dk/media/trip2vyi/yoga-fof-aftenskolen-11.jpg?width=1200",
     "fetchedAt": "2026-12-01T02:51:36.759Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-for-stressramte-gentofte-kommune": {
+    "ogImage": "https://www.fof.dk/media/ssin0lhp/yin-yoga-efter-stress-fofkn-aftenskolen-motion-og-sundhed-mitchellstraede-gentofte.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:55.495Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-og-de-syv-chakraer": {
     "ogImage": "https://www.fof.dk/media/dmpe2o5v/mindfulness-fofkn-aftenskolen-motion-og-sundhed-stock-1033265200.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:53:07.540Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-og-meditation": {
+    "ogImage": "https://www.fof.dk/media/m4zh4o2k/yin-yoga-fofkn-aftenskolen-motion-og-sundhed-ns-4.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:58.783Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-og-meditation-weekendkursus": {
     "ogImage": "https://www.fof.dk/media/q5ihjgmq/yin-yoga-og-meditation-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:29.476Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-og-mindful-bevaegelse": {
+    "ogImage": "https://www.fof.dk/media/xuwbcnba/yoga-fofkn-aftenskolen-motion-og-sundhed-hanne-fuglbjerg-6807-2.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:57.770Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-og-yoga-nidra": {
+    "ogImage": "https://www.fof.dk/media/trip2vyi/yoga-fof-aftenskolen-11.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:14.644Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yin-yoga-under-aaben-himmel-sommerhold": {
     "ogImage": "https://www.fof.dk/media/xqyjxukn/yin-yoga-udendoers-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
@@ -7111,9 +8003,25 @@
     "ogImage": "https://www.fof.dk/media/ynepl4qn/bodymind-fofkn-aftenskolen-motion-og-sundhed-stock-167543369-1.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:52:18.979Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yoga-faa-det-bedre": {
+    "ogImage": "https://www.fof.dk/media/gnsncuql/yoga-fofkn-aftenskolen-motion-og-sundhed-ns-8.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:02.229Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yoga-for-dig-med-lavt-stofskifte": {
     "ogImage": "https://www.fof.dk/media/trip2vyi/yoga-fof-aftenskolen-11.jpg?width=1200",
     "fetchedAt": "2026-12-05T17:22:57.072Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/yoga-for-maend": {
+    "ogImage": "https://www.fof.dk/media/z2plqn5v/yoga-maend-fofkn-aftenskolen-motion-og-sundhed-stock-221678725.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:00.264Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/zumba": {
+    "ogImage": "https://www.fof.dk/media/01tness1/zumba-fofkn-aftenskolen-motion-og-sundhed-stock-488175937.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:10.977Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/zumba-gold-nedsat-tempo": {
+    "ogImage": "https://www.fof.dk/media/qkrdbluu/seniorbevaegelse-og-dans-fofkn-aftenskolen-motion-og-sundhed-km-dsc04366.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:59.874Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/zumba-letoevede-og-oevede": {
     "ogImage": "https://www.fof.dk/media/0frc0u3q/zumba-fofkn-aftenskolen-motion-og-sundhed-2.jpg?width=1200",
@@ -8895,6 +9803,10 @@
     "ogImage": "https://www.fof.dk/media/4anlniyn/karina_bolde-foamroller_2026-kopier-1.png?width=1200",
     "fetchedAt": "2026-12-04T23:25:08.262Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/akvarel-loerdage": {
+    "ogImage": "https://www.fof.dk/media/axcks3oc/akvarelkursus-grundlaeggende-1.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:44:41.938Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/akvarel-og-tegning": {
     "ogImage": "https://www.fof.dk/media/ccdmp3ii/akvarel-flere-billeder-insekter-og-natur.jpg?width=1200",
     "fetchedAt": "2026-12-02T21:51:03.526Z"
@@ -9822,6 +10734,10 @@
   "https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/frederiksborg-slot": {
     "ogImage": "https://www.fof.dk/media/lc5j3qa3/frederiksborg-slot-2027-ture-aftenskolen-fof.jpg?width=1200",
     "fetchedAt": "2026-12-04T01:21:10.882Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/fynske-perler": {
+    "ogImage": "https://www.fof.dk/media/whvawzre/tur-til-fyn-2027-ture-aftenskolen-fof.jpg?width=1200",
+    "fetchedAt": "2026-12-07T08:45:28.450Z"
   },
   "https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/guitar": {
     "ogImage": "https://www.fof.dk/media/cvknxnh4/guitar-undervisning-fof-aftenskolen.jpg?width=1200",
