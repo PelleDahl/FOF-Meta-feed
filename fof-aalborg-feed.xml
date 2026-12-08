@@ -203,27 +203,6 @@
       <g:internal_label>['Kulturpas','Musik, sprog og nye interesser','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27101050</g:id>
-      <g:title><![CDATA[Jagtkursus]]></g:title>
-      <g:description><![CDATA[Tag jagttegn med FOF i Aalborg. Få teori, skydetræning og sikker våbenhåndtering med erfarne instruktører. Bliv klar til jagtprøven.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/jagtkursus?holdnr=27101050</g:link>
-      <g:image_link>https://www.fof.dk/media/mr2n3wtq/jagttegn-fof-aalborg.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2895.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Natur og udeliv &gt; Jagt og fiskeri</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
-      <g:custom_label_2>Jagt og fiskeri</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27125081</g:id>
       <g:title><![CDATA[Ryge-/puff-/snusstop med hypnose]]></g:title>
       <g:description><![CDATA[Vil du stoppe med at ryge, bruge snus eller puff bar? Prøv hypnose hos FOF Aalborg, og få værktøjer til at arbejde med dine vaner gennem 7 mødegange.]]></g:description>
@@ -266,6 +245,28 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105555</g:id>
+      <g:title><![CDATA[Keramik og pileflet]]></g:title>
+      <g:description><![CDATA[Lær pileflet og keramik hos FOF Aalborg. Skab din egen flettede kurv med personlige keramikdetaljer på en kreativ workshop over tre mødegange.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/ler-og-pil?holdnr=27105555</g:link>
+      <g:image_link>https://www.fof.dk/media/rixerhx1/keramik-og-pileflet.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>880.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
+      <g:internal_label>['Keramik Hobrovej','Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105080</g:id>
@@ -334,6 +335,27 @@
       <g:internal_label>['Kulturpas','Nørresundby']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105216</g:id>
+      <g:title><![CDATA[Sy hvad du har lyst til]]></g:title>
+      <g:description><![CDATA[Lær at sy dit eget tøj og personlige boligtekstiler på sykursus hos FOF Aalborg. Få individuel vejledning og udvikl dine syfærdigheder – for både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sy-hvad-du-har-lyst-til?holdnr=27105216</g:link>
+      <g:image_link>https://www.fof.dk/media/5xsatxm4/syning_4syning-haand.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2370.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27160520</g:id>
       <g:title><![CDATA[Android/tablet begynder (trin 1)]]></g:title>
       <g:description><![CDATA[Lær at bruge din Android-smartphone sikkert og trygt hos FOF Aalborg. Få styr på apps, e-mail, internet og IT-sikkerhed på gratis kursus.]]></g:description>
@@ -354,27 +376,6 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','FVU Digital','Gratis kurser','Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27105216</g:id>
-      <g:title><![CDATA[Sy hvad du har lyst til]]></g:title>
-      <g:description><![CDATA[Lær at sy dit eget tøj og personlige boligtekstiler på sykursus hos FOF Aalborg. Få individuel vejledning og udvikl dine syfærdigheder – for både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sy-hvad-du-har-lyst-til?holdnr=27105216</g:link>
-      <g:image_link>https://www.fof.dk/media/5xsatxm4/syning_4syning-haand.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2370.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105950</g:id>
@@ -421,27 +422,6 @@
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120241</g:id>
-      <g:title><![CDATA[Bioenergetiske kropsøvelser]]></g:title>
-      <g:description><![CDATA[Lær bioenergetiske kropsøvelser hos FOF Aalborg. Skab større kropsbevidsthed, løsn spændinger og styrk kontakten til dig selv gennem rolige og nærværende øvelser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/bioenergetiske-kropsoevelser?holdnr=27120241</g:link>
-      <g:image_link>https://www.fof.dk/media/ywhae2he/bevaegelse-2.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>985.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105050</g:id>
       <g:title><![CDATA[Keramik - Mandag 12 uger]]></g:title>
       <g:description><![CDATA[Fordyb dig i keramik hos FOF Aalborg. Lær modellering, pladeteknik, drejning, glasering og dekoration på et keramikkursus i Aalborg for både begyndere og øvede.]]></g:description>
@@ -462,6 +442,27 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27120241</g:id>
+      <g:title><![CDATA[Bioenergetiske kropsøvelser]]></g:title>
+      <g:description><![CDATA[Lær bioenergetiske kropsøvelser hos FOF Aalborg. Skab større kropsbevidsthed, løsn spændinger og styrk kontakten til dig selv gennem rolige og nærværende øvelser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/bioenergetiske-kropsoevelser?holdnr=27120241</g:link>
+      <g:image_link>https://www.fof.dk/media/ywhae2he/bevaegelse-2.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>985.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27120002</g:id>
@@ -725,27 +726,6 @@
       <g:internal_label>['Musik, sprog og nye interesser','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105245</g:id>
-      <g:title><![CDATA[Syning - fleksibel tilrettelagt]]></g:title>
-      <g:description><![CDATA[Sy dine egne projekter i dit eget tempo på et fleksibelt sykursus hos FOF Aalborg. Kreativt fællesskab, symaskiner til rådighed og plads til fordybelse.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fleksibel-tilrettelagt-syning?holdnr=27105245</g:link>
-      <g:image_link>https://www.fof.dk/media/dtjbucdy/syning_2syning-haand.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>755.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105281</g:id>
       <g:title><![CDATA[Knipling]]></g:title>
       <g:description><![CDATA[Lær knipling hos FOF Aalborg. Kreativt kursus i Aalborg for både begyndere og øvede. Skab smukke blonder og personlige værker med individuel vejledning.]]></g:description>
@@ -762,6 +742,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105245</g:id>
+      <g:title><![CDATA[Syning - fleksibel tilrettelagt]]></g:title>
+      <g:description><![CDATA[Sy dine egne projekter i dit eget tempo på et fleksibelt sykursus hos FOF Aalborg. Kreativt fællesskab, symaskiner til rådighed og plads til fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fleksibel-tilrettelagt-syning?holdnr=27105245</g:link>
+      <g:image_link>https://www.fof.dk/media/dtjbucdy/syning_2syning-haand.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>755.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -919,6 +920,28 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105960</g:id>
+      <g:title><![CDATA[Malerkursus – maleri med olie og akryl]]></g:title>
+      <g:description><![CDATA[Lær at male med olie- eller akrylmaling hos FOF Aalborg. Få individuel vejledning, udvikl dine maleteknikker og find glæden ved at male. Alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/malerkursus-maleri-med-olie-og-akryl?holdnr=27105960</g:link>
+      <g:image_link>https://www.fof.dk/media/4rkf1dq4/akryl-og-olie-maling.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
+      <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27135010</g:id>
       <g:title><![CDATA[Engelsk B1]]></g:title>
       <g:description><![CDATA[Styrk dit engelsk i Aalborg på øvet niveau. Bliv mere flydende, forstå autentisk tale og deltag i komplekse samtaler i trygge raimmer hos FOF.]]></g:description>
@@ -961,6 +984,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27120507</g:id>
+      <g:title><![CDATA[Yoga - hensyntagende]]></g:title>
+      <g:description><![CDATA[Dyrk hensyntagende yoga i Aalborg hos FOF Aalborg. Skånsom yoga med fokus på smidighed, åndedræt, balance og velvære i små hold med individuel vejledning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-hensyntagende?holdnr=27120507</g:link>
+      <g:image_link>https://www.fof.dk/media/4s2i3fc0/yoga_7yoga.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1165.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27120162</g:id>
       <g:title><![CDATA[Blid yoga for alle ]]></g:title>
       <g:description><![CDATA[Dyrk yoga i Aalborg hos FOF Aalborg. Et yogakursus for alle niveauer med fokus på styrke, smidighed, ro og balance. Skab ny energi gennem nærværende yoga.]]></g:description>
@@ -982,22 +1026,22 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120507</g:id>
-      <g:title><![CDATA[Yoga - hensyntagende]]></g:title>
-      <g:description><![CDATA[Dyrk hensyntagende yoga i Aalborg hos FOF Aalborg. Skånsom yoga med fokus på smidighed, åndedræt, balance og velvære i små hold med individuel vejledning.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-hensyntagende?holdnr=27120507</g:link>
-      <g:image_link>https://www.fof.dk/media/4s2i3fc0/yoga_7yoga.jpg?width=1200</g:image_link>
+      <g:id>AAL-27135005</g:id>
+      <g:title><![CDATA[Engelsk A1]]></g:title>
+      <g:description><![CDATA[Styrk dit engelske på A1-niveau med simple dialoger, ordforråd og tryghed i hverdagens samtaler. For begyndere videre. Tilmeld dig og lær engelsk i Aalborg.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/engelsk-a1?holdnr=27135005</g:link>
+      <g:image_link>https://www.fof.dk/media/dl1etwp5/england-3italiensk.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1165.00 DKK</g:price>
+      <g:price>1205.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Engelsk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -1024,25 +1068,26 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27135005</g:id>
-      <g:title><![CDATA[Engelsk A1]]></g:title>
-      <g:description><![CDATA[Styrk dit engelske på A1-niveau med simple dialoger, ordforråd og tryghed i hverdagens samtaler. For begyndere videre. Tilmeld dig og lær engelsk i Aalborg.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/engelsk-a1?holdnr=27135005</g:link>
-      <g:image_link>https://www.fof.dk/media/dl1etwp5/england-3italiensk.jpg?width=1200</g:image_link>
+      <g:id>AAL-27105961</g:id>
+      <g:title><![CDATA[Malerkursus – maleri med olie og akryl]]></g:title>
+      <g:description><![CDATA[Lær at male med olie- eller akrylmaling hos FOF Aalborg. Få individuel vejledning, udvikl dine maleteknikker og find glæden ved at male. Alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/malerkursus-maleri-med-olie-og-akryl?holdnr=27105961</g:link>
+      <g:image_link>https://www.fof.dk/media/4rkf1dq4/akryl-og-olie-maling.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1205.00 DKK</g:price>
+      <g:price>2205.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Engelsk</g:custom_label_2>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
+      <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
+      <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135420</g:id>
@@ -1087,26 +1132,26 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105040</g:id>
-      <g:title><![CDATA[Slip fantasien løs med doodles]]></g:title>
-      <g:description><![CDATA[Elsker du at doodle og tegne? Kom med på et hyggeligt tegnekursus hos FOF Aalborg, hvor du kan udfolde din kreativitet i dit eget tempo og fællesskab.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/slip-fantasien-loes-med-doodles?holdnr=27105040</g:link>
-      <g:image_link>https://www.fof.dk/media/guhnyfb5/tegn-avatar.png?width=1200</g:image_link>
+      <g:id>AAL-27105962</g:id>
+      <g:title><![CDATA[Malerkursus – maleri med olie og akryl]]></g:title>
+      <g:description><![CDATA[Lær at male med olie- eller akrylmaling hos FOF Aalborg. Få individuel vejledning, udvikl dine maleteknikker og find glæden ved at male. Alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/malerkursus-maleri-med-olie-og-akryl?holdnr=27105962</g:link>
+      <g:image_link>https://www.fof.dk/media/4rkf1dq4/akryl-og-olie-maling.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>890.00 DKK</g:price>
+      <g:price>2205.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
+      <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
+      <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135323</g:id>
@@ -1128,6 +1173,28 @@
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105040</g:id>
+      <g:title><![CDATA[Slip fantasien løs med doodles]]></g:title>
+      <g:description><![CDATA[Elsker du at doodle og tegne? Kom med på et hyggeligt tegnekursus hos FOF Aalborg, hvor du kan udfolde din kreativitet i dit eget tempo og fællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/slip-fantasien-loes-med-doodles?holdnr=27105040</g:link>
+      <g:image_link>https://www.fof.dk/media/guhnyfb5/tegn-avatar.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>890.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135410</g:id>
@@ -1194,6 +1261,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27135400</g:id>
+      <g:title><![CDATA[Japansk Begynder]]></g:title>
+      <g:description><![CDATA[Lær japansk fra bunden i Aalborg, start dit japanske sprogfundament fra bunden. Lær alfabet, udtale og gloser i trygge rammer. Tilmeld dig hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/japansk-begynder?holdnr=27135400</g:link>
+      <g:image_link>https://www.fof.dk/media/1cgdvdiq/japansksprog.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Japansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Japansk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27135317</g:id>
       <g:title><![CDATA[Italiensk A2]]></g:title>
       <g:description><![CDATA[Tag italiensk A2 i Aalborg hos FOF og få selvtillid til at føre små samtaler på italiensk. Bliv mere flydende og brug sproget aktivt på rejser og i hverdagen.]]></g:description>
@@ -1231,27 +1319,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135400</g:id>
-      <g:title><![CDATA[Japansk Begynder]]></g:title>
-      <g:description><![CDATA[Lær japansk fra bunden i Aalborg, start dit japanske sprogfundament fra bunden. Lær alfabet, udtale og gloser i trygge rammer. Tilmeld dig hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/japansk-begynder?holdnr=27135400</g:link>
-      <g:image_link>https://www.fof.dk/media/1cgdvdiq/japansksprog.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Japansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Japansk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -1299,26 +1366,25 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120605</g:id>
-      <g:title><![CDATA[Breathwork - hensynstagende]]></g:title>
-      <g:description><![CDATA[Find ro med breathwork hos FOF Aalborg. Lær guidede åndedrætsøvelser, der kan mindske stress og spændinger og give mere velvære i hverdagen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/breathwork-hensynstagende?holdnr=27120605</g:link>
-      <g:image_link>https://www.fof.dk/media/nrxnv5rf/vejrtraening.png?width=1200</g:image_link>
+      <g:id>AAL-27135324</g:id>
+      <g:title><![CDATA[Italiensk B1]]></g:title>
+      <g:description><![CDATA[Styrk dit italiensk i Aalborg på øvet niveau. Udvid ordforråd, forstå mere og bliv tryggere i samtale og skrift. Lær i et trygt miljø og kom godt videre med sproget.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/italiensk-b1?holdnr=27135324</g:link>
+      <g:image_link>https://www.fof.dk/media/24lob4jl/italiensk.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>835.00 DKK</g:price>
+      <g:price>1295.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105265</g:id>
@@ -1363,25 +1429,26 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27135324</g:id>
-      <g:title><![CDATA[Italiensk B1]]></g:title>
-      <g:description><![CDATA[Styrk dit italiensk i Aalborg på øvet niveau. Udvid ordforråd, forstå mere og bliv tryggere i samtale og skrift. Lær i et trygt miljø og kom godt videre med sproget.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/italiensk-b1?holdnr=27135324</g:link>
-      <g:image_link>https://www.fof.dk/media/24lob4jl/italiensk.jpg?width=1200</g:image_link>
+      <g:id>AAL-27120605</g:id>
+      <g:title><![CDATA[Breathwork - hensynstagende]]></g:title>
+      <g:description><![CDATA[Find ro med breathwork hos FOF Aalborg. Lær guidede åndedrætsøvelser, der kan mindske stress og spændinger og give mere velvære i hverdagen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/breathwork-hensynstagende?holdnr=27120605</g:link>
+      <g:image_link>https://www.fof.dk/media/nrxnv5rf/vejrtraening.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1295.00 DKK</g:price>
+      <g:price>835.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-26270112</g:id>
@@ -1470,11 +1537,11 @@
       <g:internal_label>['Foredrag','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120163</g:id>
-      <g:title><![CDATA[Yoga for alle *]]></g:title>
-      <g:description><![CDATA[Dyrk yoga i Aalborg hos FOF Aalborg. Et yogakursus for alle niveauer med fokus på styrke, smidighed, ro og balance. Skab ny energi gennem nærværende yoga.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-for-alle?holdnr=27120163</g:link>
-      <g:image_link>https://www.fof.dk/media/0qloi5ov/yoga_5yoga.jpg?width=1200</g:image_link>
+      <g:id>AAL-27120234</g:id>
+      <g:title><![CDATA[Yoga for mænd *]]></g:title>
+      <g:description><![CDATA[Bliv stærkere, mere smidig og få større kropsbevidsthed med Yoga for mænd hos FOF Aalborg. Hatha Yoga for både begyndere og øvede i Aalborg.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-for-maend-med-victoria-nord?holdnr=27120234</g:link>
+      <g:image_link>https://www.fof.dk/media/pq0pbfs2/yoga_mandyoga.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1430.00 DKK</g:price>
@@ -1491,11 +1558,11 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120234</g:id>
-      <g:title><![CDATA[Yoga for mænd *]]></g:title>
-      <g:description><![CDATA[Bliv stærkere, mere smidig og få større kropsbevidsthed med Yoga for mænd hos FOF Aalborg. Hatha Yoga for både begyndere og øvede i Aalborg.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-for-maend-med-victoria-nord?holdnr=27120234</g:link>
-      <g:image_link>https://www.fof.dk/media/pq0pbfs2/yoga_mandyoga.jpg?width=1200</g:image_link>
+      <g:id>AAL-27120163</g:id>
+      <g:title><![CDATA[Yoga for alle *]]></g:title>
+      <g:description><![CDATA[Dyrk yoga i Aalborg hos FOF Aalborg. Et yogakursus for alle niveauer med fokus på styrke, smidighed, ro og balance. Skab ny energi gennem nærværende yoga.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/yoga-for-alle?holdnr=27120163</g:link>
+      <g:image_link>https://www.fof.dk/media/0qloi5ov/yoga_5yoga.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1430.00 DKK</g:price>
@@ -1533,6 +1600,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27120055</g:id>
+      <g:title><![CDATA[Pilates - Let øvet/øvet *]]></g:title>
+      <g:description><![CDATA[Udvikl din pilates hos FOF Aalborg. Pilates for let øvede og øvede med fokus på styrke, balance, kropsbevidsthed og åndedræt. Tilmeld dig i Aalborg.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/pilates-let-oevede-og-oevede?holdnr=27120055</g:link>
+      <g:image_link>https://www.fof.dk/media/quohdmgm/pilates_3pilates.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1720.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105043</g:id>
       <g:title><![CDATA[Klassisk tegning - Styrk din streg]]></g:title>
       <g:description><![CDATA[Lær klassisk tegning hos FOF Aalborg. Få styr på proportioner, perspektiv, croquis og figurtegning på et inspirerende tegnekursus i Aalborg for både begyndere og let øvede.]]></g:description>
@@ -1555,53 +1643,11 @@
       <g:internal_label>['Nyhed','Kulturpas','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120055</g:id>
-      <g:title><![CDATA[Pilates - Let øvet/øvet *]]></g:title>
-      <g:description><![CDATA[Udvikl din pilates hos FOF Aalborg. Pilates for let øvede og øvede med fokus på styrke, balance, kropsbevidsthed og åndedræt. Tilmeld dig i Aalborg.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/pilates-let-oevede-og-oevede?holdnr=27120055</g:link>
-      <g:image_link>https://www.fof.dk/media/quohdmgm/pilates_3pilates.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1720.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27135316</g:id>
       <g:title><![CDATA[Italiensk A1]]></g:title>
       <g:description><![CDATA[Byg videre i Aalborg italiensk A1 Basic. Lær at tale om fortid og fremtid, forstå dagligdags italiensk og rejse med selvtillid. Tryg undervisning hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/italiensk-a1?holdnr=27135316</g:link>
       <g:image_link>https://www.fof.dk/media/h0anzep5/italien_3italiensk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1295.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135302</g:id>
-      <g:title><![CDATA[Italiensk A1 - Basic]]></g:title>
-      <g:description><![CDATA[Dette Italienskhold i Aalborg er for dig, der ønsker at blive mere sikker i at tale og forstå sproget. Trygt, sjovt og levende undervisning hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/italiensk-a1-basic?holdnr=27135302</g:link>
-      <g:image_link>https://www.fof.dk/media/20mpqilc/italien_1italiensk.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1295.00 DKK</g:price>
@@ -1634,6 +1680,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Russisk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135302</g:id>
+      <g:title><![CDATA[Italiensk A1 - Basic]]></g:title>
+      <g:description><![CDATA[Dette Italienskhold i Aalborg er for dig, der ønsker at blive mere sikker i at tale og forstå sproget. Trygt, sjovt og levende undervisning hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/italiensk-a1-basic?holdnr=27135302</g:link>
+      <g:image_link>https://www.fof.dk/media/20mpqilc/italien_1italiensk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1295.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -1748,6 +1815,28 @@
       <g:internal_label>['Kreativ Boulevarden','Nyhed','Aalborg']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105501</g:id>
+      <g:title><![CDATA[Keramik og fordybelse - hensynstagende]]></g:title>
+      <g:description><![CDATA[Deltag i et hensyntagende keramikkursus i Aalborg hos FOF Aalborg. Små hold, tryg undervisning og individuel vejledning i keramik og drejning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-og-fordybelse-hensynstagende?holdnr=27105501</g:link>
+      <g:image_link>https://www.fof.dk/media/grfcpz4z/img_7993.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>765.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27135202</g:id>
       <g:title><![CDATA[Spansk Begynder]]></g:title>
       <g:description><![CDATA[Lær spansk i Aalborg helt fra bunden. Få styr på gloser, udtale og små sætninger i trygge rammer hos FOF Aftenskolen.]]></g:description>
@@ -1769,22 +1858,22 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27135685</g:id>
-      <g:title><![CDATA[Thai A1]]></g:title>
-      <g:description><![CDATA[Lær thailandsk i Aalborg på A1-niveau. Udvid ordforrådet, få styr på korte samtaler og brug sproget på rejser og i hverdagen. Tryg undervisning for let øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/thai-a1?holdnr=27135685</g:link>
-      <g:image_link>https://www.fof.dk/media/ysgjds2w/thai_1.jpg?width=1200</g:image_link>
+      <g:id>AAL-27130330</g:id>
+      <g:title><![CDATA[Sang for øvede]]></g:title>
+      <g:description><![CDATA[Udvikl din stemme med sangundervisning i Aalborg hos FOF Aalborg. Lær bedre sangteknik, åndedræt og stemmekontrol på små hold med individuel feedback.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-oevede?holdnr=27130330</g:link>
+      <g:image_link>https://www.fof.dk/media/yx5hlwjw/sang_2.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
+      <g:price>1420.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Thai</g:product_type>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Thai</g:custom_label_2>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -1811,22 +1900,22 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27130330</g:id>
-      <g:title><![CDATA[Sang for øvede]]></g:title>
-      <g:description><![CDATA[Udvikl din stemme med sangundervisning i Aalborg hos FOF Aalborg. Lær bedre sangteknik, åndedræt og stemmekontrol på små hold med individuel feedback.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-oevede?holdnr=27130330</g:link>
-      <g:image_link>https://www.fof.dk/media/yx5hlwjw/sang_2.jpg?width=1200</g:image_link>
+      <g:id>AAL-27135685</g:id>
+      <g:title><![CDATA[Thai A1]]></g:title>
+      <g:description><![CDATA[Lær thailandsk i Aalborg på A1-niveau. Udvid ordforrådet, få styr på korte samtaler og brug sproget på rejser og i hverdagen. Tryg undervisning for let øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/thai-a1?holdnr=27135685</g:link>
+      <g:image_link>https://www.fof.dk/media/ysgjds2w/thai_1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1420.00 DKK</g:price>
+      <g:price>1115.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Aalborg</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:product_type>Kurser &gt; Sprog &gt; Thai</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Thai</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -2042,49 +2131,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27135219</g:id>
-      <g:title><![CDATA[Spansk A1-A2 repetition]]></g:title>
-      <g:description><![CDATA[Genopfrisk dit spanske i Aalborg i et trygt tempo. Repetition af niveauer og pensum styrker sikkerheden og gør dig klar til næste skridt. Tilmeld dig hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/spansk-repetiton?holdnr=27135219</g:link>
-      <g:image_link>https://www.fof.dk/media/kxlnfpab/spansk-fof-aalborg.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1385.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Spansk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kulturpas</g:custom_label_3>
-      <g:internal_label>['Kulturpas','Musik, sprog og nye interesser','Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27130313</g:id>
-      <g:title><![CDATA[Sang for begyndere]]></g:title>
-      <g:description><![CDATA[Lær at synge med større frihed og selvtillid. Sangundervisning for begyndere hos FOF Aalborg med fokus på åndedræt, stemmeteknik og sangglæde på små hold.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-begyndere?holdnr=27130313</g:link>
-      <g:image_link>https://www.fof.dk/media/yxsnbd2r/sang_1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1420.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27135255</g:id>
       <g:title><![CDATA[Brasiliansk portugisisk A1]]></g:title>
       <g:description><![CDATA[Lær brasiliansk portugisisk fra bunden hos FOF Aalborg. Få styr på udtale, gloser og enkle samtaler i et trygt tempo. Tilmeld dig kurset her.]]></g:description>
@@ -2125,6 +2171,49 @@
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27130313</g:id>
+      <g:title><![CDATA[Sang for begyndere]]></g:title>
+      <g:description><![CDATA[Lær at synge med større frihed og selvtillid. Sangundervisning for begyndere hos FOF Aalborg med fokus på åndedræt, stemmeteknik og sangglæde på små hold.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-begyndere?holdnr=27130313</g:link>
+      <g:image_link>https://www.fof.dk/media/yxsnbd2r/sang_1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135219</g:id>
+      <g:title><![CDATA[Spansk A1-A2 repetition]]></g:title>
+      <g:description><![CDATA[Genopfrisk dit spanske i Aalborg i et trygt tempo. Repetition af niveauer og pensum styrker sikkerheden og gør dig klar til næste skridt. Tilmeld dig hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/spansk-repetiton?holdnr=27135219</g:link>
+      <g:image_link>https://www.fof.dk/media/kxlnfpab/spansk-fof-aalborg.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1385.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Spansk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kulturpas</g:custom_label_3>
+      <g:internal_label>['Kulturpas','Musik, sprog og nye interesser','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135900</g:id>
@@ -2190,27 +2279,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105010</g:id>
-      <g:title><![CDATA[Akrylmaleri]]></g:title>
-      <g:description><![CDATA[Lær at male med akrylmaling på et inspirerende malerkursus hos FOF Aalborg. Få styr på akrylmaleri, teknikker, farvelære og komposition – for begyndere og let øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/akrylmaleri?holdnr=27105010</g:link>
-      <g:image_link>https://www.fof.dk/media/drgfm0xs/maleri_1kreativ.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2185.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27135211</g:id>
       <g:title><![CDATA[Spansk A1 ]]></g:title>
       <g:description><![CDATA[Spanskkursus i Aalborg, Lær A1-niveau hos FOF Aftenskolen. Få styr på nutid, førnutid og fremtid og tal trygt på ferien. ]]></g:description>
@@ -2227,6 +2295,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Spansk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105010</g:id>
+      <g:title><![CDATA[Akrylmaleri]]></g:title>
+      <g:description><![CDATA[Lær at male med akrylmaling på et inspirerende malerkursus hos FOF Aalborg. Få styr på akrylmaleri, teknikker, farvelære og komposition – for begyndere og let øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/akrylmaleri?holdnr=27105010</g:link>
+      <g:image_link>https://www.fof.dk/media/drgfm0xs/maleri_1kreativ.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2185.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -2275,6 +2364,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27130322</g:id>
+      <g:title><![CDATA[Sang for begyndere]]></g:title>
+      <g:description><![CDATA[Lær at synge med større frihed og selvtillid. Sangundervisning for begyndere hos FOF Aalborg med fokus på åndedræt, stemmeteknik og sangglæde på små hold.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-begyndere?holdnr=27130322</g:link>
+      <g:image_link>https://www.fof.dk/media/yxsnbd2r/sang_1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27135355</g:id>
       <g:title><![CDATA[Kinesisk A1]]></g:title>
       <g:description><![CDATA[Lær kinesisk i Aalborg på A1-niveau og styrk udtale, ordforråd og hverdagssamtaler. Trygt, effektivt og for begyndere med lidt erfaring. Tilmeld dig og lær kinesisk med ro.]]></g:description>
@@ -2318,11 +2428,11 @@
       <g:internal_label>['Foredrag','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27130322</g:id>
-      <g:title><![CDATA[Sang for begyndere]]></g:title>
-      <g:description><![CDATA[Lær at synge med større frihed og selvtillid. Sangundervisning for begyndere hos FOF Aalborg med fokus på åndedræt, stemmeteknik og sangglæde på små hold.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-begyndere?holdnr=27130322</g:link>
-      <g:image_link>https://www.fof.dk/media/yxsnbd2r/sang_1.jpg?width=1200</g:image_link>
+      <g:id>AAL-27130335</g:id>
+      <g:title><![CDATA[Sang for øvede]]></g:title>
+      <g:description><![CDATA[Udvikl din stemme med sangundervisning i Aalborg hos FOF Aalborg. Lær bedre sangteknik, åndedræt og stemmekontrol på små hold med individuel feedback.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-oevede?holdnr=27130335</g:link>
+      <g:image_link>https://www.fof.dk/media/yx5hlwjw/sang_2.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1420.00 DKK</g:price>
@@ -2361,27 +2471,6 @@
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27130335</g:id>
-      <g:title><![CDATA[Sang for øvede]]></g:title>
-      <g:description><![CDATA[Udvikl din stemme med sangundervisning i Aalborg hos FOF Aalborg. Lær bedre sangteknik, åndedræt og stemmekontrol på små hold med individuel feedback.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/sang-for-oevede?holdnr=27130335</g:link>
-      <g:image_link>https://www.fof.dk/media/yx5hlwjw/sang_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1420.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27135318</g:id>
       <g:title><![CDATA[Italiensk A2]]></g:title>
       <g:description><![CDATA[Tag italiensk A2 i Aalborg hos FOF og få selvtillid til at føre små samtaler på italiensk. Bliv mere flydende og brug sproget aktivt på rejser og i hverdagen.]]></g:description>
@@ -2398,6 +2487,70 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27110010</g:id>
+      <g:title><![CDATA[Basiskøkkenet]]></g:title>
+      <g:description><![CDATA[Lær at lave nem og velsmagende mad på et madlavningskursus hos FOF Aalborg. Få tips, teknikker og inspiration til hverdagsmad i et hyggeligt fællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/basiskoekkenet?holdnr=27110010</g:link>
+      <g:image_link>https://www.fof.dk/media/sfppazky/basismad.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>910.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Madfællesskab</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Madfællesskab</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Aalborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135156</g:id>
+      <g:title><![CDATA[Fransk A1 - Basic]]></g:title>
+      <g:description><![CDATA[Bliv tryg i hverdagsfransk. Lær at tale og forstå enkle sætninger på A1-niveau. Tryg undervisning med fokus på brugbart sprog og rejselyst.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fransk-a1-basic?holdnr=27135156</g:link>
+      <g:image_link>https://www.fof.dk/media/3ntalqiq/fransk_2fransk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135150</g:id>
+      <g:title><![CDATA[Fransk Begynder]]></g:title>
+      <g:description><![CDATA[Lær fransk i Aalborg fra bunden i et trygt tempo. Få styr på udtale, tal og små sætninger med erfarne undervisere. Tilmeld dig et fransk begynderkursus i Aalborg hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fransk-a-begynder?holdnr=27135150</g:link>
+      <g:image_link>https://www.fof.dk/media/v5en4rgn/fransk_1fransk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -2423,48 +2576,6 @@
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135150</g:id>
-      <g:title><![CDATA[Fransk Begynder]]></g:title>
-      <g:description><![CDATA[Lær fransk i Aalborg fra bunden i et trygt tempo. Få styr på udtale, tal og små sætninger med erfarne undervisere. Tilmeld dig et fransk begynderkursus i Aalborg hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fransk-a-begynder?holdnr=27135150</g:link>
-      <g:image_link>https://www.fof.dk/media/v5en4rgn/fransk_1fransk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135156</g:id>
-      <g:title><![CDATA[Fransk A1 - Basic]]></g:title>
-      <g:description><![CDATA[Bliv tryg i hverdagsfransk. Lær at tale og forstå enkle sætninger på A1-niveau. Tryg undervisning med fokus på brugbart sprog og rejselyst.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fransk-a1-basic?holdnr=27135156</g:link>
-      <g:image_link>https://www.fof.dk/media/3ntalqiq/fransk_2fransk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135210</g:id>
@@ -2551,6 +2662,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27135125</g:id>
+      <g:title><![CDATA[Tysk B1]]></g:title>
+      <g:description><![CDATA[Lær tysk i Aalborg. For dig, der vil tale og forstå mere sikkert. Udvid ordforråd, styrk grammatik og bliv tryg i hverdagsdialoger. Tilmeld dig og lær i trygge rammer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/tysk-b1?holdnr=27135125</g:link>
+      <g:image_link>https://www.fof.dk/media/wando420/tyskalnd_2tysk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-26270213</g:id>
       <g:title><![CDATA[Himmeldrømmeren]]></g:title>
       <g:description><![CDATA[Oplev et aktuelt foredrag hos FOF Aalborg om krigen i Ukraine, unge i krig og droneteknologi. Med udgangspunkt i romanen Himmeldrømmeren.]]></g:description>
@@ -2571,27 +2703,6 @@
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Foredrag</g:custom_label_3>
       <g:internal_label>['Foredrag','Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135125</g:id>
-      <g:title><![CDATA[Tysk B1]]></g:title>
-      <g:description><![CDATA[Lær tysk i Aalborg. For dig, der vil tale og forstå mere sikkert. Udvid ordforråd, styrk grammatik og bliv tryg i hverdagsdialoger. Tilmeld dig og lær i trygge rammer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/tysk-b1?holdnr=27135125</g:link>
-      <g:image_link>https://www.fof.dk/media/wando420/tyskalnd_2tysk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135315</g:id>
@@ -2832,6 +2943,28 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27110011</g:id>
+      <g:title><![CDATA[Jorden Rundt i køkkenet]]></g:title>
+      <g:description><![CDATA[Tag med på et madlavningskursus hos FOF Aalborg, hvor vi laver retter fra hele verden og danske egnsretter. Lær nye teknikker, råvarer og smagsoplevelser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/jorden-rundt-i-koekkenet?holdnr=27110011</g:link>
+      <g:image_link>https://www.fof.dk/media/ijbcgsd0/mad-jorden-rundt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>910.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Verdenskøkkenet</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105973</g:id>
       <g:title><![CDATA[Linoleumstryk]]></g:title>
       <g:description><![CDATA[Lær linoleumstryk hos FOF Aalborg. Få en introduktion til skæreteknikker, materialer og trykning på et kreativt kursus for begyndere.]]></g:description>
@@ -2854,27 +2987,6 @@
       <g:internal_label>['Nyhed','Kreativ Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27120246</g:id>
-      <g:title><![CDATA[Workshop: Bioenergetiske kropsøvelser]]></g:title>
-      <g:description><![CDATA[Prøv bioenergetiske kropsøvelser hos FOF Aalborg. Oplev øvelser, der kan løsne spændinger, styrke kropsbevidstheden og skabe mere ro, energi og balance.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/workshop-bioenergetiske-kropsoevelser?holdnr=27120246</g:link>
-      <g:image_link>https://www.fof.dk/media/foaluqq3/afslapning.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>295.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105082</g:id>
       <g:title><![CDATA[Keramik: 3-dages workshop - Frie hænder]]></g:title>
       <g:description><![CDATA[Udfold din kreativitet på Frie hænder – et 3-dages keramik kursus hos FOF Aalborg. Lær modellering, håndbygning og glasering i et inspirerende keramikværksted i Aalborg.]]></g:description>
@@ -2895,6 +3007,27 @@
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27120246</g:id>
+      <g:title><![CDATA[Workshop: Bioenergetiske kropsøvelser]]></g:title>
+      <g:description><![CDATA[Prøv bioenergetiske kropsøvelser hos FOF Aalborg. Oplev øvelser, der kan løsne spændinger, styrke kropsbevidstheden og skabe mere ro, energi og balance.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/workshop-bioenergetiske-kropsoevelser?holdnr=27120246</g:link>
+      <g:image_link>https://www.fof.dk/media/foaluqq3/afslapning.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>295.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105083</g:id>
@@ -3466,28 +3599,6 @@
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105255</g:id>
-      <g:title><![CDATA[Workshop - Mosaikhækling]]></g:title>
-      <g:description><![CDATA[Lær mosaikhækling på en kreativ hækleworkshop hos FOF Aalborg. Design dine egne mønstre, lær teknikken og kom godt i gang med dit eget projekt.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/workshop-mosaikhaekling?holdnr=27105255</g:link>
-      <g:image_link>https://www.fof.dk/media/4zbdsf5u/mosaik-haekling.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>405.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndarbejde</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105084</g:id>
       <g:title><![CDATA[Keramik: 3-dages workshop - Frie hænder]]></g:title>
       <g:description><![CDATA[Udfold din kreativitet på Frie hænder – et 3-dages keramik kursus hos FOF Aalborg. Lær modellering, håndbygning og glasering i et inspirerende keramikværksted i Aalborg.]]></g:description>
@@ -3508,6 +3619,28 @@
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105255</g:id>
+      <g:title><![CDATA[Workshop - Mosaikhækling]]></g:title>
+      <g:description><![CDATA[Lær mosaikhækling på en kreativ hækleworkshop hos FOF Aalborg. Design dine egne mønstre, lær teknikken og kom godt i gang med dit eget projekt.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/workshop-mosaikhaekling?holdnr=27105255</g:link>
+      <g:image_link>https://www.fof.dk/media/4zbdsf5u/mosaik-haekling.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>405.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105085</g:id>
@@ -4230,28 +4363,6 @@
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105974</g:id>
-      <g:title><![CDATA[Linoleumstryk]]></g:title>
-      <g:description><![CDATA[Lær linoleumstryk hos FOF Aalborg. Få en introduktion til skæreteknikker, materialer og trykning på et kreativt kursus for begyndere.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/linoleumstryk?holdnr=27105974</g:link>
-      <g:image_link>https://www.fof.dk/media/xsiaf0cc/linoleumstryk.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>655.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-06-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Kreativ Boulevarden','Aalborg']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105088</g:id>
       <g:title><![CDATA[Keramik: 3-dages workshop - Frie hænder]]></g:title>
       <g:description><![CDATA[Udfold din kreativitet på Frie hænder – et 3-dages keramik kursus hos FOF Aalborg. Lær modellering, håndbygning og glasering i et inspirerende keramikværksted i Aalborg.]]></g:description>
@@ -4272,6 +4383,28 @@
       <g:start_date>2027-06-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105974</g:id>
+      <g:title><![CDATA[Linoleumstryk]]></g:title>
+      <g:description><![CDATA[Lær linoleumstryk hos FOF Aalborg. Få en introduktion til skæreteknikker, materialer og trykning på et kreativt kursus for begyndere.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/linoleumstryk?holdnr=27105974</g:link>
+      <g:image_link>https://www.fof.dk/media/xsiaf0cc/linoleumstryk.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>655.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-06-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Kreativ Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27190202</g:id>

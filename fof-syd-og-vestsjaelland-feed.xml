@@ -706,8 +706,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Familie','Næstved']</g:internal_label>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved','Kalender - Januar','Nyhed','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-646127</g:id>
@@ -1106,28 +1106,6 @@
       <g:internal_label>['Sorø','Familie']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-845627</g:id>
-      <g:title><![CDATA[Breathwork - workshop for krop og sind]]></g:title>
-      <g:description><![CDATA[Oplev breathwork på en 2-timers workshop i Næstved, Ringsted eller Sorø. Gennem guidede åndedrætsøvelser arbejder vi med ro, nærvær, frihed og mod.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/breathwork-workshop?holdnr=845627</g:link>
-      <g:image_link>https://www.fof.dk/media/odklf3dj/breathwork-workshop-motion-og-sundhed-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>365.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Mindfulness og meditation</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
-      <g:custom_label_4>Næstved</g:custom_label_4>
-      <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Næstved</g:custom_label_3>
-      <g:internal_label>['Næstved']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-107327</g:id>
       <g:title><![CDATA[Vinforedrag med smagning]]></g:title>
       <g:description><![CDATA[Gå til vinsmagning i Slagelse hos FOF. Lær om druer, vinområder og smagsnuancer, smag forskellige vine, og del din interesse med andre vinelskere.]]></g:description>
@@ -1148,6 +1126,28 @@
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Foredrag','Vinsmagning']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-845627</g:id>
+      <g:title><![CDATA[Breathwork - workshop for krop og sind]]></g:title>
+      <g:description><![CDATA[Oplev breathwork på en 2-timers workshop i Næstved, Ringsted eller Sorø. Gennem guidede åndedrætsøvelser arbejder vi med ro, nærvær, frihed og mod.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/breathwork-workshop?holdnr=845627</g:link>
+      <g:image_link>https://www.fof.dk/media/odklf3dj/breathwork-workshop-motion-og-sundhed-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>365.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Mindfulness og meditation</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-307027</g:id>
@@ -1410,8 +1410,8 @@
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-02-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Tema - Asien','Slagelse']</g:internal_label>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Nyhed','Tema - Asien']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-185827</g:id>
@@ -1498,8 +1498,8 @@
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-02-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Tema - Asien','Næstved']</g:internal_label>
+      <g:custom_label_3>Næstved</g:custom_label_3>
+      <g:internal_label>['Næstved','Nyhed','Tema - Asien']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-186227</g:id>
@@ -1678,28 +1678,6 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-685227</g:id>
-      <g:title><![CDATA[Sushi]]></g:title>
-      <g:description><![CDATA[Lær at lave sushi fra bunden på et sushikursus for begyndere i Slagelse, Næstved eller Ringsted. Vi arbejder med sushiris, maki og inside-out-ruller.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sushi?holdnr=685227</g:link>
-      <g:image_link>https://www.fof.dk/media/4dibuvk0/sushi-madkursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>335.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Asiatisk mad</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Asiatisk mad</g:custom_label_2>
-      <g:custom_label_4>Ringsted</g:custom_label_4>
-      <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Tema - Asien','Ringsted']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-365027</g:id>
       <g:title><![CDATA[Beskæring af frugttræer og buske]]></g:title>
       <g:description><![CDATA[Lær om valg, plantning og beskæring af frugttræer og buske. Få kyndig vejledning og hyggelig eftermiddag med kaffe og kage hos FOF i Broby ved Sorø.]]></g:description>
@@ -1720,6 +1698,28 @@
       <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sorø</g:custom_label_3>
       <g:internal_label>['Sorø']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-685227</g:id>
+      <g:title><![CDATA[Sushi]]></g:title>
+      <g:description><![CDATA[Lær at lave sushi fra bunden på et sushikursus for begyndere i Slagelse, Næstved eller Ringsted. Vi arbejder med sushiris, maki og inside-out-ruller.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sushi?holdnr=685227</g:link>
+      <g:image_link>https://www.fof.dk/media/4dibuvk0/sushi-madkursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>335.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Asiatisk mad</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Asiatisk mad</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ringsted</g:custom_label_3>
+      <g:internal_label>['Ringsted','Nyhed','Tema - Asien']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-665127</g:id>
@@ -2118,6 +2118,27 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-425127</g:id>
+      <g:title><![CDATA[Babysvømning]]></g:title>
+      <g:description><![CDATA[Babysvømning i trygge rammer i Næstved Svømmehal og på SANO i Skælskør. Styrk din babys motorik gennem leg, sang og bevægelse i vandet. Tilmeld jer et hold hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babysvoemning?holdnr=425127</g:link>
+      <g:image_link>https://www.fof.dk/media/iqykerrk/babysvoemning-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>945.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
+      <g:custom_label_4>Skælskør</g:custom_label_4>
+      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Skælskør']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-695327</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
       <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
@@ -2138,27 +2159,6 @@
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-425127</g:id>
-      <g:title><![CDATA[Babysvømning]]></g:title>
-      <g:description><![CDATA[Babysvømning i trygge rammer i Næstved Svømmehal og på SANO i Skælskør. Styrk din babys motorik gennem leg, sang og bevægelse i vandet. Tilmeld jer et hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babysvoemning?holdnr=425127</g:link>
-      <g:image_link>https://www.fof.dk/media/iqykerrk/babysvoemning-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>945.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Skælskør</g:custom_label_4>
-      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Skælskør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-105327</g:id>
@@ -2293,28 +2293,6 @@
       <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-185427</g:id>
-      <g:title><![CDATA[Thailandsk mad]]></g:title>
-      <g:description><![CDATA[Lær at lave thailandsk mad fra bunden på et hyggeligt madlavningskursus. Lav en lækker 3-retters menu med FOF i Slagelse, Næstved eller Ringsted.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/thailandsk-mad?holdnr=185427</g:link>
-      <g:image_link>https://www.fof.dk/media/ga3klqik/thailandsk-mad-kursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>335.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Asiatisk mad</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Asiatisk mad</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Tema - Asien','Nyhed']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-305127</g:id>
       <g:title><![CDATA[Olivenolie - Foredrag med smagning]]></g:title>
       <g:description><![CDATA[Kom til foredrag og smagning i Sorø og hør om italiensk olivenolie fra Umbrien. Smag flere forskellige olier og få indsigt i høst, presning og kvalitet. Tilmeld dig her]]></g:description>
@@ -2335,6 +2313,28 @@
       <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sorø</g:custom_label_3>
       <g:internal_label>['Sorø','Foredrag']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-185427</g:id>
+      <g:title><![CDATA[Thailandsk mad]]></g:title>
+      <g:description><![CDATA[Lær at lave thailandsk mad fra bunden på et hyggeligt madlavningskursus. Lav en lækker 3-retters menu med FOF i Slagelse, Næstved eller Ringsted.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/thailandsk-mad?holdnr=185427</g:link>
+      <g:image_link>https://www.fof.dk/media/ga3klqik/thailandsk-mad-kursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>335.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Asiatisk mad</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Asiatisk mad</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Tema - Asien','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-705727</g:id>

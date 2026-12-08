@@ -372,6 +372,28 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-271005</g:id>
+      <g:title><![CDATA[Yoga for alle]]></g:title>
+      <g:description><![CDATA[Yoga i Horsens, Vejle og omegn. Find yogahold hos FOF i Barrit, Hedensted og Skanderborg. Blid træning, ro i kroppen og plads til alle.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-alle?holdnr=271005</g:link>
+      <g:image_link>https://www.fof.dk/media/jthbhisv/yoga-for-alle-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1300.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Skanderborg</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kulturpas</g:custom_label_3>
+      <g:internal_label>['Kulturpas','Skanderborg']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-271503</g:id>
       <g:title><![CDATA[Hensyntagende Yoga for alle]]></g:title>
       <g:description><![CDATA[Blid yoga i Horsens på små hold. Hensyntagende undervisning med fokus på ro, balance, smidighed og personlig vejledning. Max. 7 deltagere.]]></g:description>
@@ -393,14 +415,14 @@
       <g:internal_label>['Skanderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-271005</g:id>
+      <g:id>SOJ-271001</g:id>
       <g:title><![CDATA[Yoga for alle]]></g:title>
       <g:description><![CDATA[Yoga i Horsens, Vejle og omegn. Find yogahold hos FOF i Barrit, Hedensted og Skanderborg. Blid træning, ro i kroppen og plads til alle.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-alle?holdnr=271005</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-alle?holdnr=271001</g:link>
       <g:image_link>https://www.fof.dk/media/jthbhisv/yoga-for-alle-fof-sydoestjylland.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1300.00 DKK</g:price>
+      <g:price>900.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøstjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
@@ -434,28 +456,6 @@
       <g:custom_label_4>Juelsminde</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:internal_label>['Juelsminde']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-271001</g:id>
-      <g:title><![CDATA[Yoga for alle]]></g:title>
-      <g:description><![CDATA[Yoga i Horsens, Vejle og omegn. Find yogahold hos FOF i Barrit, Hedensted og Skanderborg. Blid træning, ro i kroppen og plads til alle.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-alle?holdnr=271001</g:link>
-      <g:image_link>https://www.fof.dk/media/jthbhisv/yoga-for-alle-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>900.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Skanderborg</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kulturpas</g:custom_label_3>
-      <g:internal_label>['Kulturpas','Skanderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-272791</g:id>
@@ -650,27 +650,6 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-272003</g:id>
-      <g:title><![CDATA[Blid Yoga for alle]]></g:title>
-      <g:description><![CDATA[Gå til blid yoga i Vejle, Skanderborg og Hedensted. Skånsom og rolig yoga med fokus på afspænding, balance, smidighed og mental ro. Yoga for begyndere, letøvede og hensyn.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/blid-yoga?holdnr=272003</g:link>
-      <g:image_link>https://www.fof.dk/media/ewkl4hli/blid-yoga.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1015.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Barrit</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Barrit']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270021</g:id>
       <g:title><![CDATA[Yoga for alle]]></g:title>
       <g:description><![CDATA[Yoga i Horsens, Vejle og omegn. Find yogahold hos FOF i Barrit, Hedensted og Skanderborg. Blid træning, ro i kroppen og plads til alle.]]></g:description>
@@ -691,6 +670,27 @@
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kulturpas</g:custom_label_3>
       <g:internal_label>['Kulturpas','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-272003</g:id>
+      <g:title><![CDATA[Blid Yoga for alle]]></g:title>
+      <g:description><![CDATA[Gå til blid yoga i Vejle, Skanderborg og Hedensted. Skånsom og rolig yoga med fokus på afspænding, balance, smidighed og mental ro. Yoga for begyndere, letøvede og hensyn.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/blid-yoga?holdnr=272003</g:link>
+      <g:image_link>https://www.fof.dk/media/ewkl4hli/blid-yoga.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1015.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Barrit</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Barrit']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-272005</g:id>
@@ -757,6 +757,27 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-272002</g:id>
+      <g:title><![CDATA[Yoga for letøvede]]></g:title>
+      <g:description><![CDATA[Gå til yoga for letøvede i Horsens og Hornsyld. Rolig Hatha yoga med fokus på styrke, smidighed, balance, afspænding og kropsbevidsthed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/hatha-yoga-for-letoevede?holdnr=272002</g:link>
+      <g:image_link>https://www.fof.dk/media/0zhb1jxe/yoga-for-14-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>855.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Hornsyld</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Hornsyld']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-271091</g:id>
       <g:title><![CDATA[Qi gong for alle - Prøvetime]]></g:title>
       <g:description><![CDATA[Qi Gong hos FOF i Skanderborg er en fantastisk bevægelsesform, der integrer krop. sind og åndedræt.  ]]></g:description>
@@ -777,27 +798,6 @@
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Prøvetime</g:custom_label_3>
       <g:internal_label>['Prøvetime','Nyhed','Skanderborg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-272002</g:id>
-      <g:title><![CDATA[Yoga for letøvede]]></g:title>
-      <g:description><![CDATA[Gå til yoga for letøvede i Horsens og Hornsyld. Rolig Hatha yoga med fokus på styrke, smidighed, balance, afspænding og kropsbevidsthed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/hatha-yoga-for-letoevede?holdnr=272002</g:link>
-      <g:image_link>https://www.fof.dk/media/0zhb1jxe/yoga-for-14-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>855.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Hornsyld</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Hornsyld']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270151</g:id>
@@ -968,8 +968,8 @@
       <g:custom_label_2>Dans</g:custom_label_2>
       <g:custom_label_4>Vejle</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kulturpas</g:custom_label_3>
-      <g:internal_label>['Kulturpas','Vejle']</g:internal_label>
+      <g:custom_label_3>Workshops</g:custom_label_3>
+      <g:internal_label>['Workshops','Kulturpas','Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274600</g:id>
@@ -1036,6 +1036,27 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-270507</g:id>
+      <g:title><![CDATA[Fysio Pilates - øvede - Hensyn]]></g:title>
+      <g:description><![CDATA[Gå til Fysio Pilates i Horsens hos FOF. Skånsom træning med fokus på balance, core, kropskontrol og smidighed – velegnet til både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/fysio-pilates-oevede-helle-torp?holdnr=270507</g:link>
+      <g:image_link>https://www.fof.dk/media/kueipdvh/fysio-pilates-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1495.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-271600</g:id>
       <g:title><![CDATA[Klaverundervisning]]></g:title>
       <g:description><![CDATA[Lær at spille klaver hos FOF i Skanderborg. Klaverundervisning for begyndere og øvede, tilpasset dit niveau og dine musikalske interesser.]]></g:description>
@@ -1058,22 +1079,22 @@
       <g:internal_label>['Nyhed','Skanderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270507</g:id>
-      <g:title><![CDATA[Fysio Pilates - øvede - Hensyn]]></g:title>
-      <g:description><![CDATA[Gå til Fysio Pilates i Horsens hos FOF. Skånsom træning med fokus på balance, core, kropskontrol og smidighed – velegnet til både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/fysio-pilates-oevede-helle-torp?holdnr=270507</g:link>
-      <g:image_link>https://www.fof.dk/media/kueipdvh/fysio-pilates-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:id>SOJ-270072</g:id>
+      <g:title><![CDATA[Bevægelse i vand - kun for kvinder]]></g:title>
+      <g:description><![CDATA[Varmtvandstræning på Lindehøj i Horsens hos FOF. Skånsom vandtræning der styrker muskler og led. Ideel motion i vand ved fx ledsmerter, slidgigt og rygproblemer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/bevaegelse-i-vand-lindehoej?holdnr=270072</g:link>
+      <g:image_link>https://www.fof.dk/media/hnchp3h2/bassintraening-1-fof-sydoestjylland.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1495.00 DKK</g:price>
+      <g:price>1165.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøstjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
@@ -1095,27 +1116,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-270072</g:id>
-      <g:title><![CDATA[Bevægelse i vand - kun for kvinder]]></g:title>
-      <g:description><![CDATA[Varmtvandstræning på Lindehøj i Horsens hos FOF. Skånsom vandtræning der styrker muskler og led. Ideel motion i vand ved fx ledsmerter, slidgigt og rygproblemer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/bevaegelse-i-vand-lindehoej?holdnr=270072</g:link>
-      <g:image_link>https://www.fof.dk/media/hnchp3h2/bassintraening-1-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1165.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
@@ -1291,27 +1291,6 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270032</g:id>
-      <g:title><![CDATA[Yoga for seniorer]]></g:title>
-      <g:description><![CDATA[Dyrk Senior Yoga i Horsens. Blid og skånsom yoga for 60+ med fokus på balance, smidighed, styrke, bevægelighed og velvære.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-seniorer?holdnr=270032</g:link>
-      <g:image_link>https://www.fof.dk/media/3kpbtu4v/yoga-9-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1600.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274023</g:id>
       <g:title><![CDATA[Mindful Yoga og meditation]]></g:title>
       <g:description><![CDATA[Gå til mindful yoga i Skanderborg, Horsens og Daugård. Blid yoga med mindfulness, åndedræt og afspænding for mere ro, balance og velvære i hverdagen.]]></g:description>
@@ -1371,6 +1350,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270032</g:id>
+      <g:title><![CDATA[Yoga for seniorer]]></g:title>
+      <g:description><![CDATA[Dyrk Senior Yoga i Horsens. Blid og skånsom yoga for 60+ med fokus på balance, smidighed, styrke, bevægelighed og velvære.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-for-seniorer?holdnr=270032</g:link>
+      <g:image_link>https://www.fof.dk/media/3kpbtu4v/yoga-9-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1600.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
@@ -1697,28 +1697,6 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-272006</g:id>
-      <g:title><![CDATA[Dans og god motion 60 plus]]></g:title>
-      <g:description><![CDATA[Dans til hits fra 60'erne, 70'erne og 80'erne med dansemotion 60+ i Hedensted. Få god motion, styrk balancen og nyd fællesskabet. Ingen dansepartner nødvendig!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/dans-og-god-motion-60-plus?holdnr=272006</g:link>
-      <g:image_link>https://www.fof.dk/media/jgtfmvc5/dans-i-vejle.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>910.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Barrit</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Barrit']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270025</g:id>
       <g:title><![CDATA[Yoga for "finere" mænd]]></g:title>
       <g:description><![CDATA[Yoga for mænd i Horsens styrker kroppen, mindsker stress og øger smidighed.  Tilmeld dig og mærk forskellen. FOF Aftenskolen Sydøstjylland ]]></g:description>
@@ -1739,6 +1717,28 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-272006</g:id>
+      <g:title><![CDATA[Dans og god motion 60 plus]]></g:title>
+      <g:description><![CDATA[Dans til hits fra 60'erne, 70'erne og 80'erne med dansemotion 60+ i Hedensted. Få god motion, styrk balancen og nyd fællesskabet. Ingen dansepartner nødvendig!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/dans-og-god-motion-60-plus?holdnr=272006</g:link>
+      <g:image_link>https://www.fof.dk/media/jgtfmvc5/dans-i-vejle.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>910.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Barrit</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Barrit']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274240</g:id>
@@ -1763,27 +1763,6 @@
       <g:internal_label>['Workshops','Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270026</g:id>
-      <g:title><![CDATA[Yoga for alle - Krop, sind og åndedræt]]></g:title>
-      <g:description><![CDATA[Kom til Hatha Yoga i Horsens og få mere styrke, smidighed og ro i hverdagen. Klassisk yoga med fokus på balance, åndedræt og velvære for både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-krop-sind-og-aandedraet?holdnr=270026</g:link>
-      <g:image_link>https://www.fof.dk/media/djqboodc/yoga-for-alle-krop-sind-og-aandedraet.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>770.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274530</g:id>
       <g:title><![CDATA[Blid Yoga - Hensyn]]></g:title>
       <g:description><![CDATA[Gå til blid yoga i Vejle, Skanderborg og Hedensted. Skånsom og rolig yoga med fokus på afspænding, balance, smidighed og mental ro. Yoga for begyndere, letøvede og hensyn.]]></g:description>
@@ -1803,6 +1782,27 @@
       <g:custom_label_4>Vejle</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:internal_label>['Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270026</g:id>
+      <g:title><![CDATA[Yoga for alle - Krop, sind og åndedræt]]></g:title>
+      <g:description><![CDATA[Kom til Hatha Yoga i Horsens og få mere styrke, smidighed og ro i hverdagen. Klassisk yoga med fokus på balance, åndedræt og velvære for både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/yoga-krop-sind-og-aandedraet?holdnr=270026</g:link>
+      <g:image_link>https://www.fof.dk/media/djqboodc/yoga-for-alle-krop-sind-og-aandedraet.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>770.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270503</g:id>
@@ -1847,27 +1847,6 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270341</g:id>
-      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
-      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=270341</g:link>
-      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1300.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274532</g:id>
       <g:title><![CDATA[Yin Yoga - Hensyn]]></g:title>
       <g:description><![CDATA[Gå til yin yoga i Horsens og Vejle hos FOF. Oplev rolig og hensynstagende yoga med dybe stræk, afspænding og fokus på balance, nærvær og velvære.]]></g:description>
@@ -1910,26 +1889,25 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274056</g:id>
-      <g:title><![CDATA[Stærkere fødder ]]></g:title>
-      <g:description><![CDATA[Lær fodtræning i Vejle med fokus på styrke, stræk og massage af fødderne. Forbedr balance, bevægelighed og velvære gennem funktionelle øvelser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/staerkere-foedder?holdnr=274056</g:link>
-      <g:image_link>https://www.fof.dk/media/fgfd3xr1/staerkere-foedder-yoga.jpg?width=1200</g:image_link>
+      <g:id>SOJ-270341</g:id>
+      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
+      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=270341</g:link>
+      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>345.00 DKK</g:price>
+      <g:price>1300.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøstjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Vejle']</g:internal_label>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274242</g:id>
@@ -1952,6 +1930,28 @@
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Workshops</g:custom_label_3>
       <g:internal_label>['Workshops','Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274056</g:id>
+      <g:title><![CDATA[Stærkere fødder ]]></g:title>
+      <g:description><![CDATA[Lær fodtræning i Vejle med fokus på styrke, stræk og massage af fødderne. Forbedr balance, bevægelighed og velvære gennem funktionelle øvelser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/staerkere-foedder?holdnr=274056</g:link>
+      <g:image_link>https://www.fof.dk/media/fgfd3xr1/staerkere-foedder-yoga.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>345.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270347</g:id>
@@ -2365,28 +2365,6 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270040</g:id>
-      <g:title><![CDATA[Medi Yoga]]></g:title>
-      <g:description><![CDATA[Prøv MediYoga i Horsens hos FOF. Få ro, bedre søvn og mindre stress med meditativ yoga og åndedrætsøvelser. For begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/mediyoga?holdnr=270040</g:link>
-      <g:image_link>https://www.fof.dk/media/fknaupqn/yin-yoga.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>755.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274335</g:id>
       <g:title><![CDATA[Italiensk Øvet til rutineret B2]]></g:title>
       <g:description><![CDATA[For dig, der allerede behersker italiensk på et højt niveau og ønsker at styrke din kommunikation, udvide dit ordforråd og fordybe dig i italiensk kultur og samfund.]]></g:description>
@@ -2429,25 +2407,26 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274663</g:id>
-      <g:title><![CDATA[Guitar - bandsammenspil]]></g:title>
-      <g:description><![CDATA[Lær at spille musik sammen med andre på et sammenspilshold i Vejle. Spil guitar, bas, trommer og vokal sammen, og lær at arrangere sange som gruppe.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/guitar-bandsammenspil?holdnr=274663</g:link>
-      <g:image_link>https://www.fof.dk/media/3wwmnrwm/guitar-hold.jpg?width=1200</g:image_link>
+      <g:id>SOJ-270040</g:id>
+      <g:title><![CDATA[Medi Yoga]]></g:title>
+      <g:description><![CDATA[Prøv MediYoga i Horsens hos FOF. Få ro, bedre søvn og mindre stress med meditativ yoga og åndedrætsøvelser. For begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/mediyoga?holdnr=270040</g:link>
+      <g:image_link>https://www.fof.dk/media/fknaupqn/yin-yoga.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1610.00 DKK</g:price>
+      <g:price>755.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøstjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-271035</g:id>
@@ -2469,6 +2448,27 @@
       <g:custom_label_4>Skanderborg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Skanderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274663</g:id>
+      <g:title><![CDATA[Guitar - bandsammenspil]]></g:title>
+      <g:description><![CDATA[Lær at spille musik sammen med andre på et sammenspilshold i Vejle. Spil guitar, bas, trommer og vokal sammen, og lær at arrangere sange som gruppe.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/guitar-bandsammenspil?holdnr=274663</g:link>
+      <g:image_link>https://www.fof.dk/media/3wwmnrwm/guitar-hold.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1610.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270236</g:id>
@@ -2514,6 +2514,27 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-270456</g:id>
+      <g:title><![CDATA[Find dine aner - introduktion t.slægtsforskning]]></g:title>
+      <g:description><![CDATA[Lær slægtsforskning i Horsens hos FOF. Kursus for begyndere hvor du lærer at finde dine forfædre, bruge kirkebøger, folketællinger og online databaser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/find-dine-aner-introduktion-til-slaegtsforskning?holdnr=270456</g:link>
+      <g:image_link>https://www.fof.dk/media/dbqaugvh/slaegtsforskning.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>650.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Slægtsforskning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
+      <g:custom_label_2>Slægtsforskning</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-271011</g:id>
       <g:title><![CDATA[Qi gong for alle]]></g:title>
       <g:description><![CDATA[Qi Gong hos FOF i Skanderborg er en fantastisk bevægelsesform, der integrer krop. sind og åndedræt.  ]]></g:description>
@@ -2534,27 +2555,6 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Skanderborg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-270456</g:id>
-      <g:title><![CDATA[Find dine aner - introduktion t.slægtsforskning]]></g:title>
-      <g:description><![CDATA[Lær slægtsforskning i Horsens hos FOF. Kursus for begyndere hvor du lærer at finde dine forfædre, bruge kirkebøger, folketællinger og online databaser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/find-dine-aner-introduktion-til-slaegtsforskning?holdnr=270456</g:link>
-      <g:image_link>https://www.fof.dk/media/dbqaugvh/slaegtsforskning.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>650.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Slægtsforskning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
-      <g:custom_label_2>Slægtsforskning</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270039</g:id>
@@ -2622,28 +2622,6 @@
       <g:internal_label>['Workshops','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270266</g:id>
-      <g:title><![CDATA[Sæt dit aftryk - Linoleumstryk ]]></g:title>
-      <g:description><![CDATA[Oplev en kreativ voksen/barn-workshop på Fængselsmuseet i Horsens. Lær linoleumstryk, udforsk fængslets historie, og skab jeres egne unikke tryk sammen. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/linoliumstryk-faengslet?holdnr=270266</g:link>
-      <g:image_link>https://www.fof.dk/media/22gbp5bk/linoleumstryk-fof.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>230.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Kreative kurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
-      <g:custom_label_2>Kreative kurser</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Workshops</g:custom_label_3>
-      <g:internal_label>['Workshops','Nyhed','Fængselsmuseet','Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270202</g:id>
       <g:title><![CDATA[Pileflet]]></g:title>
       <g:description><![CDATA[Lær pileflet og skab kurve, kranse og plantestativer. Udfold din kreativitet med naturens materiale på et hyggeligt kursus hos FOF.]]></g:description>
@@ -2666,26 +2644,26 @@
       <g:internal_label>['Workshops','Kulturpas','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270267</g:id>
-      <g:title><![CDATA[Italienske favoritter ]]></g:title>
-      <g:description><![CDATA[Lær at lave autentisk italienske favoritter på et madlavningskursus i Horsens. Oplev klassiske retter fra Italien og få inspiration til italiensk madlavning.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italienske-favoritter?holdnr=270267</g:link>
-      <g:image_link>https://www.fof.dk/media/uryp3yhg/italienske-favoritter.jpg?width=1200</g:image_link>
+      <g:id>SOJ-270266</g:id>
+      <g:title><![CDATA[Sæt dit aftryk - Linoleumstryk ]]></g:title>
+      <g:description><![CDATA[Oplev en kreativ voksen/barn-workshop på Fængselsmuseet i Horsens. Lær linoleumstryk, udforsk fængslets historie, og skab jeres egne unikke tryk sammen. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/linoliumstryk-faengslet?holdnr=270266</g:link>
+      <g:image_link>https://www.fof.dk/media/22gbp5bk/linoleumstryk-fof.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>420.00 DKK</g:price>
+      <g:price>230.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøstjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Verdenskøkkenet</g:product_type>
+      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Kreative kurser</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
+      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
+      <g:custom_label_2>Kreative kurser</g:custom_label_2>
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Workshops</g:custom_label_3>
-      <g:internal_label>['Workshops','Gaveidéer','Nyhed','Horsens']</g:internal_label>
+      <g:internal_label>['Workshops','Nyhed','Fængselsmuseet','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270013</g:id>
@@ -2708,6 +2686,28 @@
       <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Workshops</g:custom_label_3>
       <g:internal_label>['Workshops','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270267</g:id>
+      <g:title><![CDATA[Italienske favoritter ]]></g:title>
+      <g:description><![CDATA[Lær at lave autentisk italienske favoritter på et madlavningskursus i Horsens. Oplev klassiske retter fra Italien og få inspiration til italiensk madlavning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italienske-favoritter?holdnr=270267</g:link>
+      <g:image_link>https://www.fof.dk/media/uryp3yhg/italienske-favoritter.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Verdenskøkkenet</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Workshops</g:custom_label_3>
+      <g:internal_label>['Workshops','Gaveidéer','Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270050</g:id>
@@ -2904,27 +2904,6 @@
       <g:internal_label>['Give']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274630</g:id>
-      <g:title><![CDATA[Body & soul ]]></g:title>
-      <g:description><![CDATA[Oplev gospel i Vejle med fokus på sang, sundhed og fællesskab. Body & Soul arbejder med vejrtrækning, stemmekontrol, koncentration og sangglæde gennem et inspirerende gospelkor for alle.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/body-soul?holdnr=274630</g:link>
-      <g:image_link>https://www.fof.dk/media/1s1jgiun/design-uden-navn-59.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>475.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274554</g:id>
       <g:title><![CDATA[Stole Yoga - Hensyn]]></g:title>
       <g:description><![CDATA[Stole yoga i Horsens og Vejle. Skånsom og siddende yoga, der styrker balance, smidighed og ro i kroppen. Ideel ved smerter eller nedsat mobilitet.]]></g:description>
@@ -2945,6 +2924,27 @@
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sommer</g:custom_label_3>
       <g:internal_label>['Sommer','Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274630</g:id>
+      <g:title><![CDATA[Body & soul ]]></g:title>
+      <g:description><![CDATA[Oplev gospel i Vejle med fokus på sang, sundhed og fællesskab. Body & Soul arbejder med vejrtrækning, stemmekontrol, koncentration og sangglæde gennem et inspirerende gospelkor for alle.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/body-soul?holdnr=274630</g:link>
+      <g:image_link>https://www.fof.dk/media/1s1jgiun/design-uden-navn-59.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>475.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274046</g:id>
@@ -3574,6 +3574,27 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-270325</g:id>
+      <g:title><![CDATA[Tysk A2 - Genstart dit tysk]]></g:title>
+      <g:description><![CDATA[Lær tysk A2 i Horsens. Tysk kursus for letøvede med fokus på samtale, grammatik og hverdagssprog. Bliv mere sikker i tysk.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/tysk-a2?holdnr=270325</g:link>
+      <g:image_link>https://www.fof.dk/media/5zydndm5/tysk-for-nybegyndere.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-270700</g:id>
       <g:title><![CDATA[Når mørket ruller ind]]></g:title>
       <g:description><![CDATA[Oplev Sandie Westh i Horsens med et ærligt og nærværende foredrag om sorg og tab. Få indsigt i sorgen, sårbarheden og livet efter et stort tab.]]></g:description>
@@ -3596,27 +3617,6 @@
       <g:internal_label>['Gaveidéer','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270325</g:id>
-      <g:title><![CDATA[Tysk A2 - Genstart dit tysk]]></g:title>
-      <g:description><![CDATA[Lær tysk A2 i Horsens. Tysk kursus for letøvede med fokus på samtale, grammatik og hverdagssprog. Bliv mere sikker i tysk.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/tysk-a2?holdnr=270325</g:link>
-      <g:image_link>https://www.fof.dk/media/5zydndm5/tysk-for-nybegyndere.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274011</g:id>
       <g:title><![CDATA[Mavedans]]></g:title>
       <g:description><![CDATA[Mavedans i Vejle og Mavedans i Horsens hos FOF. Kursus. Lær Mavedans i et sjovt og inkluderende fællesskab. For alle. Træning, musik og kultur i ét – alle niveauer er velkomne. ]]></g:description>
@@ -3637,6 +3637,27 @@
       <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kulturpas</g:custom_label_3>
       <g:internal_label>['Kulturpas','Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274008</g:id>
+      <g:title><![CDATA[Nia]]></g:title>
+      <g:description><![CDATA[Oplev Nia træning hos FOF på Rosborg Gymnasium i Vejle. Kombinér dans, yoga og kampsport, og få mere energi, bevægelsesglæde og kropsbevidsthed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/nia-rosborg?holdnr=274008</g:link>
+      <g:image_link>https://www.fof.dk/media/nb0hohet/nia-tara-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>695.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270721</g:id>
@@ -3831,7 +3852,8 @@
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-02-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
+      <g:custom_label_3>Workshops</g:custom_label_3>
+      <g:internal_label>['Workshops','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270174</g:id>
@@ -3965,27 +3987,6 @@
       <g:internal_label>['FOF Business','Skanderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274101</g:id>
-      <g:title><![CDATA[Efterfødselsyoga]]></g:title>
-      <g:description><![CDATA[Genopbyg kroppen efter fødslen med efterfødselsyoga i Vejle. Styrk bækkenbund, core og ryg i trygge rammer med plads til både mor og baby.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/efterfoedselstraening-med-yoga?holdnr=274101</g:link>
-      <g:image_link>https://www.fof.dk/media/lhtblvhp/efterfoedselstraening-yoga.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>485.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Efterfødselstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270207</g:id>
       <g:title><![CDATA[Kom og sy - ulige uger]]></g:title>
       <g:description><![CDATA[Få inspiration og sparring i et hyggeligt syfællesskab for kvinder. Lær nyt, del idéer og få hjælp til dine projekter. Tilmeld dig trygt hos FOF.]]></g:description>
@@ -4028,6 +4029,27 @@
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>FOF Business</g:custom_label_3>
       <g:internal_label>['FOF Business','Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274101</g:id>
+      <g:title><![CDATA[Efterfødselsyoga]]></g:title>
+      <g:description><![CDATA[Genopbyg kroppen efter fødslen med efterfødselsyoga i Vejle. Styrk bækkenbund, core og ryg i trygge rammer med plads til både mor og baby.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/efterfoedselstraening-med-yoga?holdnr=274101</g:link>
+      <g:image_link>https://www.fof.dk/media/lhtblvhp/efterfoedselstraening-yoga.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>485.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Efterfødselstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274044</g:id>
@@ -4645,6 +4667,27 @@
       <g:internal_label>['Workshops','Horsens']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-270623</g:id>
+      <g:title><![CDATA[Harmonika ]]></g:title>
+      <g:description><![CDATA[Få harmonikaundervisning i Horsens for begyndere og let øvede. Lær harmonika i dit eget tempo med personlig undervisning og musikglæde.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/harmonika-6-moedegange?holdnr=270623</g:link>
+      <g:image_link>https://www.fof.dk/media/dodfnol2/harmonika-5.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>620.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Skanderborg</g:custom_label_4>
+      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Skanderborg']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-270708</g:id>
       <g:title><![CDATA[Gør din pension til dit frie valg ]]></g:title>
       <g:description><![CDATA[Inspirerende foredrag om pension i Billund. Få konkrete værktøjer til pensionsopsparing, økonomisk frihed og muligheden for selv at vælge din pensionsalder.]]></g:description>
@@ -4665,27 +4708,6 @@
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Gaveidéer</g:custom_label_3>
       <g:internal_label>['Gaveidéer','Horsens']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-270623</g:id>
-      <g:title><![CDATA[Harmonika ]]></g:title>
-      <g:description><![CDATA[Få harmonikaundervisning i Horsens for begyndere og let øvede. Lær harmonika i dit eget tempo med personlig undervisning og musikglæde.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/harmonika-6-moedegange?holdnr=270623</g:link>
-      <g:image_link>https://www.fof.dk/media/dodfnol2/harmonika-5.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>620.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Skanderborg</g:custom_label_4>
-      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Skanderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274268</g:id>
@@ -5103,28 +5125,6 @@
       <g:internal_label>['Workshops','Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270089</g:id>
-      <g:title><![CDATA[Voksen/barn Aerial Yoga (7-12år)]]></g:title>
-      <g:description><![CDATA[Oplev aerial yoga i Horsens for børn og voksne. Sjov familieaktivitet med yoga i luften – styrke, balance og nærvær. Tilmeld workshop i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/familie-aerial-yoga-horsens?holdnr=270089</g:link>
-      <g:image_link>https://www.fof.dk/media/0w3lxcb0/kidsadult-2000x1000.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>250.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Motion, dans og drama</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
-      <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-04-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Workshops','Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270176</g:id>
       <g:title><![CDATA[Voksen/barn Yoga 2-4 år]]></g:title>
       <g:description><![CDATA[Gå til Voksen-Barn Yoga i Vejle, Hedensted eller Horsens. Familieyoga med leg, bevægelse og nærvær for børn i alderen 2-8 år og deres voksne.]]></g:description>
@@ -5145,6 +5145,28 @@
       <g:start_date>2027-04-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Workshops</g:custom_label_3>
       <g:internal_label>['Workshops','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270089</g:id>
+      <g:title><![CDATA[Voksen/barn Aerial Yoga (7-12år)]]></g:title>
+      <g:description><![CDATA[Oplev aerial yoga i Horsens for børn og voksne. Sjov familieaktivitet med yoga i luften – styrke, balance og nærvær. Tilmeld workshop i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/familie-aerial-yoga-horsens?holdnr=270089</g:link>
+      <g:image_link>https://www.fof.dk/media/0w3lxcb0/kidsadult-2000x1000.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>250.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Motion, dans og drama</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
+      <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-04-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Workshops','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270702</g:id>

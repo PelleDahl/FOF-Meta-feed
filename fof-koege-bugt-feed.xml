@@ -1234,8 +1234,8 @@
       <g:custom_label_2>Kropspleje</g:custom_label_2>
       <g:custom_label_4>Solrød Strand</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Solrød Strand']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Solrød','400','Weekend','Solrød Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52207</g:id>
@@ -1476,8 +1476,8 @@
       <g:custom_label_2>Kropspleje</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-02-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Egedal','400','Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53859</g:id>
@@ -2624,28 +2624,6 @@
       <g:internal_label>['Forår','Greve','ledige pladser - keramik']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53878</g:id>
-      <g:title><![CDATA[Tur til Badehotellet i Nyvang oplevelsescenter ]]></g:title>
-      <g:description><![CDATA[Tag med på dagstur til Oplevelsescenter Nyvang. Oplev livet fra 1930 til 1959, besøg Badehotellet og nyd frokost på Madam Blå. Bus og entré inkluderet.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/tur-til-badehotellet-i-nyvang-oplevelsescenter?holdnr=53878</g:link>
-      <g:image_link>https://www.fof.dk/media/03apu30s/rundvisning-nyvang-koege-fof-aftenskolen.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>925.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Rejser, ture og rundvisninger &gt; Udflugter og dagsture</g:product_type>
-      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
-      <g:custom_label_1>Udflugter og dagsture</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Endagskurser','1000']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53401</g:id>
       <g:title><![CDATA[Fotokursus - tag bedre billeder med din iPhone/mobil]]></g:title>
       <g:description><![CDATA[Bliv en dygtig fotograf, uden at investere i dyrt udstyr! Fotokursus for begyndere og øvede. Deltag i kursus i fotografering i Køge hos FOF Køge Bugt og  lær at bruge kameraets funktioner, arbejde med lys og komposition og få personlig feedback.]]></g:description>
@@ -2666,6 +2644,28 @@
       <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge','600','Weekend']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53878</g:id>
+      <g:title><![CDATA[Tur til Badehotellet i Nyvang oplevelsescenter ]]></g:title>
+      <g:description><![CDATA[Tag med på dagstur til Oplevelsescenter Nyvang. Oplev livet fra 1930 til 1959, besøg Badehotellet og nyd frokost på Madam Blå. Bus og entré inkluderet.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/tur-til-badehotellet-i-nyvang-oplevelsescenter?holdnr=53878</g:link>
+      <g:image_link>https://www.fof.dk/media/03apu30s/rundvisning-nyvang-koege-fof-aftenskolen.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>925.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Rejser, ture og rundvisninger &gt; Udflugter og dagsture</g:product_type>
+      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
+      <g:custom_label_1>Udflugter og dagsture</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','1000']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53017</g:id>
@@ -2800,6 +2800,28 @@
       <g:internal_label>['Forår','Endagskurser','300','Weekend']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-52340</g:id>
+      <g:title><![CDATA[Yin Yoga og åndedræt]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52340</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>751.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Køge']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53877</g:id>
       <g:title><![CDATA[Naturskøn sejltur på Mølleåen og Lyngby sø samt besøg i Exillion Barokhave]]></g:title>
       <g:description><![CDATA[Tag med på sejltur på Mølleåen og Lyngby Sø, nyd frokost på Rungsted Kro og oplev Exillion Barokhave på en guidet rundvisning. Bus og frokost inkluderet.]]></g:description>
@@ -2884,6 +2906,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-05-20T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','200 kr']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52885</g:id>
@@ -2926,6 +2950,8 @@
       <g:custom_label_2>Havekurser</g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','300']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53872</g:id>
@@ -3122,6 +3148,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-09-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','200 kr']</g:internal_label>
     </item>
 </channel>
 </rss>
