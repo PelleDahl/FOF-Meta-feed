@@ -443,7 +443,7 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-23T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Nyhed']</g:internal_label>
+      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-126527</g:id>
@@ -465,12 +465,12 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-23T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Nyhed']</g:internal_label>
+      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-865927</g:id>
       <g:title><![CDATA[Maleri med akryl - Begynder]]></g:title>
-      <g:description><![CDATA[Lær at male fra bunden. Få styr på farver, teknik og akrylmaleri og skab dit eget værk. Trygt og inspirerende begynderkursus tæt på Næstved og Slagelse hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær at male med akryl på et weekendkursus i Sandved ved Næstved. Få styr på farvelære, penselstrøg og maleteknik, og skab dit eget maleri.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/akryl-begyndere?holdnr=865927</g:link>
       <g:image_link>https://www.fof.dk/media/iutkrpv5/akryl-for-begyndere-malekursus-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -668,7 +668,7 @@
 <item>
       <g:id>SVS-355227</g:id>
       <g:title><![CDATA[Yin Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Yin Yoga i Næstved og Slagelse – rolige stræk og åndedræt, der giver smidighed, ro og balance. Små hold og personlig vejledning hos FOF.]]></g:description>
+      <g:description><![CDATA[Gå til Yin Yoga i Slagelse eller Sorø. Vi arbejder med lange, dybe stræk, åndedræt og afspænding på små hold med plads til individuel vejledning.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/yinyoga?holdnr=355227</g:link>
       <g:image_link>https://www.fof.dk/media/jwkm0mtf/yinyoga-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -707,7 +707,7 @@
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
-      <g:internal_label>['Næstved','Kalender - Januar','Nyhed','Familie']</g:internal_label>
+      <g:internal_label>['Næstved','Kalender - Januar','Familie','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-646127</g:id>
@@ -796,6 +796,28 @@
       <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-147127</g:id>
+      <g:title><![CDATA[Ballroom Fitness]]></g:title>
+      <g:description><![CDATA[Gå til Ballroom Fitness i Slagelse, og få god motion med standard- og latindanse til skøn musik. Du behøver hverken dansepartner eller erfaring.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/ballroom-fitness?holdnr=147127</g:link>
+      <g:image_link>https://www.fof.dk/media/s1dbgdrd/ballroom-fitness-motion-og-sundhed-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1030.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Slagelse']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-880626</g:id>
@@ -1106,28 +1128,6 @@
       <g:internal_label>['Sorø','Familie']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-107327</g:id>
-      <g:title><![CDATA[Vinforedrag med smagning]]></g:title>
-      <g:description><![CDATA[Gå til vinsmagning i Slagelse hos FOF. Lær om druer, vinområder og smagsnuancer, smag forskellige vine, og del din interesse med andre vinelskere.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vinsmagning-slagelse?holdnr=107327</g:link>
-      <g:image_link>https://www.fof.dk/media/zhgfxy30/vinsmagning-slagelse-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>450.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Foredragsrækker</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Foredragsrækker</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Foredrag','Vinsmagning']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-845627</g:id>
       <g:title><![CDATA[Breathwork - workshop for krop og sind]]></g:title>
       <g:description><![CDATA[Oplev breathwork på en 2-timers workshop i Næstved, Ringsted eller Sorø. Gennem guidede åndedrætsøvelser arbejder vi med ro, nærvær, frihed og mod.]]></g:description>
@@ -1148,6 +1148,28 @@
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-107327</g:id>
+      <g:title><![CDATA[Vinforedrag med smagning]]></g:title>
+      <g:description><![CDATA[Gå til vinsmagning i Slagelse hos FOF. Lær om druer, vinområder og smagsnuancer, smag forskellige vine, og del din interesse med andre vinelskere.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vinsmagning-slagelse?holdnr=107327</g:link>
+      <g:image_link>https://www.fof.dk/media/zhgfxy30/vinsmagning-slagelse-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Foredragsrækker</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Foredragsrækker</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Foredrag','Vinsmagning']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-307027</g:id>
@@ -1206,14 +1228,14 @@
       <g:brand>FOF Syd- og Vestsjælland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
+      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
       <g:custom_label_4>Sorø</g:custom_label_4>
       <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Endagskurser','Nyhed']</g:internal_label>
+      <g:internal_label>['Sorø','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-165127</g:id>
@@ -1348,6 +1370,28 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-156127</g:id>
+      <g:title><![CDATA[Kundalini Yoga]]></g:title>
+      <g:description><![CDATA[Gå til Kundalini Yoga i Sorø, og oplev samspillet mellem yogaøvelser, åndedræt, meditation og mantraer med fokus på ro, energi og kropsligt nærvær.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/kundalini-yoga?holdnr=156127</g:link>
+      <g:image_link>https://www.fof.dk/media/jegdjf0g/kundalini-yoga-motion-og-sundhed-aftenskolen-fof-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>660.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Nyhed</g:custom_label_3>
+      <g:internal_label>['Nyhed','Sorø']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-645427</g:id>
       <g:title><![CDATA[Breathwork - workshop for krop og sind]]></g:title>
       <g:description><![CDATA[Oplev breathwork på en 2-timers workshop i Næstved, Ringsted eller Sorø. Gennem guidede åndedrætsøvelser arbejder vi med ro, nærvær, frihed og mod.]]></g:description>
@@ -1372,7 +1416,7 @@
 <item>
       <g:id>SVS-156027</g:id>
       <g:title><![CDATA[Yin Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Yin Yoga i Næstved og Slagelse – rolige stræk og åndedræt, der giver smidighed, ro og balance. Små hold og personlig vejledning hos FOF.]]></g:description>
+      <g:description><![CDATA[Gå til Yin Yoga i Slagelse eller Sorø. Vi arbejder med lange, dybe stræk, åndedræt og afspænding på små hold med plads til individuel vejledning.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/yinyoga?holdnr=156027</g:link>
       <g:image_link>https://www.fof.dk/media/jwkm0mtf/yinyoga-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1456,6 +1500,28 @@
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Familie','Efterår']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-866127</g:id>
+      <g:title><![CDATA[Komposition, kontraster og dybde i maleriet]]></g:title>
+      <g:description><![CDATA[Lær at skabe dybde, perspektiv og visuel spænding i dine malerier. Malekursus i komposition, kontraster og det gyldne snit i Sandved ved Næstved.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/komposition-kontraster-og-dybde-i-maleriet?holdnr=866127</g:link>
+      <g:image_link>https://www.fof.dk/media/t2shbe4a/komposition-malekursus-fof-aftenskolen-02.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>770.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Sandved</g:custom_label_4>
+      <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','Nyhed','Sandved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-186327</g:id>
@@ -1678,28 +1744,6 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-365027</g:id>
-      <g:title><![CDATA[Beskæring af frugttræer og buske]]></g:title>
-      <g:description><![CDATA[Lær om valg, plantning og beskæring af frugttræer og buske. Få kyndig vejledning og hyggelig eftermiddag med kaffe og kage hos FOF i Broby ved Sorø.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/beskaering?holdnr=365027</g:link>
-      <g:image_link>https://www.fof.dk/media/gz3kryir/beskaering-af-frugttraeer-soroe-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Natur og udeliv &gt; Havekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
-      <g:custom_label_2>Havekurser</g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-685227</g:id>
       <g:title><![CDATA[Sushi]]></g:title>
       <g:description><![CDATA[Lær at lave sushi fra bunden på et sushikursus for begyndere i Slagelse, Næstved eller Ringsted. Vi arbejder med sushiris, maki og inside-out-ruller.]]></g:description>
@@ -1720,6 +1764,28 @@
       <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted','Nyhed','Tema - Asien']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-365027</g:id>
+      <g:title><![CDATA[Beskæring af frugttræer og buske]]></g:title>
+      <g:description><![CDATA[Lær om valg, plantning og beskæring af frugttræer og buske. Få kyndig vejledning og hyggelig eftermiddag med kaffe og kage hos FOF i Broby ved Sorø.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/beskaering?holdnr=365027</g:link>
+      <g:image_link>https://www.fof.dk/media/gz3kryir/beskaering-af-frugttraeer-soroe-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Natur og udeliv &gt; Havekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
+      <g:custom_label_2>Havekurser</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-03-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-665127</g:id>
@@ -1917,7 +1983,7 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Endagskurser','Nyhed','Tema - Asien']</g:internal_label>
+      <g:internal_label>['Slagelse','Endagskurser','Tema - Asien']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-167427</g:id>
@@ -1932,14 +1998,14 @@
       <g:brand>FOF Syd- og Vestsjælland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
+      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Endagskurser','Nyhed']</g:internal_label>
+      <g:internal_label>['Slagelse','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-105127</g:id>
@@ -2010,7 +2076,7 @@
 <item>
       <g:id>SVS-866327</g:id>
       <g:title><![CDATA[Få styr på dine farver del 1]]></g:title>
-      <g:description><![CDATA[Lær farveteori og farvehjulet gennem kreative øvelser i akrylmaling. Skab harmoniske malerier med farver og teknik hos kunstner Svend Høgh i Næstved.]]></g:description>
+      <g:description><![CDATA[Lær om farvelære, farveteori og farvernes samspil i maleriet på vores akrylmalekurser i Sandved ved Næstved. Vi kombinerer teori og praksis.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/faa-styr-paa-dine-farver?holdnr=866327</g:link>
       <g:image_link>https://www.fof.dk/media/4ughrti1/faa-styr-paa-dine-farver-malekursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2027,7 +2093,7 @@
       <g:custom_label_4>Sandved</g:custom_label_4>
       <g:start_date>2027-03-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
-      <g:internal_label>['Næstved','Endagskurser','Efterår','Sandved']</g:internal_label>
+      <g:internal_label>['Næstved','Endagskurser','Sandved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-845727</g:id>
@@ -2054,7 +2120,7 @@
 <item>
       <g:id>SVS-866027</g:id>
       <g:title><![CDATA[Maleri med akryl - Begynder]]></g:title>
-      <g:description><![CDATA[Lær at male fra bunden. Få styr på farver, teknik og akrylmaleri og skab dit eget værk. Trygt og inspirerende begynderkursus tæt på Næstved og Slagelse hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær at male med akryl på et weekendkursus i Sandved ved Næstved. Få styr på farvelære, penselstrøg og maleteknik, og skab dit eget maleri.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/akryl-begyndere?holdnr=866027</g:link>
       <g:image_link>https://www.fof.dk/media/iutkrpv5/akryl-for-begyndere-malekursus-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2118,27 +2184,6 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-425127</g:id>
-      <g:title><![CDATA[Babysvømning]]></g:title>
-      <g:description><![CDATA[Babysvømning i trygge rammer i Næstved Svømmehal og på SANO i Skælskør. Styrk din babys motorik gennem leg, sang og bevægelse i vandet. Tilmeld jer et hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babysvoemning?holdnr=425127</g:link>
-      <g:image_link>https://www.fof.dk/media/iqykerrk/babysvoemning-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>945.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Skælskør</g:custom_label_4>
-      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Skælskør']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-695327</g:id>
       <g:title><![CDATA[AI i hverdagen]]></g:title>
       <g:description><![CDATA[Lær AI i trygge rammer. Få praktisk erfaring med tekst, billeder og prompts på AI-kurser for begyndere og letøvede i Ringsted hos FOF.]]></g:description>
@@ -2159,6 +2204,27 @@
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-425127</g:id>
+      <g:title><![CDATA[Babysvømning]]></g:title>
+      <g:description><![CDATA[Babysvømning i trygge rammer i Næstved Svømmehal og på SANO i Skælskør. Styrk din babys motorik gennem leg, sang og bevægelse i vandet. Tilmeld jer et hold hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babysvoemning?holdnr=425127</g:link>
+      <g:image_link>https://www.fof.dk/media/iqykerrk/babysvoemning-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>945.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
+      <g:custom_label_4>Skælskør</g:custom_label_4>
+      <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Skælskør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-105327</g:id>
@@ -2227,6 +2293,28 @@
       <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-866627</g:id>
+      <g:title><![CDATA[Linoleumstryk - weekend]]></g:title>
+      <g:description><![CDATA[Lær linoleumstryk på et weekendkursus i Næstved. Arbejd med egne motiver, skæreteknik og tryk i én eller flere farver. Du behøver ingen erfaring.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/linoleumstryk-weekend?holdnr=866627</g:link>
+      <g:image_link>https://www.fof.dk/media/vnunsfuu/linoleumstryk-weekend-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','Nyhed','Næstved']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-705327</g:id>
       <g:title><![CDATA["Romeo og Julie" Tivolis Koncertsal]]></g:title>
       <g:description><![CDATA[Oplev Romeo og Julie som musical i Tivolis Koncertsal med frokost i Grøften. Få en hyggelig kulturoplevelse med FOF, gode pladser og transport.]]></g:description>
@@ -2271,6 +2359,28 @@
       <g:internal_label>['Slagelse','Familie']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-107427</g:id>
+      <g:title><![CDATA[Vinsmagning for kvinder]]></g:title>
+      <g:description><![CDATA[Kom til vinsmagning for kvinder i Slagelse eller Ringsted. Smag to mousserende vine og fire hvidvine, og bliv klogere på druer, oprindelse og smag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vin-og-kvinder?holdnr=107427</g:link>
+      <g:image_link>https://www.fof.dk/media/0ucnpacf/vin-og-kvinder-vinsmagning-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>200.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-04-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Foredrag</g:custom_label_3>
+      <g:internal_label>['Foredrag','Nyhed','Slagelse']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-105427</g:id>
       <g:title><![CDATA[Lars Andersen - Den mentale pensionsopsparing]]></g:title>
       <g:description><![CDATA[Foredrag om pension og arbejdsliv i Slagelse med Lars Andersen. Bliv klogere på mental pensionsopsparing, fællesskab og mening, når arbejdet fylder mindre. Køb billet her]]></g:description>
@@ -2291,28 +2401,6 @@
       <g:start_date>2027-04-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-305127</g:id>
-      <g:title><![CDATA[Olivenolie - Foredrag med smagning]]></g:title>
-      <g:description><![CDATA[Kom til foredrag og smagning i Sorø og hør om italiensk olivenolie fra Umbrien. Smag flere forskellige olier og få indsigt i høst, presning og kvalitet. Tilmeld dig her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/olivenolie?holdnr=305127</g:link>
-      <g:image_link>https://www.fof.dk/media/mmtb4zlt/foredrag-olivenolie-sydvest-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>250.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Natur og haver</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Natur og haver</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Foredrag']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-185427</g:id>
@@ -2337,6 +2425,50 @@
       <g:internal_label>['Slagelse','Tema - Asien','Nyhed']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-305127</g:id>
+      <g:title><![CDATA[Olivenolie - Foredrag med smagning]]></g:title>
+      <g:description><![CDATA[Kom til foredrag og smagning i Sorø og hør om italiensk olivenolie fra Umbrien. Smag flere forskellige olier og få indsigt i høst, presning og kvalitet. Tilmeld dig her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/olivenolie?holdnr=305127</g:link>
+      <g:image_link>https://www.fof.dk/media/mmtb4zlt/foredrag-olivenolie-sydvest-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>250.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Natur og haver</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Natur og haver</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-04-09T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Foredrag']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-607427</g:id>
+      <g:title><![CDATA[Vinsmagning for kvinder]]></g:title>
+      <g:description><![CDATA[Kom til vinsmagning for kvinder i Slagelse eller Ringsted. Smag to mousserende vine og fire hvidvine, og bliv klogere på druer, oprindelse og smag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vin-og-kvinder?holdnr=607427</g:link>
+      <g:image_link>https://www.fof.dk/media/0ucnpacf/vin-og-kvinder-vinsmagning-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>200.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Foredrag</g:custom_label_3>
+      <g:internal_label>['Foredrag','Nyhed','Ringsted']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-705727</g:id>
       <g:title><![CDATA["Cities for people" på Dansk Arkitektur Center]]></g:title>
       <g:description><![CDATA[Tag med til København den 14. april 2027. Oplev Cities for People på Dansk Arkitekturcenter og Københavns Museum. Bustur med rundvisninger og frokost.]]></g:description>
@@ -2359,7 +2491,7 @@
 <item>
       <g:id>SVS-866427</g:id>
       <g:title><![CDATA[Få styr på dine farver del 3]]></g:title>
-      <g:description><![CDATA[Lær farveteori og farvehjulet gennem kreative øvelser i akrylmaling. Skab harmoniske malerier med farver og teknik hos kunstner Svend Høgh i Næstved.]]></g:description>
+      <g:description><![CDATA[Lær om farvelære, farveteori og farvernes samspil i maleriet på vores akrylmalekurser i Sandved ved Næstved. Vi kombinerer teori og praksis.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/faa-styr-paa-dine-farver?holdnr=866427</g:link>
       <g:image_link>https://www.fof.dk/media/4ughrti1/faa-styr-paa-dine-farver-malekursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2376,7 +2508,7 @@
       <g:custom_label_4>Sandved</g:custom_label_4>
       <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
-      <g:internal_label>['Næstved','Endagskurser','Efterår','Sandved']</g:internal_label>
+      <g:internal_label>['Næstved','Endagskurser','Sandved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-685327</g:id>
@@ -2575,6 +2707,28 @@
       <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-666027</g:id>
+      <g:title><![CDATA[Sy om og skab nyt]]></g:title>
+      <g:description><![CDATA[Sy dit tøj om og skab nyt i Næstved. Upcycling, reparation og visible mending – for alle, der vil skabe nyt af gammelt. Kreativt kursus hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sy-om-og-skab-nyt?holdnr=666027</g:link>
+      <g:image_link>https://www.fof.dk/media/2tpbtdov/12.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-05-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','Tema - Bæredygtighed','Ringsted']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-705827</g:id>
       <g:title><![CDATA[Frederiksborg Slot - 500 års Danmarkshistorie og kongelig pragt]]></g:title>
       <g:description><![CDATA[Besøg Frederiksborg Slot den 6. maj 2027. Oplev de kongelige sale, slotskirken og portrættet af Frederik X. Bustur med guide og frokost på Rungsted Kro.]]></g:description>
@@ -2593,6 +2747,28 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-05-06T00:00:00.000Z</g:start_date>
+    </item>
+<item>
+      <g:id>SVS-866527</g:id>
+      <g:title><![CDATA[Maleri på en weekend]]></g:title>
+      <g:description><![CDATA[Skab dit eget maleri på et weekendkursus i akrylmaling i Sandved ved Næstved. Arbejd med komposition, farver og maleteknik. For begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/maleri-paa-en-weekend?holdnr=866527</g:link>
+      <g:image_link>https://www.fof.dk/media/wx3dgujm/akryl-weekend-malekursus-fof-aftenskolen-02.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>820.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Sandved</g:custom_label_4>
+      <g:start_date>2027-05-15T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','Nyhed','Sandved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-705527</g:id>
@@ -2635,6 +2811,28 @@
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Familie']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-867027</g:id>
+      <g:title><![CDATA[Sy om og skab nyt]]></g:title>
+      <g:description><![CDATA[Sy dit tøj om og skab nyt i Næstved. Upcycling, reparation og visible mending – for alle, der vil skabe nyt af gammelt. Kreativt kursus hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sy-om-og-skab-nyt?holdnr=867027</g:link>
+      <g:image_link>https://www.fof.dk/media/2tpbtdov/12.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','Tema - Bæredygtighed','Næstved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-186527</g:id>
