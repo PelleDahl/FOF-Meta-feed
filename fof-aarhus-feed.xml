@@ -6,28 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Aarhus</description>
 <language>da-DK</language>
 <item>
-      <g:id>AAR-425017</g:id>
-      <g:title><![CDATA[Ve-træning]]></g:title>
-      <g:description><![CDATA[Tag til ve-træning ved FOF Aftenskolen Aarhus og forbered dig på fødslen ved at lære at tackle dine veer. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ve-traening?holdnr=425017</g:link>
-      <g:image_link>https://www.fof.dk/media/tinlo44g/vetraening_5_1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Fødselsforberedelse</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Fødselsforberedelse</g:custom_label_2>
-      <g:custom_label_4>Åbyhøj</g:custom_label_4>
-      <g:start_date>2026-12-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Starter om &lt; 14 dage','Åbyhøj']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-423849</g:id>
       <g:title><![CDATA[Madglad 60+ på Møllestien hold 2]]></g:title>
       <g:description><![CDATA[Oplev glæden ved at lave mad og dele måltider med Madglad 60+, et samarbejde mellem FOF Aarhus og GENLYD. Dette initiativ bringer aarhusianere over 60 år sammen omkring gryderne for at udforske nye smagsoplevelser og skabe varige venskaber. Uanset om du er nybegynder eller erfaren i køkkenet, er der plads til dig i dette madfællesskab, hvor fællesskab og madglæde er i centrum.]]></g:description>
@@ -11053,7 +11031,7 @@
       <g:title><![CDATA[Aarhus Symfoniorkester bag facaden]]></g:title>
       <g:description><![CDATA[Kom med FOF Aarhus bag scenen i Aarhus Symfoniorkester og oplev prøver, dirigentens arbejde og musikken tæt på. En unik rundvisning. Tilmeld dig i dag.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/aarhus-symfoniorkester-bag-facaden?holdnr=437009</g:link>
-      <g:image_link>https://www.fof.dk/media/3c0hapv3/aarhus-symfoniorkester-tur-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/rwrlokso/aarhus-symfoniorkester_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>150.00 DKK</g:price>
@@ -11606,6 +11584,7 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-03-15T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-437006</g:id>
@@ -12482,6 +12461,7 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436079</g:id>
@@ -15628,7 +15608,7 @@
       <g:title><![CDATA[Aarhus Symfoniorkester bag facaden]]></g:title>
       <g:description><![CDATA[Kom med FOF Aarhus bag scenen i Aarhus Symfoniorkester og oplev prøver, dirigentens arbejde og musikken tæt på. En unik rundvisning. Tilmeld dig i dag.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/aarhus-symfoniorkester-bag-facaden?holdnr=437010</g:link>
-      <g:image_link>https://www.fof.dk/media/3c0hapv3/aarhus-symfoniorkester-tur-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:image_link>https://www.fof.dk/media/rwrlokso/aarhus-symfoniorkester_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>150.00 DKK</g:price>
@@ -16072,27 +16052,6 @@
       <g:start_date>2027-05-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Starter om &lt; 14 dage','Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-437008</g:id>
-      <g:title><![CDATA[Ove Korsgaard: Folkeskolens udfordringer]]></g:title>
-      <g:description><![CDATA[Hvad skal der til for at redde folkeskolen? Hør professor Ove Korsgaard sætte fokus på skolens udfordringer og veje til forandring. Tilmeld dig foredraget.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ove-korsgaard-folkeskolens-udfordringer?holdnr=437008</g:link>
-      <g:image_link>https://www.fof.dk/media/ixdnn1ha/ove-korsgaard-foredrag-aarhus-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>50.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-05-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435073</g:id>
