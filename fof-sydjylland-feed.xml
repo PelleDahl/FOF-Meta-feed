@@ -420,30 +420,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Vamdrup</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Krea</g:custom_label_3>
-      <g:internal_label>['Krea','Håndarbejde','Vamdrup']</g:internal_label>
-    </item>
-<item>
-      <g:id>SJY-2715501</g:id>
-      <g:title><![CDATA[Mensendieck]]></g:title>
-      <g:description><![CDATA[God bevægelse og optimal holdning starter her. Få en velfungerende krop med en god holdning. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715501</g:link>
-      <g:image_link>https://www.fof.dk/media/wmsfocuj/mensendieck-3.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1580.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Kolding</g:custom_label_4>
-      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Mensendieck','Motion og sundhed','Bevægelse og afspænding']</g:internal_label>
+      <g:internal_label>['Kolding','Krea','Håndarbejde','Vamdrup']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715157</g:id>
@@ -468,10 +446,10 @@
       <g:internal_label>['Kolding','Motion og sundhed','Yoga']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2715508</g:id>
+      <g:id>SJY-2715501</g:id>
       <g:title><![CDATA[Mensendieck]]></g:title>
       <g:description><![CDATA[God bevægelse og optimal holdning starter her. Få en velfungerende krop med en god holdning. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715508</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715501</g:link>
       <g:image_link>https://www.fof.dk/media/wmsfocuj/mensendieck-3.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -490,10 +468,10 @@
       <g:internal_label>['Kolding','Mensendieck','Motion og sundhed','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2715502</g:id>
+      <g:id>SJY-2715508</g:id>
       <g:title><![CDATA[Mensendieck]]></g:title>
       <g:description><![CDATA[God bevægelse og optimal holdning starter her. Få en velfungerende krop med en god holdning. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715502</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715508</g:link>
       <g:image_link>https://www.fof.dk/media/wmsfocuj/mensendieck-3.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -532,6 +510,28 @@
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Vejen</g:custom_label_3>
       <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2715502</g:id>
+      <g:title><![CDATA[Mensendieck]]></g:title>
+      <g:description><![CDATA[God bevægelse og optimal holdning starter her. Få en velfungerende krop med en god holdning. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mensendieck?holdnr=2715502</g:link>
+      <g:image_link>https://www.fof.dk/media/wmsfocuj/mensendieck-3.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1580.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Kolding</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Mensendieck','Motion og sundhed','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2716102</g:id>
@@ -794,8 +794,8 @@
       <g:custom_label_2>Madteknikker</g:custom_label_2>
       <g:custom_label_4>Vejen</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning</g:custom_label_3>
-      <g:internal_label>['Madlavning','Vejen']</g:internal_label>
+      <g:custom_label_3>Vejen</g:custom_label_3>
+      <g:internal_label>['Vejen','Madlavning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715940</g:id>
@@ -948,30 +948,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Pilates','Kolding']</g:internal_label>
-    </item>
-<item>
-      <g:id>SJY-2718136</g:id>
-      <g:title><![CDATA[Kom trygt videre - Særligt tilrettelagt]]></g:title>
-      <g:description><![CDATA[Bliv tryg ved træning med en fysioterapeut. Træn styrke, balance og bevægelighed med øvelser tilpasset dig. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/kom-trygt-videre-saerligt-tilrettelagt?holdnr=2718136</g:link>
-      <g:image_link>https://www.fof.dk/media/cnymywuj/tryg-traening-260811.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>549.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Kolding</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Hensyntagende','Motion og sundhed','Styrke- og konditionstræning']</g:internal_label>
+      <g:internal_label>['Kolding','Motion og sundhed','Pilates']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2719308</g:id>
@@ -994,6 +972,28 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Tønder</g:custom_label_3>
       <g:internal_label>['Tønder','Hensyntagende','Træning i vand','Motion og sundhed']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2718136</g:id>
+      <g:title><![CDATA[Kom trygt videre - Særligt tilrettelagt]]></g:title>
+      <g:description><![CDATA[Bliv tryg ved træning med en fysioterapeut. Træn styrke, balance og bevægelighed med øvelser tilpasset dig. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/kom-trygt-videre-saerligt-tilrettelagt?holdnr=2718136</g:link>
+      <g:image_link>https://www.fof.dk/media/cnymywuj/tryg-traening-260811.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>549.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Kolding</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Hensyntagende','Motion og sundhed','Styrke- og konditionstræning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715283</g:id>
@@ -1036,8 +1036,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Styrke- og konditionstræning','Kolding']</g:internal_label>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Motion og sundhed','Styrke- og konditionstræning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715655</g:id>
@@ -1058,8 +1058,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion og sundhed</g:custom_label_3>
-      <g:internal_label>['Motion og sundhed','Styrke- og konditionstræning','Kolding']</g:internal_label>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Motion og sundhed','Styrke- og konditionstræning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2712601</g:id>
@@ -1190,8 +1190,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Skærbæk</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Maleri</g:custom_label_3>
-      <g:internal_label>['Maleri','Krea','Skærbæk']</g:internal_label>
+      <g:custom_label_3>Tønder</g:custom_label_3>
+      <g:internal_label>['Tønder','Maleri','Krea','Skærbæk']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2716335</g:id>
@@ -1719,7 +1719,7 @@
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Krea','Syning','Hensyntagende']</g:internal_label>
+      <g:internal_label>['Kolding','Få pladser tilbage','Krea','Syning','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2714115</g:id>
@@ -1876,28 +1876,6 @@
       <g:internal_label>['Tønder','Motion og sundhed','Yoga']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2712650</g:id>
-      <g:title><![CDATA[Dansk for begyndere]]></g:title>
-      <g:description><![CDATA[Lær dansk i dit eget tempo. Der vil være masser af plads til individuelle behov og ønsker til hvad din læring angår. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-begyndere?holdnr=2712650</g:link>
-      <g:image_link>https://www.fof.dk/media/djddgcvo/dansk-1186839.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>995.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
-      <g:custom_label_4>Bredebro</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tønder</g:custom_label_3>
-      <g:internal_label>['Tønder','Sprog','Dansk - Danish','Sprog niveau - Begyndere og fortsættere','Bredebro']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2716002</g:id>
       <g:title><![CDATA[Design med nål og tråd (sykursus)]]></g:title>
       <g:description><![CDATA[Her lærer du at sy tøj, enten ud fra mønstre eller egne mål. Det er også for dig, der måske mangler inspiration til at komme i gang. Se mere og tilmeld dig.]]></g:description>
@@ -1920,14 +1898,14 @@
       <g:internal_label>['Kolding','Krea','Syning']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2712652</g:id>
-      <g:title><![CDATA[Dansk for fortsættere]]></g:title>
-      <g:description><![CDATA[For dig, der allerede kan snakke lidt dansk. Styrk både det grammatiske og hverdagssproget i hyggelige rammer - helt lokalt. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-fortsaettere?holdnr=2712652</g:link>
-      <g:image_link>https://www.fof.dk/media/fkuluwls/dansk-251.jpg?width=1200</g:image_link>
+      <g:id>SJY-2712650</g:id>
+      <g:title><![CDATA[Dansk for begyndere]]></g:title>
+      <g:description><![CDATA[Lær dansk i dit eget tempo. Der vil være masser af plads til individuelle behov og ønsker til hvad din læring angår. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-begyndere?holdnr=2712650</g:link>
+      <g:image_link>https://www.fof.dk/media/djddgcvo/dansk-1186839.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>875.00 DKK</g:price>
+      <g:price>995.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
@@ -1962,6 +1940,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Sprog','Kinesisk','Sprog niveau - Begyndere og fortsættere']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2712652</g:id>
+      <g:title><![CDATA[Dansk for fortsættere]]></g:title>
+      <g:description><![CDATA[For dig, der allerede kan snakke lidt dansk. Styrk både det grammatiske og hverdagssproget i hyggelige rammer - helt lokalt. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-fortsaettere?holdnr=2712652</g:link>
+      <g:image_link>https://www.fof.dk/media/fkuluwls/dansk-251.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>875.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
+      <g:custom_label_4>Bredebro</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Tønder</g:custom_label_3>
+      <g:internal_label>['Tønder','Sprog','Dansk - Danish','Sprog niveau - Begyndere og fortsættere','Bredebro']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2716020</g:id>
@@ -2074,28 +2074,6 @@
       <g:internal_label>['Haderslev','Graviditet og barsel']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2714294</g:id>
-      <g:title><![CDATA[Musik og bevægelse med baby (2-7 måneder)]]></g:title>
-      <g:description><![CDATA[Et hold for voksne og babyer med bevægelse, lege, lyde, små danse, sang og sjov. Se mere og glæd jer til en hyggelig stund sammen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/musik-og-bevaegelse-med-baby-2-7-maaneder?holdnr=2714294</g:link>
-      <g:image_link>https://www.fof.dk/media/qyejkmp0/babytummel-231218-2131263.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>459.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Haderslev</g:custom_label_4>
-      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev','Graviditet og barsel']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2715293</g:id>
       <g:title><![CDATA[Yoga for alle]]></g:title>
       <g:description><![CDATA[Yoga i Skærbæk for begyndere og øvede. Lær rolige og varierende øvelser, der styrker kroppen og skaber bedre kontakt mellem krop og sind. Se mere og tilmeld dig.]]></g:description>
@@ -2116,6 +2094,28 @@
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Tønder</g:custom_label_3>
       <g:internal_label>['Tønder','Yoga','Motion og sundhed','Skærbæk']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2714294</g:id>
+      <g:title><![CDATA[Musik og bevægelse med baby (2-7 måneder)]]></g:title>
+      <g:description><![CDATA[Et hold for voksne og babyer med bevægelse, lege, lyde, små danse, sang og sjov. Se mere og glæd jer til en hyggelig stund sammen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/musik-og-bevaegelse-med-baby-2-7-maaneder?holdnr=2714294</g:link>
+      <g:image_link>https://www.fof.dk/media/qyejkmp0/babytummel-231218-2131263.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>459.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
+      <g:custom_label_4>Haderslev</g:custom_label_4>
+      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Graviditet og barsel']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2710800</g:id>
@@ -2467,7 +2467,7 @@
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Foredrag</g:custom_label_3>
-      <g:internal_label>['Foredrag','Kolding']</g:internal_label>
+      <g:internal_label>['Foredrag','Kolding','Hold til under 200 kr']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715942</g:id>
@@ -2884,8 +2884,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-03-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning</g:custom_label_3>
-      <g:internal_label>['Madlavning','Kolding']</g:internal_label>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Madlavning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2717862</g:id>
@@ -2906,8 +2906,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-03-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning</g:custom_label_3>
-      <g:internal_label>['Madlavning','Kolding']</g:internal_label>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Madlavning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2710040</g:id>

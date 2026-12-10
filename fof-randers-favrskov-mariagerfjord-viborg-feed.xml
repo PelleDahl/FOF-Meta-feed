@@ -46,8 +46,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2026-12-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Viborg</g:custom_label_3>
-      <g:internal_label>['Viborg','1 dags kursus','Randers','Motion','Viborg kurser','kurser 300-600 kr.','Randers C']</g:internal_label>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','1 dags kursus','førstehjælp','Viborg','Randers','Motion','Viborg kurser','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710573</g:id>
@@ -114,6 +114,28 @@
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
       <g:internal_label>['Starter snart (4 uger)','Randers','kurser under 300kr','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716214</g:id>
+      <g:title><![CDATA[GymStudiets Pilates øvede]]></g:title>
+      <g:description><![CDATA[GymStudiets pilates er god og effektiv træning for alle, også som genoptræning. Her kan du se holdtider for pilates hos FOF i Randers. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates?holdnr=716214</g:link>
+      <g:image_link>https://www.fof.dk/media/liif5qyc/1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1375.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Randers</g:custom_label_3>
+      <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-716243</g:id>
@@ -205,6 +227,28 @@
       <g:internal_label>['Starter snart (4 uger)','Randers','Randers C']</g:internal_label>
     </item>
 <item>
+      <g:id>RFMV-716209</g:id>
+      <g:title><![CDATA[GymStudiets Pilates]]></g:title>
+      <g:description><![CDATA[GymStudiets pilates er god og effektiv træning for alle, også som genoptræning. Her kan du se holdtider for pilates hos FOF i Randers. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates?holdnr=716209</g:link>
+      <g:image_link>https://www.fof.dk/media/liif5qyc/1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1375.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
+    </item>
+<item>
       <g:id>RFMV-711413</g:id>
       <g:title><![CDATA[Hatha Yoga ]]></g:title>
       <g:description><![CDATA[FOF er ikke kun en aftenskole, men også et yogacenter. Vi afholder mange forskellige typer yoga i Randers med uddannede instruktører i både dag- og aftentimerne, samt weekendworkshops i løbet af sæsonen. Hvis du ikke ved om du er mest til hatha, flow, yoga mod stress, eller ashtanga yoga, så kontakt kontoret. Yoga i Mariager er et nyt hold, hvor alle også er velkomne. 
@@ -226,28 +270,6 @@
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
       <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
-    </item>
-<item>
-      <g:id>RFMV-716209</g:id>
-      <g:title><![CDATA[GymStudiets Pilates]]></g:title>
-      <g:description><![CDATA[GymStudiets pilates er god og effektiv træning for alle, også som genoptræning. Her kan du se holdtider for pilates hos FOF i Randers. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates?holdnr=716209</g:link>
-      <g:image_link>https://www.fof.dk/media/liif5qyc/1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1375.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710636</g:id>
@@ -291,7 +313,7 @@
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
-      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','kurser 300-600 kr.','Randers C']</g:internal_label>
+      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710634</g:id>
@@ -316,28 +338,6 @@
       <g:internal_label>['Starter snart (4 uger)','Mariagerfjord','Randers','Randers NØ']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-716610</g:id>
-      <g:title><![CDATA[Croquis]]></g:title>
-      <g:description><![CDATA[FOF tilbyder studiegruppe i croquis. Tegnekursus med fokus på skitsering af kroppen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/croquis?holdnr=716610</g:link>
-      <g:image_link>https://www.fof.dk/media/snvnjwx0/croquis-tegning-af-lavi-perchik-via-unsplash.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>300.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Tegnekurser</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
-      <g:internal_label>['Starter snart (4 uger)','Randers','kurser under 300kr','kurser 300-600 kr.','Randers C']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-711490</g:id>
       <g:title><![CDATA[Hatha Yoga]]></g:title>
       <g:description><![CDATA[FOF er ikke kun en aftenskole, men også et yogacenter. Vi afholder mange forskellige typer yoga i Randers med uddannede instruktører i både dag- og aftentimerne, samt weekendworkshops i løbet af sæsonen. Hvis du ikke ved om du er mest til hatha, flow, yoga mod stress, eller ashtanga yoga, så kontakt kontoret. Yoga i Mariager er et nyt hold, hvor alle også er velkomne. 
@@ -359,6 +359,28 @@
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
       <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716610</g:id>
+      <g:title><![CDATA[Croquis]]></g:title>
+      <g:description><![CDATA[FOF tilbyder studiegruppe i croquis. Tegnekursus med fokus på skitsering af kroppen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/croquis?holdnr=716610</g:link>
+      <g:image_link>https://www.fof.dk/media/snvnjwx0/croquis-tegning-af-lavi-perchik-via-unsplash.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>300.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Randers','kurser under 300kr','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711412</g:id>
@@ -606,28 +628,6 @@
       <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-716236</g:id>
-      <g:title><![CDATA[GymStudiets Pilates Intro]]></g:title>
-      <g:description><![CDATA[Kom med på begynderkursus i pilates - eller vælg et introkursus, hvor du lærer alle grundprincipperne i den alsidige træningsform. Begge muligheder er for dig der gerne vil godt i gang med pilates. Tilmeld dig GymStudiets pilates hos FOF Randers. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates-intro?holdnr=716236</g:link>
-      <g:image_link>https://www.fof.dk/media/maahvlw0/pilates-liggende.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>485.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
-      <g:internal_label>['Starter snart (4 uger)','Motion','Randers','kurser 300-600 kr.','Randers C']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-711785</g:id>
       <g:title><![CDATA[Zumba Gold og afspænding]]></g:title>
       <g:description><![CDATA[Kom med på det danseglade hold Zumba Gold i Randers. Underviser Berit Svart har hold hos FOF i Randers. Vi danser sammen i 1 time og har en skøn afspænding til sidst.]]></g:description>
@@ -648,6 +648,28 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
       <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716236</g:id>
+      <g:title><![CDATA[GymStudiets Pilates Intro]]></g:title>
+      <g:description><![CDATA[Kom med på begynderkursus i pilates - eller vælg et introkursus, hvor du lærer alle grundprincipperne i den alsidige træningsform. Begge muligheder er for dig der gerne vil godt i gang med pilates. Tilmeld dig GymStudiets pilates hos FOF Randers. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates-intro?holdnr=716236</g:link>
+      <g:image_link>https://www.fof.dk/media/maahvlw0/pilates-liggende.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>485.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Motion','Randers','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-718806</g:id>
@@ -736,8 +758,30 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers NV']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-716225</g:id>
+      <g:title><![CDATA[GymStudiets Pilates]]></g:title>
+      <g:description><![CDATA[GymStudiets pilates er god og effektiv træning for alle, også som genoptræning. Her kan du se holdtider for pilates hos FOF i Randers. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/gymstudiets-pilates?holdnr=716225</g:link>
+      <g:image_link>https://www.fof.dk/media/liif5qyc/1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1375.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Motion','Randers NV']</g:internal_label>
+      <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-716224</g:id>
@@ -937,7 +981,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
-      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','kurser 300-600 kr.','Randers C']</g:internal_label>
+      <g:internal_label>['Starter snart (4 uger)','Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-718802</g:id>
@@ -1024,8 +1068,8 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Viborg</g:custom_label_4>
       <g:start_date>2027-01-10T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Viborg</g:custom_label_3>
-      <g:internal_label>['Viborg','Viborg kurser','kurser under 300kr','Weekend']</g:internal_label>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Viborg','Viborg kurser','kurser under 300kr','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-718815</g:id>
@@ -1047,7 +1091,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Viborg</g:custom_label_4>
       <g:start_date>2027-01-10T00:00:00.000Z</g:start_date>
       <g:custom_label_3>førstehjælp</g:custom_label_3>
-      <g:internal_label>['førstehjælp','Viborg','1 dags kursus','Randers','Motion','Viborg kurser','kurser 300-600 kr.']</g:internal_label>
+      <g:internal_label>['førstehjælp','Starter snart (4 uger)','Viborg','1 dags kursus','Randers','Motion','Viborg kurser','kurser 300-600 kr.']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-718804</g:id>
@@ -1068,8 +1112,8 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Viborg</g:custom_label_4>
       <g:start_date>2027-01-10T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Viborg</g:custom_label_3>
-      <g:internal_label>['Viborg','Viborg kurser','kurser under 300kr','Weekend']</g:internal_label>
+      <g:custom_label_3>Starter snart (4 uger)</g:custom_label_3>
+      <g:internal_label>['Starter snart (4 uger)','Viborg','Viborg kurser','kurser under 300kr','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710450</g:id>
@@ -1230,52 +1274,6 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-710413</g:id>
-      <g:title><![CDATA[Spansk øvede]]></g:title>
-      <g:description><![CDATA[Drømmer du om at kunne tale spansk på rejsen eller bare lære et af verdens mest udbredte sprog helt fra bunden? 
-På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så du kan begynde - eller blive endnu bedre til at forstå og bruge spansk i hverdagsnære situationer.
-]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/spansk?holdnr=710413</g:link>
-      <g:image_link>https://www.fof.dk/media/tnblkylx/spansk-fortov-cafe-sommer.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1295.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Spansk</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Randers C']</g:internal_label>
-    </item>
-<item>
-      <g:id>RFMV-710242</g:id>
-      <g:title><![CDATA[Babysvømning (2 - 6 mdr.)]]></g:title>
-      <g:description><![CDATA[Gå til babysvømning i Randers hos FOF. Babysvømning er for babyer fra 2-24 måneder i varmtvandsbassin med fokus på vandtilvænning, leg og tryghed. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/babysvoemning?holdnr=710242</g:link>
-      <g:image_link>https://www.fof.dk/media/ekxbmu0h/far-og-baby-i-vandet.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>900.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Randers NV']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-710633</g:id>
       <g:title><![CDATA[Klaver eller guitar]]></g:title>
       <g:description><![CDATA[Gå til klaver eller guitar hos musikunderviser Esther Olesen. Du lærer akkorder og at spille efter noder så du kan spille mange forskellige sange, fx akkompagnere til fællessang på dit arbejde eller i familien. FOF aftenskolen har hold i Randers, Spentrup og Hobro.]]></g:description>
@@ -1341,6 +1339,52 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Motion</g:custom_label_3>
       <g:internal_label>['Motion','Favrskov','Hammel']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-710242</g:id>
+      <g:title><![CDATA[Babysvømning (2 - 6 mdr.)]]></g:title>
+      <g:description><![CDATA[Gå til babysvømning i Randers hos FOF. Babysvømning er for babyer fra 2-24 måneder i varmtvandsbassin med fokus på vandtilvænning, leg og tryghed. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/babysvoemning?holdnr=710242</g:link>
+      <g:image_link>https://www.fof.dk/media/ekxbmu0h/far-og-baby-i-vandet.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>900.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Randers</g:custom_label_3>
+      <g:internal_label>['Randers','Randers NV']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-710413</g:id>
+      <g:title><![CDATA[Spansk øvede]]></g:title>
+      <g:description><![CDATA[Drømmer du om at kunne tale spansk på rejsen eller bare lære et af verdens mest udbredte sprog helt fra bunden? 
+På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så du kan begynde - eller blive endnu bedre til at forstå og bruge spansk i hverdagsnære situationer.
+]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/spansk?holdnr=710413</g:link>
+      <g:image_link>https://www.fof.dk/media/tnblkylx/spansk-fortov-cafe-sommer.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1295.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Spansk</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Randers</g:custom_label_3>
+      <g:internal_label>['Randers','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-715564</g:id>
@@ -1746,28 +1790,6 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:internal_label>['FVU','Randers','Randers C']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-711790</g:id>
-      <g:title><![CDATA[Selskabsdans Nye begyndere]]></g:title>
-      <g:description><![CDATA[Er du nybegynder så kom godt i gang med selskabsdans hos FOF Randers]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/selskabsdans-brugsdans-begyndere?holdnr=711790</g:link>
-      <g:image_link>https://www.fof.dk/media/cptjx3wu/dansetime-i-afslappet-toej-umbraco-kvadrat.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1920.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Randers','Randers C']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-717081</g:id>
       <g:title><![CDATA[Yoga Alignment  - Hammel]]></g:title>
       <g:description><![CDATA[Find dit nye yogahold og ro på krop og sind. Tilmelding hos FOF Favrskov på hold med yoga i Hammel. Du kan gå til mange slags yoga hos Luna Sommer i Yoga & Mind i Hammel.]]></g:description>
@@ -1788,6 +1810,28 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Motion</g:custom_label_3>
       <g:internal_label>['Motion','Favrskov','Hammel']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-711790</g:id>
+      <g:title><![CDATA[Selskabsdans Nye begyndere]]></g:title>
+      <g:description><![CDATA[Er du nybegynder så kom godt i gang med selskabsdans hos FOF Randers]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/selskabsdans-brugsdans-begyndere?holdnr=711790</g:link>
+      <g:image_link>https://www.fof.dk/media/cptjx3wu/dansetime-i-afslappet-toej-umbraco-kvadrat.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1920.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Motion</g:custom_label_3>
+      <g:internal_label>['Motion','Randers','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-715555</g:id>
@@ -1964,7 +2008,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
+      <g:internal_label>['Randers','Motion','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711843</g:id>
@@ -2516,7 +2560,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','Motion','Randers C']</g:internal_label>
+      <g:internal_label>['Randers','Motion','kurser 300-600 kr.','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710734</g:id>
@@ -2848,7 +2892,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Randers C']</g:internal_label>
+      <g:internal_label>['Nyhed','Randers','Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711604</g:id>
@@ -2893,6 +2937,27 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Randers','1 dags kursus','Randers C']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-711154</g:id>
+      <g:title><![CDATA[Astrologi 2 - for let øvede]]></g:title>
+      <g:description><![CDATA[Astrologi 2 - for let øvede Dette kursus er for dig, der allerede ved lidt om astrologi og gerne vil blive bedre til at læse horoskoper. Du har nogenlunde styr på de forskellige planeter og stjernetegn; du ved hvordan et horoskop ser ud og hvordan man kan begynde at forstå det. Hen over seks undervisningsgange skal vi udvide denne forståelse af planeterne og tegnene. Vi skal øve os i at tyde horoskoper og samle de forskellige dele til en helhed. Vi vil få en dybere indsigt i planeternes samspil ved at undersøge begrebet "herskerskaber" og lære at bruge det aktivt i analysen af et horoskop. Dette åbner for en mere nuanceret fortolkning af fødselshoroskopets - og dermed menneskets - indre dynamik. For at tilegne os det astrologiske håndværk bedst muligt, bruger vi konkrete horoskoper fra kendte, historiske personer. Undervisningen veksler mellem oplæg og øvelser, da vi lærer bedst ved at prøve selv. Kender du dit fødselstidspunkt, og vil dele dit horoskop, kan vi også inddrage vores personlige horoskoper i undervisningen. Forudsætning for deltagelse: - Du har grundlæggende kendskab til planeterne, især de syv traditionelle: Sol, Måne, Merkur, Venus, Mars, Jupiter og Saturn. - Du har grundlæggende kendskab til stjernetegnene - Du er bevidst om at der findes noget der hedder "huse" og "aspekter" men er ikke nødvendigvis trænet i at analysere dem. . - eller: Du har gennemført kurset "Astrologi for begyndere". Det faglige grundlag er den traditionelle astrologi, som den udviklede sig i den græsk-romerske kultur for over 2000 år siden. Det er det fundament, al nyere astrologi hviler på, hvilket giver dig et godt fundament og mulighed for senere at arbejde videre med den astrologiske retning, du er tiltrukket af. Efter de seks undervisningsgange er det muligt at forlænge kurset med yderligere lektioner, hvis der er stemning for det på holdet. Har du spørgsmål angående deltagelse eller kurset som sådan er du meget velkommen til at kontakte mig pr mail eller telefon. tlf. 30256036 mail: msrisvig@gmail.com]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/astrologi-2-for-let-oevede?holdnr=711154</g:link>
+      <g:image_link></g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1000.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kulturfag og samfund</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Randers C']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-711103</g:id>
@@ -3112,7 +3177,7 @@ På FOF aftenskolen i Randers får du en tryg og motiverende undervisning, så d
       <g:custom_label_4>Randers</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Randers</g:custom_label_3>
-      <g:internal_label>['Randers','kurser under 300kr','kurser 300-600 kr.','Randers NV']</g:internal_label>
+      <g:internal_label>['Randers','kurser under 300kr','Randers NV']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710452</g:id>
@@ -4310,28 +4375,6 @@ Du lærer at lave dine egne mønstre]]></g:description>
       <g:internal_label>['Nyhed','Weekend','1 dags kursus','Randers','Mindfulness / personlig udvikling','kurser under 300kr','Randers C']</g:internal_label>
     </item>
 <item>
-      <g:id>RFMV-711528</g:id>
-      <g:title><![CDATA[Surdejsbagning]]></g:title>
-      <g:description><![CDATA[Bag dig eget lækre og sunde brød på surdejskursus hos FOF. Vi bager i køkkenet på Kristrup Skole, Randers SØ. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/surdejsbagning?holdnr=711528</g:link>
-      <g:image_link>https://www.fof.dk/media/zoamb45i/surdejsboller-sitecore.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>505.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Bagning og søde sager</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
-      <g:custom_label_4>Randers</g:custom_label_4>
-      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>1 dags kursus</g:custom_label_3>
-      <g:internal_label>['1 dags kursus','Nyhed','Randers','kurser 300-600 kr.','Randers SØ']</g:internal_label>
-    </item>
-<item>
       <g:id>RFMV-711636</g:id>
       <g:title><![CDATA[Hvad er et hjem, når man ikke har en fast adresse?]]></g:title>
       <g:description><![CDATA[Sidse fortæller i FN's verdensmålsuge om hvordan livet kan leves på en sejlbåd. Sejle rundt i verden og stadig passe et fuldtidsarbejde.
@@ -4353,6 +4396,28 @@ Kom til Mariager og hør et spændene og inspirerende foredrag med Sisi at sea.]
       <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Foredrag</g:custom_label_3>
       <g:internal_label>['Foredrag','Mariagerfjord','Mariager']</g:internal_label>
+    </item>
+<item>
+      <g:id>RFMV-711528</g:id>
+      <g:title><![CDATA[Surdejsbagning]]></g:title>
+      <g:description><![CDATA[Bag dig eget lækre og sunde brød på surdejskursus hos FOF. Vi bager i køkkenet på Kristrup Skole, Randers SØ. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-randers-favrskov-mariagerfjord-viborg/surdejsbagning?holdnr=711528</g:link>
+      <g:image_link>https://www.fof.dk/media/zoamb45i/surdejsboller-sitecore.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>505.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Randers-Favrskov-Mariagerfjord-Viborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Bagning og søde sager</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
+      <g:custom_label_4>Randers</g:custom_label_4>
+      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>1 dags kursus</g:custom_label_3>
+      <g:internal_label>['1 dags kursus','Nyhed','Randers','kurser 300-600 kr.','Randers SØ']</g:internal_label>
     </item>
 <item>
       <g:id>RFMV-710759</g:id>
