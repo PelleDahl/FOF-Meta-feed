@@ -426,7 +426,7 @@
 <item>
       <g:id>SVS-126627</g:id>
       <g:title><![CDATA[Voksen/barn gymnastik 1,5-3 år]]></g:title>
-      <g:description><![CDATA[Voksen/barn-gymnastik i Slagelse med leg, rytmik og motorik. Skab trygge stunder med bevægelse, nærvær og fællesskab hos FOF]]></g:description>
+      <g:description><![CDATA[Gå til forældre-barn-gymnastik i Slagelse med dit barn på 1,5-3 år. Styrk barnets motorik gennem leg, rytmik og bevægelse på hold med maks. 14 børn.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/voksen-barn-gymnastik?holdnr=126627</g:link>
       <g:image_link>https://www.fof.dk/media/syreuteo/voksen-barn-gymnastik-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -448,7 +448,7 @@
 <item>
       <g:id>SVS-126527</g:id>
       <g:title><![CDATA[Voksen/barn gymnastik 1,5-3 år]]></g:title>
-      <g:description><![CDATA[Voksen/barn-gymnastik i Slagelse med leg, rytmik og motorik. Skab trygge stunder med bevægelse, nærvær og fællesskab hos FOF]]></g:description>
+      <g:description><![CDATA[Gå til forældre-barn-gymnastik i Slagelse med dit barn på 1,5-3 år. Styrk barnets motorik gennem leg, rytmik og bevægelse på hold med maks. 14 børn.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/voksen-barn-gymnastik?holdnr=126527</g:link>
       <g:image_link>https://www.fof.dk/media/syreuteo/voksen-barn-gymnastik-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -490,28 +490,6 @@
       <g:internal_label>['Næstved','Kalender - Januar','Endagskurser','Sandved']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-655527</g:id>
-      <g:title><![CDATA[Blid Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=655527</g:link>
-      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>970.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ringsted</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ringsted</g:custom_label_3>
-      <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-107227</g:id>
       <g:title><![CDATA[Martinus' åndsvidenskab]]></g:title>
       <g:description><![CDATA[Dyk ned i Martinus’ åndsvidenskab på kursus i Slagelse. Lær om kosmisk bevidsthed, livets struktur, symboler og hvordan tanker påvirker vores fysiske og psykiske velbefindende.]]></g:description>
@@ -532,6 +510,28 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar','Foredrag']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-655527</g:id>
+      <g:title><![CDATA[Blid Yoga]]></g:title>
+      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=655527</g:link>
+      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>970.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ringsted</g:custom_label_3>
+      <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-168027</g:id>
@@ -602,7 +602,7 @@
 <item>
       <g:id>SVS-167827</g:id>
       <g:title><![CDATA[Tegning og akvarel - for begyndere]]></g:title>
-      <g:description><![CDATA[Lær grundlæggende tegning og akvarel på et kreativt kursus for begyndere i Ringsted og Sorø. Få teknikker til skitser, farver og observation hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær grundlæggende tegning og akvarel på et kreativt kursus for begyndere i Sorø. Få teknikker til skitser, farver og observation hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/tegning-og-akvarel-for-begyndere?holdnr=167827</g:link>
       <g:image_link>https://www.fof.dk/media/hp2fvuvd/tegning-og-akvarel-tegne-malekursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -886,6 +886,28 @@
       <g:internal_label>['Sorø']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-167627</g:id>
+      <g:title><![CDATA[Blomsterbinding]]></g:title>
+      <g:description><![CDATA[Gå til blomsterbinding i Slagelse, og lær at binde og sammensætte årstidens blomster og planter. Nye temaer hver mødegang. Alle kan være med.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blomsterbinding?holdnr=167627</g:link>
+      <g:image_link>https://www.fof.dk/media/zdmjlhas/blomsterbinding-paaskeinspiration-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>635.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Blomsterbinding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Blomsterbinding</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-807027</g:id>
       <g:title><![CDATA[Tirsdagsklubben]]></g:title>
       <g:description><![CDATA[Gå til Tirsdagsklubben i Næstved med foredrag hver anden tirsdag. Mød spændende foredragsholdere, og få nye oplevelser og viden. Nyt program hver sæson.]]></g:description>
@@ -1108,7 +1130,7 @@
 <item>
       <g:id>SVS-365327</g:id>
       <g:title><![CDATA[Tegning og akvarel - for begyndere]]></g:title>
-      <g:description><![CDATA[Lær grundlæggende tegning og akvarel på et kreativt kursus for begyndere i Ringsted og Sorø. Få teknikker til skitser, farver og observation hos FOF.]]></g:description>
+      <g:description><![CDATA[Lær grundlæggende tegning og akvarel på et kreativt kursus for begyndere i Sorø. Få teknikker til skitser, farver og observation hos FOF.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/tegning-og-akvarel-for-begyndere?holdnr=365327</g:link>
       <g:image_link>https://www.fof.dk/media/hp2fvuvd/tegning-og-akvarel-tegne-malekursus-fof-aftenskolen-01.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1370,6 +1392,28 @@
       <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-665327</g:id>
+      <g:title><![CDATA[Hækling for begyndere]]></g:title>
+      <g:description><![CDATA[Lær at hækle på et hæklekursus for begyndere i Ringsted eller Slagelse. Få styr på hæklemasker og opskrifter, og kom i gang med dine egne projekter.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/haekling-for-begyndere?holdnr=665327</g:link>
+      <g:image_link>https://www.fof.dk/media/crsner50/haekling-for-begyndere-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>845.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ringsted</g:custom_label_3>
+      <g:internal_label>['Ringsted','Familie']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-156127</g:id>
       <g:title><![CDATA[Kundalini Yoga]]></g:title>
       <g:description><![CDATA[Gå til Kundalini Yoga i Sorø, og oplev samspillet mellem yogaøvelser, åndedræt, meditation og mantraer med fokus på ro, energi og kropsligt nærvær.]]></g:description>
@@ -1412,6 +1456,28 @@
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-167227</g:id>
+      <g:title><![CDATA[Hækling for begyndere]]></g:title>
+      <g:description><![CDATA[Lær at hækle på et hæklekursus for begyndere i Ringsted eller Slagelse. Få styr på hæklemasker og opskrifter, og kom i gang med dine egne projekter.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/haekling-for-begyndere?holdnr=167227</g:link>
+      <g:image_link>https://www.fof.dk/media/crsner50/haekling-for-begyndere-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>845.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-156027</g:id>
@@ -2489,6 +2555,28 @@
       <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
     </item>
 <item>
+      <g:id>SVS-167327</g:id>
+      <g:title><![CDATA[Hækling for begyndere]]></g:title>
+      <g:description><![CDATA[Lær at hækle på et hæklekursus for begyndere i Ringsted eller Slagelse. Få styr på hæklemasker og opskrifter, og kom i gang med dine egne projekter.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/haekling-for-begyndere?holdnr=167327</g:link>
+      <g:image_link>https://www.fof.dk/media/crsner50/haekling-for-begyndere-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>845.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-04-15T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Familie']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-866427</g:id>
       <g:title><![CDATA[Få styr på dine farver del 3]]></g:title>
       <g:description><![CDATA[Lær om farvelære, farveteori og farvernes samspil i maleriet på vores akrylmalekurser i Sandved ved Næstved. Vi kombinerer teori og praksis.]]></g:description>
@@ -2597,6 +2685,28 @@
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved','Endagskurser']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-167927</g:id>
+      <g:title><![CDATA[Tegning og skitser udendørs]]></g:title>
+      <g:description><![CDATA[Lær grundlæggende teknikker i tegning og akvarel på en udendørs workshop i skoven ved Sorø, hvor vi maler foråret frem på papiret. For alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/tegning-og-skitser-udendoers?holdnr=167927</g:link>
+      <g:image_link>https://www.fof.dk/media/damiaxmz/tegning-og-akvarel-i-naturen-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>320.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-04-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Endagskurser','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-705427</g:id>
