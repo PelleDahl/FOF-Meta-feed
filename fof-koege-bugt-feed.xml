@@ -820,28 +820,6 @@
       <g:internal_label>['Endagskurser','Køge','Forår','400']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52801</g:id>
-      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
-      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
-      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1182.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Køge</g:custom_label_3>
-      <g:internal_label>['Køge','Forår']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53026</g:id>
       <g:title><![CDATA[Knivkursus]]></g:title>
       <g:description><![CDATA[Hvis du elsker godt håndværk - eller kender en der gør - er et weekendkursus i knivmageri et godt valg. Tilmeld dig og bliv helt skarp i Køge]]></g:description>
@@ -862,6 +840,28 @@
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52801</g:id>
+      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
+      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
+      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1182.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Køge</g:custom_label_3>
+      <g:internal_label>['Køge','Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53213</g:id>
@@ -952,6 +952,27 @@
       <g:internal_label>['Køge','Forår']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-53685</g:id>
+      <g:title><![CDATA[Klaver]]></g:title>
+      <g:description><![CDATA[Lær at spille klaver, det er aldrig for sent. Deltag i klaverundervisning hos FOF Køge Bugt. Lær at spille klassiske og rytmiske stykker, nodelære, fingersætning og akkordopbygning. Undervisning for alle niveauer – nybegynder til øvet. Tilmeld dig i dag og (gen)opdag glæden ved musik!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/klaver?holdnr=53685</g:link>
+      <g:image_link>https://www.fof.dk/media/fynlom0m/25.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1150.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Stenløse</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Stenløse']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-52060</g:id>
       <g:title><![CDATA[Turistfransk for begyndere (A1)]]></g:title>
       <g:description><![CDATA[Franskundervisning i aftenskolen. Lær et nyt sprog med FOF Køge Bugt . Vi har franskundervisning i Køge, Greve og Stenløse. Fransk for begyndere og øvede. Det begynder på aftenskolen.]]></g:description>
@@ -972,6 +993,28 @@
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53675</g:id>
+      <g:title><![CDATA[Sang]]></g:title>
+      <g:description><![CDATA[Sangundervisning hos FOF Lejre, Solrød, Stevns, Køge og Egedal med FOF Køge Bugt. For begyndere, letøvede og øvede, med fokus på bedre åndedræt, stemmekontrol og klang i sang.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sang?holdnr=53675</g:link>
+      <g:image_link>https://www.fof.dk/media/1bkl4z1c/kor-fof-aftenskolen-04.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1840.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Stenløse</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53206</g:id>
@@ -1060,6 +1103,27 @@
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge','800']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53658</g:id>
+      <g:title><![CDATA[Hyggeguitar for seniorer - sammenspilshold]]></g:title>
+      <g:description><![CDATA[Individuel guitarundervisning for voksne i Køge og Stenløse. Lær at spille guitar i dit eget tempo. Få styr på akkorder, rytmer og teknik, og bliv en ægte guitarhero hos FOF Køge]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/guitar?holdnr=53658</g:link>
+      <g:image_link>https://www.fof.dk/media/nhclujc1/guitar-fof-koege.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2070.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53201</g:id>
@@ -1304,6 +1368,28 @@
       <g:internal_label>['Stevns','Forår','Hårlev']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-52348</g:id>
+      <g:title><![CDATA[Hatha Yoga]]></g:title>
+      <g:description><![CDATA[For dig, der vil dyrke yoga på små trygge hold med plads til særlige hensyn. Vi har hensyntagende yoga i Køge, Greve, Solrød, Roskilde, Lejre, Stevns, Bornholm og Egedal Kommune.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hensyntagende-yoga?holdnr=52348</g:link>
+      <g:image_link>https://www.fof.dk/media/xb0n4ui0/yoga-fof-aftenskolen-28.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>952.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Roskilde</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Hensyntagende</g:custom_label_3>
+      <g:internal_label>['Hensyntagende','Roskilde']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53673</g:id>
       <g:title><![CDATA[Klassisk klaver - begyndere og letøvede]]></g:title>
       <g:description><![CDATA[Lær at spille klaver, det er aldrig for sent. Deltag i klaverundervisning hos FOF Køge Bugt. Lær at spille klassiske og rytmiske stykker, nodelære, fingersætning og akkordopbygning. Undervisning for alle niveauer – nybegynder til øvet. Tilmeld dig i dag og (gen)opdag glæden ved musik!]]></g:description>
@@ -1368,6 +1454,28 @@
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Endagskurser','Solrød','400','Weekend','Solrød Strand']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52349</g:id>
+      <g:title><![CDATA[Yin Yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52349</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>952.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Roskilde</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Roskilde']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52207</g:id>
@@ -1478,6 +1586,27 @@
       <g:start_date>2027-02-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Endagskurser','Køge','300']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53427</g:id>
+      <g:title><![CDATA[Stil og Makeup: find dit personlige look]]></g:title>
+      <g:description><![CDATA[Lær at lægge naturlig makeup på vores makeupkursus i Greve. Få tips til hudpleje, hårstyling, farver og påklædning, og find din personlige stil hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/stil-og-makeup-find-dit-personlige-look?holdnr=53427</g:link>
+      <g:image_link>https://www.fof.dk/media/s55b4pee/stil-og-makeup-greve-fof-aftenskolen.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>812.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Livsstil og trivsel &gt; Kropspleje</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Livsstil og trivsel</g:custom_label_1>
+      <g:custom_label_2>Kropspleje</g:custom_label_2>
+      <g:custom_label_4>Greve</g:custom_label_4>
+      <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53672</g:id>
@@ -1898,28 +2027,6 @@
       <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52203</g:id>
-      <g:title><![CDATA[Yin yoga]]></g:title>
-      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52203</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>895.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Smørum</g:custom_label_4>
-      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Egedal</g:custom_label_3>
-      <g:internal_label>['Egedal','Forår','900','Weekend','Smørum']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52202</g:id>
       <g:title><![CDATA[Vinyasa flow yoga og breathwork]]></g:title>
       <g:description><![CDATA[En lækker flowyoga på faste hold med erfaren underviser. Dyrk vinyasa flow yoga med FOF Køge Bugt. En dynamisk yogaform til dig der ønsker en poweryoga. FOF Aftenskolen har vinyasa flow yoga i Køge, Greve og Smørum]]></g:description>
@@ -1940,6 +2047,28 @@
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Egedal</g:custom_label_3>
       <g:internal_label>['Egedal','Forår','900','Smørum']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52203</g:id>
+      <g:title><![CDATA[Yin yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52203</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>895.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Smørum</g:custom_label_4>
+      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Egedal</g:custom_label_3>
+      <g:internal_label>['Egedal','Forår','900','Weekend','Smørum']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53879</g:id>
@@ -3218,6 +3347,91 @@
       <g:internal_label>['Forår','Endagskurser','Egedal','400','Ølstykke']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-52457</g:id>
+      <g:title><![CDATA[Hensyntagende Pilates - Køge ]]></g:title>
+      <g:description><![CDATA[Du kan styrke din kernemuskulatur og tage hensyn til skavanker på en gang.  Hensyntagende Pilates i Køge er klassisk pilates med kompetente undervisere. For dig, der har brug for en træning, der tager hensyn til dine særlige behov, og samtidig ønsker at styrke din krop. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hensyntagende-pilates?holdnr=52457</g:link>
+      <g:image_link>https://www.fof.dk/media/e3yms4yj/9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>938.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Hensyntagende</g:custom_label_3>
+      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52458</g:id>
+      <g:title><![CDATA[Hensyntagende Yoga Pilates - Køge]]></g:title>
+      <g:description><![CDATA[Gå til yoga pilates lokalt på små hold med erfarne instruktører. Dyrk Yoga Pilates med FOF Køge Bugt i Køge, Greve, Solrød og Hvalsø. Her er plads til alle kroppe og nivauer og du kommer stærkere og gladere ud. Vores dygtige instruktører giver dig ugentlig times styrke og indre ro. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-pilates?holdnr=52458</g:link>
+      <g:image_link>https://www.fof.dk/media/4sehmimr/yoga-pilates-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>751.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52460</g:id>
+      <g:title><![CDATA[Yoga Pilates - Køge ]]></g:title>
+      <g:description><![CDATA[Gå til yoga pilates lokalt på små hold med erfarne instruktører. Dyrk Yoga Pilates med FOF Køge Bugt i Køge, Greve, Solrød og Hvalsø. Her er plads til alle kroppe og nivauer og du kommer stærkere og gladere ud. Vores dygtige instruktører giver dig ugentlig times styrke og indre ro. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-pilates?holdnr=52460</g:link>
+      <g:image_link>https://www.fof.dk/media/4sehmimr/yoga-pilates-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>938.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-12T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52459</g:id>
+      <g:title><![CDATA[Pilates - Køge]]></g:title>
+      <g:description><![CDATA[Pilates i flotte lokaler, meget erfarne instruktører og trygge små hold.  Lige nu har vi pilates i Greve, Køge og Ishøj. Pilates i FOF Køge Bugt er for dig, der vil forpligte dig på at dyrke pilates hver uge i et trygt rum med plads til alle.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/pilates?holdnr=52459</g:link>
+      <g:image_link>https://www.fof.dk/media/finlrtzy/pilates-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>938.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-12T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Køge']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53877</g:id>
       <g:title><![CDATA[Naturskøn sejltur på Mølleåen og Lyngby sø samt besøg i Exillion Barokhave]]></g:title>
       <g:description><![CDATA[Tag med på sejltur på Mølleåen og Lyngby Sø, nyd frokost på Rungsted Kro og oplev Exillion Barokhave på en guidet rundvisning. Bus og frokost inkluderet.]]></g:description>
@@ -3504,6 +3718,28 @@
       <g:internal_label>['Forår','Endagskurser','200 kr','Weekend']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-52362</g:id>
+      <g:title><![CDATA[3 dages Yin Yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52362</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>599.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-06-24T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Køge']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-52890</g:id>
       <g:title><![CDATA[Blomster og landskaber: 3-dages sommerkursus med akvarel]]></g:title>
       <g:description><![CDATA[Giv dig selv en kreativ hobby som gave og mal akvarel: En smuk, vandbaseret farve, du kan tage med dig alle steder.  FOF Køge Bugt har akvarelhold i Køge, Greve, Roskilde , så du kan dykke ned i akvarelteknikker og få mange gode akvareltimer. ]]></g:description>
@@ -3524,6 +3760,28 @@
       <g:start_date>2027-06-29T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge','1000','Weekend']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52351</g:id>
+      <g:title><![CDATA[3 dages Yin Yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52351</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>599.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-08-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Weekend</g:custom_label_3>
+      <g:internal_label>['Weekend','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53993</g:id>

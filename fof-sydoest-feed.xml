@@ -43,8 +43,9 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-335327</g:id>
@@ -63,8 +64,9 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Strygere</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-335127</g:id>
@@ -83,8 +85,9 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-335027</g:id>
@@ -103,8 +106,9 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-139027</g:id>
@@ -234,27 +238,6 @@
       <g:custom_label_4>Sakskøbing</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:internal_label>['Sakskøbing']</g:internal_label>
-    </item>
-<item>
-      <g:id>SYO-355027</g:id>
-      <g:title><![CDATA[Yoga]]></g:title>
-      <g:description><![CDATA[Gå til yoga hos FOF Sydøst i Vordingborg, Sakskøbing, Faxe Ladeplads og Stubbekøbing. Yogahold for både begyndere og øvede med fokus på ro, styrke og smidighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/yoga?holdnr=355027</g:link>
-      <g:image_link>https://www.fof.dk/media/d2pjn21b/21.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1355.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøst</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Stubbekøbing</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Stubbekøbing']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-355327</g:id>
