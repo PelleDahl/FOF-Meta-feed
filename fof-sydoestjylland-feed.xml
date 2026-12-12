@@ -2084,28 +2084,6 @@
       <g:internal_label>['Workshops','Vejle Øst']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274045</g:id>
-      <g:title><![CDATA[Body SDS grundtræning - Prøvetime]]></g:title>
-      <g:description><![CDATA[Body SDS i Vejle hos FOF. Et unikt, dansk træningssystem, der kan være med til at afhjælpe skavanker, forbedre bevægeligheden i låste led og løsne op i spændte, usmidige muskler. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/body-sds-grundtraening?holdnr=274045</g:link>
-      <g:image_link>https://www.fof.dk/media/u5obyzg3/body-sds-umbraco.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Prøvetime</g:custom_label_3>
-      <g:internal_label>['Prøvetime','Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274660</g:id>
       <g:title><![CDATA[Guitar (elektrisk eller akustisk)]]></g:title>
       <g:description><![CDATA[Lær at spille guitar i Vejle på vores guitarkursus for begyndere og øvede. Få guitarundervisning på akustisk guitar eller elguitar, tilpasset dit niveau og dine mål.]]></g:description>
@@ -2710,27 +2688,6 @@
       <g:internal_label>['Gaveidéer','Workshops','Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274338</g:id>
-      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
-      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=274338</g:link>
-      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1305.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274002</g:id>
       <g:title><![CDATA[Yoga for alle]]></g:title>
       <g:description><![CDATA[Prøv yoga i Vejle med fokus på ro, smidighed og kropsbevidsthed. Yogahold for begyndere og letøvede med mindfulness og afspænding.]]></g:description>
@@ -2751,6 +2708,27 @@
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274338</g:id>
+      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
+      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=274338</g:link>
+      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1305.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274340</g:id>
