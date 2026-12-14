@@ -69,7 +69,7 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
+      <g:internal_label>['Slagelse','Kalender - Januar','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-136027</g:id>
@@ -91,7 +91,7 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Familie']</g:internal_label>
+      <g:internal_label>['Slagelse','Kalender - Januar','Starter snart','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-826027</g:id>
@@ -113,7 +113,7 @@
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
-      <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
+      <g:internal_label>['Næstved','Kalender - Januar','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-136127</g:id>
@@ -2866,28 +2866,6 @@
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-167527</g:id>
-      <g:title><![CDATA[Patchwork]]></g:title>
-      <g:description><![CDATA[Lær patchwork i Slagelse. Skab tæpper, tasker og gaver med stof, farver og mønstre. Kreativt kursus med plads til alle hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/patchwork?holdnr=167527</g:link>
-      <g:image_link>https://www.fof.dk/media/qatd3qwp/patchwork-kursus-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>925.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndarbejde</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Endagskurser']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-146227</g:id>
       <g:title><![CDATA[Coretræning for begyndere]]></g:title>
       <g:description><![CDATA[Få stærkere core og bedre balance med coretræning hos FOF i Slagelse og Næstved. Kombinér smidighed, styrke og rolige yoga-udstræk.]]></g:description>
@@ -2908,6 +2886,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-167527</g:id>
+      <g:title><![CDATA[Patchwork]]></g:title>
+      <g:description><![CDATA[Lær patchwork i Slagelse. Skab tæpper, tasker og gaver med stof, farver og mønstre. Kreativt kursus med plads til alle hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/patchwork?holdnr=167527</g:link>
+      <g:image_link>https://www.fof.dk/media/qatd3qwp/patchwork-kursus-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>925.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Kalender - Januar','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-157827</g:id>

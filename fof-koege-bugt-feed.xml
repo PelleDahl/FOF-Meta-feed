@@ -69,7 +69,7 @@
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2026-12-29T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Endagskurser</g:custom_label_3>
-      <g:internal_label>['Endagskurser','Greve','400']</g:internal_label>
+      <g:internal_label>['Endagskurser','Greve','400','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53503</g:id>
@@ -600,28 +600,6 @@
       <g:internal_label>['Greve','Endagskurser','Forår','400']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53006</g:id>
-      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
-      <g:description><![CDATA[Bliver hurtigt udsolgt: Vil du have en kyndig indkøring i keramik på et hyggeligt hold, med plads til hyggesnak og vejledning? Vi har keramik i Køge, Ishøj, Greve, Solrød, Bjæverskov.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/keramik?holdnr=53006</g:link>
-      <g:image_link>https://www.fof.dk/media/jpfbdl4s/keramik-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1199.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Køge</g:custom_label_3>
-      <g:internal_label>['Køge','Forår','ledige pladser - keramik','Weekend']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-50998</g:id>
       <g:title><![CDATA[Seniorhøjskole - Ishøj]]></g:title>
       <g:description><![CDATA[Her får du serveret spændende viden hver uge! Sammen med dit hold får du hver uge serveret et foredrag fra en enormt dygtig og vidende foredragsholder. 2026 giver dig foredrag med Jesper Steinmetz, Johannes Langkilde, Anja C. Andersen. ]]></g:description>
@@ -820,28 +798,6 @@
       <g:internal_label>['Endagskurser','Køge','Forår','400']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52801</g:id>
-      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
-      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
-      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1182.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Køge</g:custom_label_3>
-      <g:internal_label>['Køge','Forår']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53026</g:id>
       <g:title><![CDATA[Knivkursus]]></g:title>
       <g:description><![CDATA[Hvis du elsker godt håndværk - eller kender en der gør - er et weekendkursus i knivmageri et godt valg. Tilmeld dig og bliv helt skarp i Køge]]></g:description>
@@ -862,6 +818,28 @@
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52801</g:id>
+      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
+      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
+      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1182.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Køge</g:custom_label_3>
+      <g:internal_label>['Køge','Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53213</g:id>
@@ -1370,28 +1348,6 @@
       <g:internal_label>['Stevns','Forår','Hårlev']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52348</g:id>
-      <g:title><![CDATA[Hatha Yoga]]></g:title>
-      <g:description><![CDATA[For dig, der vil dyrke yoga på små trygge hold med plads til særlige hensyn. Vi har hensyntagende yoga i Køge, Greve, Solrød, Roskilde, Lejre, Stevns, Bornholm og Egedal Kommune.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hensyntagende-yoga?holdnr=52348</g:link>
-      <g:image_link>https://www.fof.dk/media/xb0n4ui0/yoga-fof-aftenskolen-28.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>952.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Roskilde</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Roskilde','1000','Hensyntagende']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53673</g:id>
       <g:title><![CDATA[Klassisk klaver - begyndere og letøvede]]></g:title>
       <g:description><![CDATA[Lær at spille klaver, det er aldrig for sent. Deltag i klaverundervisning hos FOF Køge Bugt. Lær at spille klassiske og rytmiske stykker, nodelære, fingersætning og akkordopbygning. Undervisning for alle niveauer – nybegynder til øvet. Tilmeld dig i dag og (gen)opdag glæden ved musik!]]></g:description>
@@ -1412,6 +1368,28 @@
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Stevns','Strøby']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52348</g:id>
+      <g:title><![CDATA[Hatha Yoga]]></g:title>
+      <g:description><![CDATA[For dig, der vil dyrke yoga på små trygge hold med plads til særlige hensyn. Vi har hensyntagende yoga i Køge, Greve, Solrød, Roskilde, Lejre, Stevns, Bornholm og Egedal Kommune.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hensyntagende-yoga?holdnr=52348</g:link>
+      <g:image_link>https://www.fof.dk/media/xb0n4ui0/yoga-fof-aftenskolen-28.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>952.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Roskilde</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde','1000','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53866</g:id>
