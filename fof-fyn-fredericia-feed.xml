@@ -6,10 +6,10 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Fyn-Fredericia</description>
 <language>da-DK</language>
 <item>
-      <g:id>FYN-163158</g:id>
+      <g:id>FYN-171155</g:id>
       <g:title><![CDATA[Croquis - lørdag]]></g:title>
       <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=163158</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171155</g:link>
       <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -203,28 +203,6 @@
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-171152</g:id>
-      <g:title><![CDATA[Croquis]]></g:title>
-      <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171152</g:link>
-      <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1240.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Tegnekurser</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-170315</g:id>
       <g:title><![CDATA[Tysk B2]]></g:title>
       <g:description><![CDATA[Prøv Tysk B2 hos FOF Fyn-Fredericia. Et sprogkursus for dig, der vil bruge tysk selvstændigt, flydende og sikkert i forskellige situationer.]]></g:description>
@@ -241,6 +219,28 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-171152</g:id>
+      <g:title><![CDATA[Croquis]]></g:title>
+      <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171152</g:link>
+      <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1240.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Tegnekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Odense</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
@@ -357,6 +357,28 @@
       <g:internal_label>['Hensyntagende','Svendborg']</g:internal_label>
     </item>
 <item>
+      <g:id>FYN-171208</g:id>
+      <g:title><![CDATA[Sy og sjov - lige uger]]></g:title>
+      <g:description><![CDATA[Sy og Sjov i Odense hos FOF – lær at sy kjoler, bukser og bluser på et hyggeligt og kreativt syhold for lettere øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/sy-og-sjov?holdnr=171208</g:link>
+      <g:image_link>https://www.fof.dk/media/3swbzmmi/sy-og-sjov-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
       <g:id>FYN-570772</g:id>
       <g:title><![CDATA[Osteoporose Træning]]></g:title>
       <g:description><![CDATA[Osteoporosetræning i Svendborg er for dig, der har osteoporose eller ønsker skånsom træning med fokus på knogler, balance og styrke.]]></g:description>
@@ -467,28 +489,6 @@
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170102</g:id>
-      <g:title><![CDATA[Sang- og stemmetræning]]></g:title>
-      <g:description><![CDATA[FOF Fyn-Fredericia: Sang- og stemmetræning i Odense for børn og voksne. Udvikl din sang- og talestemme individuelt på små hold tilpasset dine behov.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/sang-og-stemmetraening-veronika?holdnr=170102</g:link>
-      <g:image_link>https://www.fof.dk/media/grsperlb/sang-veronika-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2980.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-570410</g:id>
       <g:title><![CDATA[Italiensk B1]]></g:title>
       <g:description><![CDATA[Prøv Italiensk B1 sprogkursus hos FOF Fyn-Fredericia. Byg videre på dine færdigheder, tal mere flydende og forstå italiensk bedre i praksis]]></g:description>
@@ -509,6 +509,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
       <g:internal_label>['Odense','Svendborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-170102</g:id>
+      <g:title><![CDATA[Sang- og stemmetræning]]></g:title>
+      <g:description><![CDATA[FOF Fyn-Fredericia: Sang- og stemmetræning i Odense for børn og voksne. Udvikl din sang- og talestemme individuelt på små hold tilpasset dine behov.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/sang-og-stemmetraening-veronika?holdnr=170102</g:link>
+      <g:image_link>https://www.fof.dk/media/grsperlb/sang-veronika-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2980.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
       <g:id>FYN-270120</g:id>
@@ -1386,6 +1408,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Svendborg']</g:internal_label>
     </item>
 <item>
+      <g:id>FYN-570711</g:id>
+      <g:title><![CDATA[Pilates for alle]]></g:title>
+      <g:description><![CDATA[Gå til Pilates i Odense og styrk core, ryg og kropskontrol. Effektiv træning for alle niveauer. Pilates hold i Middelfart og Svendborg hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/pilates?holdnr=570711</g:link>
+      <g:image_link>https://www.fof.dk/media/u53lfh43/pilates-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>990.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Svendborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Svendborg']</g:internal_label>
+    </item>
+<item>
       <g:id>FYN-270764</g:id>
       <g:title><![CDATA[Bevæg dig og bevar dig]]></g:title>
       <g:description><![CDATA[Træning i varmt vand i Odense og Fredericia er for alle, der ønsker en anderledes og effektiv træningsform med fokus på styrke, bevægelse og velvære.]]></g:description>
@@ -1426,28 +1470,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:custom_label_4>Fredericia</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:internal_label>['Fredericia']</g:internal_label>
-    </item>
-<item>
-      <g:id>FYN-570711</g:id>
-      <g:title><![CDATA[Pilates for alle]]></g:title>
-      <g:description><![CDATA[Gå til Pilates i Odense og styrk core, ryg og kropskontrol. Effektiv træning for alle niveauer. Pilates hold i Middelfart og Svendborg hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/pilates?holdnr=570711</g:link>
-      <g:image_link>https://www.fof.dk/media/u53lfh43/pilates-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>990.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Svendborg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Svendborg']</g:internal_label>
     </item>
 <item>
       <g:id>FYN-170607</g:id>
@@ -1494,28 +1516,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Ejby']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170111</g:id>
-      <g:title><![CDATA[Sang]]></g:title>
-      <g:description><![CDATA[Sangundervisning i Odense med Heidi Svelmøe hos FOF Fyn-Fredericia. Udvikl din stemme, syng kreativt og personligt på små hensynstagende hold med glæde og energi.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/sang-heidi-svelmoee-herloew?holdnr=170111</g:link>
-      <g:image_link>https://www.fof.dk/media/ghzllft4/sang-heidi-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2415.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-171310</g:id>
       <g:title><![CDATA[Skriv for dit liv]]></g:title>
       <g:description><![CDATA[Kom i gang med at skrive din livshistorie hos FOF i Odense. Over otte mødegange bruger du fotos, minder og kreative skriveøvelser til at fortælle om dit liv.]]></g:description>
@@ -1532,6 +1532,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kommunikation og drama</g:custom_label_1>
       <g:custom_label_2>Skrivekurser</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-170111</g:id>
+      <g:title><![CDATA[Sang]]></g:title>
+      <g:description><![CDATA[Sangundervisning i Odense med Heidi Svelmøe hos FOF Fyn-Fredericia. Udvikl din stemme, syng kreativt og personligt på små hensynstagende hold med glæde og energi.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/sang-heidi-svelmoee-herloew?holdnr=170111</g:link>
+      <g:image_link>https://www.fof.dk/media/ghzllft4/sang-heidi-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2415.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
       <g:custom_label_4>Odense</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
@@ -2195,6 +2217,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
+      <g:id>FYN-170504</g:id>
+      <g:title><![CDATA[Fransk A2]]></g:title>
+      <g:description><![CDATA[Fransk A2 sprogkursus hos FOF Fyn-Fredericia. Udvid ordforråd, styrk grammatik og tal mere flydende på fransk i hverdag og rejse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/fransk-a2?holdnr=170504</g:link>
+      <g:image_link>https://www.fof.dk/media/yi5nopou/fransk-a2-fof-aftenskolen-fyn-fredericia.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1610.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
       <g:id>FYN-170603</g:id>
       <g:title><![CDATA[Spansk A0]]></g:title>
       <g:description><![CDATA[Spansk A0 sprogkursus hos FOF Fyn-Fredericia. Lær grundlæggende spansk fra bunden, opbyg ordforråd og få mod på at tale spansk i hverdagen.]]></g:description>
@@ -2239,28 +2283,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170504</g:id>
-      <g:title><![CDATA[Fransk A2]]></g:title>
-      <g:description><![CDATA[Fransk A2 sprogkursus hos FOF Fyn-Fredericia. Udvid ordforråd, styrk grammatik og tal mere flydende på fransk i hverdag og rejse.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/fransk-a2?holdnr=170504</g:link>
-      <g:image_link>https://www.fof.dk/media/yi5nopou/fransk-a2-fof-aftenskolen-fyn-fredericia.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1610.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-270769</g:id>
       <g:title><![CDATA[Træning i varmt vand ]]></g:title>
       <g:description><![CDATA[Træning i varmt vand i Odense og Fredericia er for alle, der ønsker en anderledes og effektiv træningsform med fokus på styrke, bevægelse og velvære.]]></g:description>
@@ -2282,28 +2304,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Fredericia']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170518</g:id>
-      <g:title><![CDATA[Fransk B2]]></g:title>
-      <g:description><![CDATA[Fransk B2 sprogkursus hos FOF Fyn-Fredericia. Bliv mere sikker i avancerede samtaler, udvid ordforråd og brug fransk flydende i hverdag og rejse.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/fransk-b2?holdnr=170518</g:link>
-      <g:image_link>https://www.fof.dk/media/tttdox2i/fransk-b2-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1610.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-170401</g:id>
       <g:title><![CDATA[Italiensk A0]]></g:title>
       <g:description><![CDATA[Italiensk A0 sprogkursus hos FOF Fyn-Fredericia. Lær grundlæggende italiensk fra bunden, opbyg ordforråd og få mod på at tale italiensk i hverdagen.]]></g:description>
@@ -2320,6 +2320,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-170518</g:id>
+      <g:title><![CDATA[Fransk B2]]></g:title>
+      <g:description><![CDATA[Fransk B2 sprogkursus hos FOF Fyn-Fredericia. Bliv mere sikker i avancerede samtaler, udvid ordforråd og brug fransk flydende i hverdag og rejse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/fransk-b2?holdnr=170518</g:link>
+      <g:image_link>https://www.fof.dk/media/tttdox2i/fransk-b2-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1610.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Odense</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
@@ -2347,28 +2369,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Middelfart']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170604</g:id>
-      <g:title><![CDATA[Spansk A1]]></g:title>
-      <g:description><![CDATA[Spansk A1 sprogkursus hos FOF Fyn-Fredericia. Udbyg dine grundlæggende spanskfærdigheder, lær simple samtaler og styrk dit ordforråd på små hold.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/spansk-a1?holdnr=170604</g:link>
-      <g:image_link>https://www.fof.dk/media/m04fmmjn/spansk-a1-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1490.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Spansk</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Odense</g:custom_label_3>
-      <g:internal_label>['Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-170524</g:id>
       <g:title><![CDATA[Fransk C1]]></g:title>
       <g:description><![CDATA[FOF Fyn-Fredericia: Fransk C1 sprogkursus. Lær at bruge fransk på højt niveau, styrk grammatik, udtryk og kommuniker selvstændigt på fransk.]]></g:description>
@@ -2385,6 +2385,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Odense</g:custom_label_3>
+      <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-170604</g:id>
+      <g:title><![CDATA[Spansk A1]]></g:title>
+      <g:description><![CDATA[Spansk A1 sprogkursus hos FOF Fyn-Fredericia. Udbyg dine grundlæggende spanskfærdigheder, lær simple samtaler og styrk dit ordforråd på små hold.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/spansk-a1?holdnr=170604</g:link>
+      <g:image_link>https://www.fof.dk/media/m04fmmjn/spansk-a1-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1490.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Odense</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
@@ -2720,28 +2742,6 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-170873</g:id>
-      <g:title><![CDATA[Stabilitet og balance special]]></g:title>
-      <g:description><![CDATA[Deltag i Stabilitet og Balance Special hos FOF Fyn-Fredericia. Hensynstagende træning i Odense styrker core, ben og bækkenbund, og forbedrer balance og mobilitet.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/stabilitet-og-balance-special?holdnr=170873</g:link>
-      <g:image_link>https://www.fof.dk/media/senppxpy/stabilitet-og-balance-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1580.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Fyn-Fredericia</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Odense</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Odense','Odense C']</g:internal_label>
-    </item>
-<item>
       <g:id>FYN-171311</g:id>
       <g:title><![CDATA[Skriv for dit liv]]></g:title>
       <g:description><![CDATA[Kom i gang med at skrive din livshistorie hos FOF i Odense. Over otte mødegange bruger du fotos, minder og kreative skriveøvelser til at fortælle om dit liv.]]></g:description>
@@ -2762,6 +2762,28 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Odense</g:custom_label_3>
       <g:internal_label>['Odense','Odense C']</g:internal_label>
+    </item>
+<item>
+      <g:id>FYN-170873</g:id>
+      <g:title><![CDATA[Stabilitet og balance special]]></g:title>
+      <g:description><![CDATA[Deltag i Stabilitet og Balance Special hos FOF Fyn-Fredericia. Hensynstagende træning i Odense styrker core, ben og bækkenbund, og forbedrer balance og mobilitet.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/stabilitet-og-balance-special?holdnr=170873</g:link>
+      <g:image_link>https://www.fof.dk/media/senppxpy/stabilitet-og-balance-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1580.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Fyn-Fredericia</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Odense</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Hensyntagende</g:custom_label_3>
+      <g:internal_label>['Hensyntagende','Odense','Odense C']</g:internal_label>
     </item>
 <item>
       <g:id>FYN-170687</g:id>
@@ -3180,10 +3202,10 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Svendborg']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-171154</g:id>
+      <g:id>FYN-171156</g:id>
       <g:title><![CDATA[Croquis - lørdag]]></g:title>
       <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171154</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171156</g:link>
       <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -4034,10 +4056,10 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Hensyntagende','Odense','Middelfart']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-171155</g:id>
+      <g:id>FYN-171157</g:id>
       <g:title><![CDATA[Croquis - lørdag]]></g:title>
       <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171155</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171157</g:link>
       <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -4538,10 +4560,10 @@ For begyndere med fokus på praktisk brug, værktøjer og gode prompts.]]></g:de
       <g:internal_label>['Odense','Odense C']</g:internal_label>
     </item>
 <item>
-      <g:id>FYN-171156</g:id>
+      <g:id>FYN-171158</g:id>
       <g:title><![CDATA[Croquis - lørdag]]></g:title>
       <g:description><![CDATA[Lær croquis i Odense og tegn menneskekroppen med sikker streg. For begyndere og øvede. Kreativt kursus i trygge rammer hos FOF. Lær at tegne kroppen gennem hurtige skitser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171156</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-fyn-fredericia/croquis?holdnr=171158</g:link>
       <g:image_link>https://www.fof.dk/media/fuiphuda/croquis-fyn-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
