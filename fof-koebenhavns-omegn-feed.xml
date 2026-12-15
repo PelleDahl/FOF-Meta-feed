@@ -381,7 +381,7 @@
     </item>
 <item>
       <g:id>KBO-23475</g:id>
-      <g:title><![CDATA[Keramik for øvede]]></g:title>
+      <g:title><![CDATA[Keramik for begyndere og let øvede]]></g:title>
       <g:description><![CDATA[Deltag i FOF keramikkursus i Hedehusene og lær modellering, pladeteknik, drejning, dekoration og glasering. Kurset er for begyndere og let øvede med små hold og personlig vejledning.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/keramik-kursus-hedehusene?holdnr=23475</g:link>
       <g:image_link>https://www.fof.dk/media/wcllu02i/4-keramik-eget-billede.png?width=1200</g:image_link>
@@ -400,6 +400,28 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Taastrup</g:custom_label_3>
       <g:internal_label>['Taastrup','Forår2027','Keramik ledige pladser','ledige pladser i næste sæson','Hedehusene']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23530</g:id>
+      <g:title><![CDATA[Yin yoga]]></g:title>
+      <g:description><![CDATA[Dyrk yin yoga på Vestegnen. Find det perfekte yin yoga hold tæt på dig: Deltag i yin yoga i Hedehusene, Rødovre, Ballerup, Taastrup og Glostrup. Rolig yoga med fokus på stræk, ro og afspænding.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/yin-yoga?holdnr=23530</g:link>
+      <g:image_link>https://www.fof.dk/media/jgylzd4z/yoga-fof-aftenskolen-31.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1835.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Glostrup</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Glostrup</g:custom_label_3>
+      <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23702</g:id>
@@ -422,28 +444,6 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Taastrup</g:custom_label_3>
       <g:internal_label>['Taastrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
-    </item>
-<item>
-      <g:id>KBO-23530</g:id>
-      <g:title><![CDATA[Yin yoga]]></g:title>
-      <g:description><![CDATA[Dyrk yin yoga på Vestegnen. Find det perfekte yin yoga hold tæt på dig: Deltag i yin yoga i Hedehusene, Rødovre, Ballerup, Taastrup og Glostrup. Rolig yoga med fokus på stræk, ro og afspænding.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/yin-yoga?holdnr=23530</g:link>
-      <g:image_link>https://www.fof.dk/media/jgylzd4z/yoga-fof-aftenskolen-31.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1835.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Glostrup</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Glostrup</g:custom_label_3>
-      <g:internal_label>['Glostrup','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23438</g:id>
@@ -751,7 +751,7 @@
       <g:custom_label_4>Glostrup</g:custom_label_4>
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Glostrup</g:custom_label_3>
-      <g:internal_label>['Glostrup','Udsolgt']</g:internal_label>
+      <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23845</g:id>
@@ -1216,28 +1216,6 @@
       <g:internal_label>['Brøndby','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23847</g:id>
-      <g:title><![CDATA[Motion og afspænding på stol]]></g:title>
-      <g:description><![CDATA[Skånsom motion og afspænding på stol i Brøndby og Herlev. Siddende træning for balance, bevægelse og velvære. Velegnet ved smerter og nedsat mobilitet.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/stolegymnastik?holdnr=23847</g:link>
-      <g:image_link>https://www.fof.dk/media/vdbomxtp/stolemotion-eget-billede.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Herlev</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Herlev</g:custom_label_3>
-      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
-    </item>
-<item>
       <g:id>KBO-23690</g:id>
       <g:title><![CDATA[Hatha yoga for mænd]]></g:title>
       <g:description><![CDATA[Deltag i Hatha yoga for mænd i Taastrup og Rødovre hos FOF Københavns Omegn. Rolig yoga med fokus på styrke, smidighed og færre spændinger.]]></g:description>
@@ -1260,22 +1238,22 @@
       <g:internal_label>['Taastrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23919</g:id>
-      <g:title><![CDATA[Motion i varmt vand]]></g:title>
-      <g:description><![CDATA[Deltag i varmtvandstræning i Herlev og Ballerup hos FOF Københavns Omegn. Skånsom motion med fysioterapeutisk vejledning i varmt vand. Find dit hold blandt mange mulige tider.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/motion-i-varmt-vand?holdnr=23919</g:link>
-      <g:image_link>https://www.fof.dk/media/btej5r1f/varmtvandstraening-for-gigtramte.jpg?width=1200</g:image_link>
+      <g:id>KBO-23847</g:id>
+      <g:title><![CDATA[Motion og afspænding på stol]]></g:title>
+      <g:description><![CDATA[Skånsom motion og afspænding på stol i Brøndby og Herlev. Siddende træning for balance, bevægelse og velvære. Velegnet ved smerter og nedsat mobilitet.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/stolegymnastik?holdnr=23847</g:link>
+      <g:image_link>https://www.fof.dk/media/vdbomxtp/stolemotion-eget-billede.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1520.00 DKK</g:price>
+      <g:price>1425.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Københavns Omegn</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Herlev</g:custom_label_3>
@@ -1302,6 +1280,28 @@
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Glostrup</g:custom_label_3>
       <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23919</g:id>
+      <g:title><![CDATA[Motion i varmt vand]]></g:title>
+      <g:description><![CDATA[Deltag i varmtvandstræning i Herlev og Ballerup hos FOF Københavns Omegn. Skånsom motion med fysioterapeutisk vejledning i varmt vand. Find dit hold blandt mange mulige tider.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/motion-i-varmt-vand?holdnr=23919</g:link>
+      <g:image_link>https://www.fof.dk/media/btej5r1f/varmtvandstraening-for-gigtramte.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1520.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Herlev</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Herlev</g:custom_label_3>
+      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23567</g:id>
@@ -1546,28 +1546,6 @@
       <g:internal_label>['Brøndby','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23849</g:id>
-      <g:title><![CDATA[Træning i varmt vand]]></g:title>
-      <g:description><![CDATA[Små trygge hold med skånsom varmtvandstræning i Herlev og Glostrup. Træn i varmtvandsbassin med fokus på styrke, balance, bevægelighed og velvære. Hensynstagende undervisning for alle niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/bevaegelse-i-varmt-vand?holdnr=23849</g:link>
-      <g:image_link>https://www.fof.dk/media/cjhbh01j/balancetraening-herlev-bassin-egne-billeder.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1575.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Herlev</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Herlev</g:custom_label_3>
-      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
-    </item>
-<item>
       <g:id>KBO-23670</g:id>
       <g:title><![CDATA[Tai Chi]]></g:title>
       <g:description><![CDATA[Deltag i Tai Chi hos FOF Københavns Omegn i Vallensbæk, Glostrup, Brøndby og Herlev. Tai Chi er en rolig og nærværende træningsform, hvor fokus er på balance, smidighed og mental ro gennem langsomme, kontrollerede bevægelser. Blid træning for alle.]]></g:description>
@@ -1588,6 +1566,28 @@
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Vallensbæk</g:custom_label_3>
       <g:internal_label>['Vallensbæk','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23849</g:id>
+      <g:title><![CDATA[Træning i varmt vand]]></g:title>
+      <g:description><![CDATA[Små trygge hold med skånsom varmtvandstræning i Herlev og Glostrup. Træn i varmtvandsbassin med fokus på styrke, balance, bevægelighed og velvære. Hensynstagende undervisning for alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/bevaegelse-i-varmt-vand?holdnr=23849</g:link>
+      <g:image_link>https://www.fof.dk/media/cjhbh01j/balancetraening-herlev-bassin-egne-billeder.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1575.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Herlev</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Herlev</g:custom_label_3>
+      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23507</g:id>
@@ -1810,28 +1810,6 @@
       <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23929</g:id>
-      <g:title><![CDATA[Motion i vand]]></g:title>
-      <g:description><![CDATA[Træning i vand er skånsom og effektiv helkropstræning. Forbedr styrke, smidighed og kondition med sjov motion i vand hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/traening-i-vand?holdnr=23929</g:link>
-      <g:image_link>https://www.fof.dk/media/03cfqayw/motion-i-vand.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1410.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Skovlunde</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ballerup</g:custom_label_3>
-      <g:internal_label>['Ballerup','Forår2027','ledige pladser i næste sæson','Skovlunde']</g:internal_label>
-    </item>
-<item>
       <g:id>KBO-23527</g:id>
       <g:title><![CDATA[Yoga for seniorer]]></g:title>
       <g:description><![CDATA[Deltag i senioryoga hos FOF Københavns Omegn i Herlev, Glostrup, Albertslund og Taastrup. Gode lyse lokaler med nem adgang og gode parkeringsmuligheder. Blid yoga med fokus på balance, smidighed og ro.]]></g:description>
@@ -1896,6 +1874,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Glostrup</g:custom_label_3>
       <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23929</g:id>
+      <g:title><![CDATA[Motion i vand]]></g:title>
+      <g:description><![CDATA[Træning i vand er skånsom og effektiv helkropstræning. Forbedr styrke, smidighed og kondition med sjov motion i vand hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/traening-i-vand?holdnr=23929</g:link>
+      <g:image_link>https://www.fof.dk/media/03cfqayw/motion-i-vand.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1410.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Skovlunde</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ballerup</g:custom_label_3>
+      <g:internal_label>['Ballerup','Forår2027','ledige pladser i næste sæson','Skovlunde']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23510</g:id>
@@ -2206,6 +2206,28 @@
       <g:internal_label>['Rødovre','Endagskurser','500 kr','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
+      <g:id>KBO-23853</g:id>
+      <g:title><![CDATA[Motionstræning for gigtramte i varmt vand]]></g:title>
+      <g:description><![CDATA[Gigttræning i Vestbadet i Brøndby er for dig, der lever med gigt eller slidgigt i hofte, knæ eller andre led og ønsker en skånsom og effektiv træningsform i varmt vand.. Evidensbaseret træning, der mindsker smerter og øger styrke, bevægelighed og funktion.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/gigttraening?holdnr=23853</g:link>
+      <g:image_link>https://www.fof.dk/media/j2snhfmf/hensyntagende-vandtraening-i-herlev.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1995.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Brøndby</g:custom_label_4>
+      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Brøndby</g:custom_label_3>
+      <g:internal_label>['Brøndby','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+    </item>
+<item>
       <g:id>KBO-23798</g:id>
       <g:title><![CDATA[Sang og stemmetræning med KOL, astma og andre luftvejsproblemer]]></g:title>
       <g:description><![CDATA[Lungekor i Glostrup Medborgerhus for KOL og astma. Sang og stemmetræning i samarbejde med Glostrup Kommune og Lungeforeningen. Du lærer hvordan du kan reducere forpustethed
@@ -2227,28 +2249,6 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Glostrup</g:custom_label_3>
       <g:internal_label>['Glostrup','500 kr','Forår2027','ledige pladser i næste sæson']</g:internal_label>
-    </item>
-<item>
-      <g:id>KBO-23853</g:id>
-      <g:title><![CDATA[Motionstræning for gigtramte i varmt vand]]></g:title>
-      <g:description><![CDATA[Gigttræning i Vestbadet i Brøndby er for dig, der lever med gigt eller slidgigt i hofte, knæ eller andre led og ønsker en skånsom og effektiv træningsform i varmt vand.. Evidensbaseret træning, der mindsker smerter og øger styrke, bevægelighed og funktion.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/gigttraening?holdnr=23853</g:link>
-      <g:image_link>https://www.fof.dk/media/j2snhfmf/hensyntagende-vandtraening-i-herlev.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1995.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Brøndby</g:custom_label_4>
-      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Brøndby</g:custom_label_3>
-      <g:internal_label>['Brøndby','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23852</g:id>
@@ -2471,28 +2471,6 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23686</g:id>
-      <g:title><![CDATA[Zumba Gold]]></g:title>
-      <g:description><![CDATA[Her får du pulsen op, mens du har det sjovt – og du mærker næsten ikke, at du træner. Deltag i Zumba i Herlev Hallen og Kilden i Brøndby hos FOF Københavns Omegn. Sjov, energisk og effektiv træning til latinamerikanske rytmer. | Sjov dansetræning hos FOF Københavns Omegn]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/zumba-gold?holdnr=23686</g:link>
-      <g:image_link>https://www.fof.dk/media/m1ua5xg4/zumba-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>966.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Herlev</g:custom_label_4>
-      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Herlev</g:custom_label_3>
-      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
-    </item>
-<item>
       <g:id>KBO-23902</g:id>
       <g:title><![CDATA[Motion i varmt vand - rolige aftener]]></g:title>
       <g:description><![CDATA[Deltag i varmtvandstræning i Herlev og Ballerup hos FOF Københavns Omegn. Skånsom motion med fysioterapeutisk vejledning i varmt vand. Find dit hold blandt mange mulige tider.]]></g:description>
@@ -2513,6 +2491,28 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ballerup</g:custom_label_3>
       <g:internal_label>['Ballerup','Forår2027','ledige pladser i næste sæson','Skovlunde']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23686</g:id>
+      <g:title><![CDATA[Zumba Gold]]></g:title>
+      <g:description><![CDATA[Her får du pulsen op, mens du har det sjovt – og du mærker næsten ikke, at du træner. Deltag i Zumba i Herlev Hallen og Kilden i Brøndby hos FOF Københavns Omegn. Sjov, energisk og effektiv træning til latinamerikanske rytmer. | Sjov dansetræning hos FOF Københavns Omegn]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/zumba-gold?holdnr=23686</g:link>
+      <g:image_link>https://www.fof.dk/media/m1ua5xg4/zumba-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>966.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Herlev</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Herlev</g:custom_label_3>
+      <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23792</g:id>
@@ -2669,6 +2669,28 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:internal_label>['Glostrup','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
+      <g:id>KBO-23871</g:id>
+      <g:title><![CDATA[Bevægelse og afspænding i varmt vand]]></g:title>
+      <g:description><![CDATA[Små trygge hold med skånsom varmtvandstræning i Herlev og Glostrup. Træn i varmtvandsbassin med fokus på styrke, balance, bevægelighed og velvære. Hensynstagende undervisning for alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/bevaegelse-i-varmt-vand?holdnr=23871</g:link>
+      <g:image_link>https://www.fof.dk/media/cjhbh01j/balancetraening-herlev-bassin-egne-billeder.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1500.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Skovlunde</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ballerup</g:custom_label_3>
+      <g:internal_label>['Ballerup','Forår2027','ledige pladser i næste sæson','Skovlunde']</g:internal_label>
+    </item>
+<item>
       <g:id>KBO-23844</g:id>
       <g:title><![CDATA[Varmtvandstræning for gigtramte]]></g:title>
       <g:description><![CDATA[Gigttræning i Vestbadet i Brøndby er for dig, der lever med gigt eller slidgigt i hofte, knæ eller andre led og ønsker en skånsom og effektiv træningsform i varmt vand.. Evidensbaseret træning, der mindsker smerter og øger styrke, bevægelighed og funktion.]]></g:description>
@@ -2691,14 +2713,14 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23871</g:id>
+      <g:id>KBO-23923</g:id>
       <g:title><![CDATA[Bevægelse og afspænding i varmt vand]]></g:title>
-      <g:description><![CDATA[Små trygge hold med skånsom varmtvandstræning i Herlev og Glostrup. Træn i varmtvandsbassin med fokus på styrke, balance, bevægelighed og velvære. Hensynstagende undervisning for alle niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/bevaegelse-i-varmt-vand?holdnr=23871</g:link>
-      <g:image_link>https://www.fof.dk/media/cjhbh01j/balancetraening-herlev-bassin-egne-billeder.png?width=1200</g:image_link>
+      <g:description><![CDATA[Prøv bevægelse og afspænding i varmt vand i Glostrup. Skånsom vandtræning i opvarmet bassin med fokus på styrke, balance, bevægelighed og afspænding.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/bevaegelse-og-afspaending-i-varmt-vand?holdnr=23923</g:link>
+      <g:image_link>https://www.fof.dk/media/exhjd2ea/bevaegelse-og-afspaending-i-varmt-vand.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1500.00 DKK</g:price>
+      <g:price>750.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Københavns Omegn</g:brand>
       <g:google_product_category>Education</g:google_product_category>
@@ -2707,10 +2729,10 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Skovlunde</g:custom_label_4>
+      <g:custom_label_4>Glostrup</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ballerup</g:custom_label_3>
-      <g:internal_label>['Ballerup','Forår2027','ledige pladser i næste sæson','Skovlunde']</g:internal_label>
+      <g:custom_label_3>Glostrup</g:custom_label_3>
+      <g:internal_label>['Glostrup','750 kr','1000 kr','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23433</g:id>
@@ -3089,7 +3111,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23432</g:id>
       <g:title><![CDATA[Sy og design]]></g:title>
-      <g:description><![CDATA[Deltag i et sykursus i Ballerup og lær at sy dit eget tøj. Professionel undervisning for begyndere og øvede på Vestegnen – kreativt kursus med fokus på pasform, mønstre og design.]]></g:description>
+      <g:description><![CDATA[Sy dit eget tøj, børnetøj eller kreative projekter. Få individuel vejledning, lær gode syteknikker, og bliv mere sikker ved symaskinen. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/syning-i-ballerup?holdnr=23432</g:link>
       <g:image_link>https://www.fof.dk/media/e4fbbnsf/13.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3422,7 +3444,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23459</g:id>
       <g:title><![CDATA[Syning]]></g:title>
-      <g:description><![CDATA[Deltag i et sykursus i Ballerup og lær at sy dit eget tøj. Professionel undervisning for begyndere og øvede på Vestegnen – kreativt kursus med fokus på pasform, mønstre og design.]]></g:description>
+      <g:description><![CDATA[Sy dit eget tøj, børnetøj eller kreative projekter. Få individuel vejledning, lær gode syteknikker, og bliv mere sikker ved symaskinen. ]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/syning-i-ballerup?holdnr=23459</g:link>
       <g:image_link>https://www.fof.dk/media/e4fbbnsf/13.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3929,7 +3951,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23705</g:id>
       <g:title><![CDATA[Spansk guitar og flamenco for alle]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar i Taastrup. Guitarundervisning for begyndere og øvede med fokus på teknik, rytme, improvisation, spilleglæde og personlig udvikling.]]></g:description>
+      <g:description><![CDATA[Lær at spille guitar i Rødovre. Guitarundervisning for begyndere og øvede med fokus på teknik, rytme, improvisation, spilleglæde og personlig udvikling.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/guitarundervisning-i-taastrup-1?holdnr=23705</g:link>
       <g:image_link>https://www.fof.dk/media/qbepsinm/guitar-1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4238,7 +4260,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23201</g:id>
       <g:title><![CDATA[Herremad]]></g:title>
-      <g:description><![CDATA[Herremad er et madlavningskursus i Glostrup for mænd hos FOF Københavns Omegn. Lær nye madteknikker, hverdagsretter og nyd fællesskab på Vestervangskolen.]]></g:description>
+      <g:description><![CDATA[Herremad er et madlavningskursus i Rødovre for mænd hos FOF Københavns Omegn. Lær nye madteknikker, hverdagsretter og nyd fællesskabet.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/herremad?holdnr=23201</g:link>
       <g:image_link>https://www.fof.dk/media/cmdin4pw/madkursus-thailandsk-fof-aftenskolen-07.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4282,7 +4304,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23418</g:id>
       <g:title><![CDATA[Sløjd for voksne - øvede]]></g:title>
-      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede med Hüseyin Bahadir. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
+      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/sloejd-for-voksne?holdnr=23418</g:link>
       <g:image_link>https://www.fof.dk/media/irkbdspz/snedkeri-fof-aftenskolen-05.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4695,7 +4717,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-02-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23291</g:id>
@@ -5054,7 +5076,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23209</g:id>
       <g:title><![CDATA[Asiens store køkken]]></g:title>
-      <g:description><![CDATA[Kom med på lækker asiatisk madlavningskursus tæt ved Købenbavn. Madkursus med autentiske retter fra Thailand, Japan, Kina og Korea. For begyndere og øvede – få inspiration til hverdagsmad og gæstemad.]]></g:description>
+      <g:description><![CDATA[Kom med på lækker asiatisk madlavningskursus i Brøndby. Madkursus med autentiske retter fra Thailand, Japan, Kina og Korea. For begyndere og øvede – få inspiration til hverdagsmad og gæstemad.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/asiens-store-koekken?holdnr=23209</g:link>
       <g:image_link>https://www.fof.dk/media/tnrjlp1a/asiens-store-koekken.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5071,7 +5093,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Brøndby Strand</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår2027</g:custom_label_3>
-      <g:internal_label>['Forår2027','ledige pladser i næste sæson','Brøndby Strand']</g:internal_label>
+      <g:internal_label>['Forår2027','ledige pladser i næste sæson','Brøndby','Brøndby Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23357</g:id>
@@ -5504,10 +5526,10 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:brand>FOF Københavns Omegn</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Grafik og trykketeknik</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Taastrup</g:custom_label_4>
       <g:start_date>2027-03-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Taastrup</g:custom_label_3>
@@ -6084,14 +6106,14 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Brøndby Strand</g:custom_label_4>
       <g:start_date>2027-03-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår2027</g:custom_label_3>
-      <g:internal_label>['Forår2027','ledige pladser i næste sæson','Brøndby Strand']</g:internal_label>
+      <g:internal_label>['Forår2027','ledige pladser i næste sæson','Brøndby','Brøndby Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23707</g:id>
       <g:title><![CDATA[Lydredigering for begyndere]]></g:title>
-      <g:description><![CDATA[Deltag i guitarkursus i Taastrup Medborgerhus. Lær improvisation, kreativt spil og personligt udtryk på guitar – for både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/guitarundervisning-i-taastrup?holdnr=23707</g:link>
-      <g:image_link>https://www.fof.dk/media/qbepsinm/guitar-1.jpg?width=1200</g:image_link>
+      <g:description><![CDATA[Lær at optage med din telefon og redigere lyd på computeren. Få en enkel introduktion til klipning og lydredigering af fx interviews.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/lydredigering-for-begyndere?holdnr=23707</g:link>
+      <g:image_link>https://www.fof.dk/media/cgwnc5oa/lydredigering-taastrup-fof-aftenskolen.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>850.00 DKK</g:price>
@@ -6099,10 +6121,10 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:brand>FOF Københavns Omegn</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:product_type>Kurser &gt; It og foto &gt; Foto og video</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_1>It og foto</g:custom_label_1>
+      <g:custom_label_2>Foto og video</g:custom_label_2>
       <g:custom_label_4>Brøndby</g:custom_label_4>
       <g:start_date>2027-03-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår2027</g:custom_label_3>
@@ -6173,7 +6195,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-33202</g:id>
@@ -6641,7 +6663,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23480</g:id>
@@ -6951,7 +6973,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-03-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23018</g:id>
@@ -7128,7 +7150,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23016</g:id>
@@ -7353,7 +7375,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23478</g:id>
       <g:title><![CDATA[Sløjd for voksne - øvede]]></g:title>
-      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede med Hüseyin Bahadir. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
+      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/sloejd-for-voksne?holdnr=23478</g:link>
       <g:image_link>https://www.fof.dk/media/irkbdspz/snedkeri-fof-aftenskolen-05.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7553,7 +7575,7 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
 <item>
       <g:id>KBO-23488</g:id>
       <g:title><![CDATA[Sløjd for voksne - begynder]]></g:title>
-      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede med Hüseyin Bahadir. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
+      <g:description><![CDATA[Sløjd for voksne i Hedehusene hos FOF Københavns Omegn. Populært snedkerkursus for begyndere og øvede. Vælg mellem sløjd for begyndere eller øvede, og bliv skrap til træarbejde.]]></g:description>
       <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/sloejd-for-voksne?holdnr=23488</g:link>
       <g:image_link>https://www.fof.dk/media/irkbdspz/snedkeri-fof-aftenskolen-05.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7907,28 +7929,6 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:internal_label>['Brøndby','Endagskurser','Forår2027','ledige pladser i næste sæson','Brøndby Strand']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-33001</g:id>
-      <g:title><![CDATA[En dag som miljøagent]]></g:title>
-      <g:description><![CDATA[Tag med på en lærerig tur til Energitårnet Roskilde. Oplev, hvordan affald omdannes til varme og elektricitet, udforsk kontrolrummet og lær om ansvarlig affaldshåndtering med børn og voksne.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/en-dag-som-miljoeagent?holdnr=33001</g:link>
-      <g:image_link>https://www.fof.dk/media/h1xggupk/en-dag-som-miljoeagent.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>140.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Københavns Omegn</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Udflugter og forestillinger</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
-      <g:custom_label_2>Udflugter og forestillinger</g:custom_label_2>
-      <g:custom_label_4>Roskilde</g:custom_label_4>
-      <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Endagskurser</g:custom_label_3>
-      <g:internal_label>['Endagskurser','250 kr','Forår2027','ledige pladser i næste sæson','Roskilde']</g:internal_label>
-    </item>
-<item>
       <g:id>KBO-23027</g:id>
       <g:title><![CDATA[Byens Baggårde og Gemte Kroge – fra Rådhuspladsen til Gråbrødretorv]]></g:title>
       <g:description><![CDATA[Opdag Københavns baggårde og gemte kroge på denne guidede byvandring: en tur der viser dig nye sider af hovedstaden.]]></g:description>
@@ -7951,26 +7951,26 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:internal_label>['Endagskurser','250 kr','Forår2027','ledige pladser i næste sæson','København']</g:internal_label>
     </item>
 <item>
-      <g:id>KBO-23038</g:id>
-      <g:title><![CDATA[Rundvisning i Vridsløselille Fængsel med fængselsguide]]></g:title>
-      <g:description><![CDATA[Oplev en unik rundvisning i Vridsløselille Statsfængsel i Albertslund. Hør autentiske historier, se den ikoniske fængselsport og få indblik i livet bag murene.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/rundvisning-i-vridsloeselille-faengsel-med-faengselsguide?holdnr=23038</g:link>
-      <g:image_link>https://www.fof.dk/media/vcnpmu0d/rundvisning-i-vridsloeselille-faengsel.png?width=1200</g:image_link>
+      <g:id>KBO-33001</g:id>
+      <g:title><![CDATA[En dag som miljøagent]]></g:title>
+      <g:description><![CDATA[Tag med på en lærerig tur til Energitårnet Roskilde. Oplev, hvordan affald omdannes til varme og elektricitet, udforsk kontrolrummet og lær om ansvarlig affaldshåndtering med børn og voksne.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/en-dag-som-miljoeagent?holdnr=33001</g:link>
+      <g:image_link>https://www.fof.dk/media/h1xggupk/en-dag-som-miljoeagent.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>225.00 DKK</g:price>
+      <g:price>140.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Københavns Omegn</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Rejser, ture og rundvisninger &gt; Rundvisninger</g:product_type>
-      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
-      <g:custom_label_1>Rundvisninger</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Albertslund</g:custom_label_4>
-      <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Albertslund</g:custom_label_3>
-      <g:internal_label>['Albertslund','Endagskurser','250 kr','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+      <g:product_type>Kurser &gt; Familie, børn og unge &gt; Udflugter og forestillinger</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Familie, børn og unge</g:custom_label_1>
+      <g:custom_label_2>Udflugter og forestillinger</g:custom_label_2>
+      <g:custom_label_4>Roskilde</g:custom_label_4>
+      <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Endagskurser</g:custom_label_3>
+      <g:internal_label>['Endagskurser','250 kr','Forår2027','ledige pladser i næste sæson','Roskilde']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23220</g:id>
@@ -7992,7 +7992,29 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_4>Herlev</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>500 kr</g:custom_label_3>
-      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Endagskurser','Herlev']</g:internal_label>
+      <g:internal_label>['500 kr','Forår2027','ledige pladser i næste sæson','Herlev','Endagskurser']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23038</g:id>
+      <g:title><![CDATA[Rundvisning i Vridsløselille Fængsel med fængselsguide]]></g:title>
+      <g:description><![CDATA[Oplev en unik rundvisning i Vridsløselille Statsfængsel i Albertslund. Hør autentiske historier, se den ikoniske fængselsport og få indblik i livet bag murene.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/rundvisning-i-vridsloeselille-faengsel-med-faengselsguide?holdnr=23038</g:link>
+      <g:image_link>https://www.fof.dk/media/vcnpmu0d/rundvisning-i-vridsloeselille-faengsel.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>225.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Rejser, ture og rundvisninger &gt; Rundvisninger</g:product_type>
+      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
+      <g:custom_label_1>Rundvisninger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Albertslund</g:custom_label_4>
+      <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Albertslund</g:custom_label_3>
+      <g:internal_label>['Albertslund','Endagskurser','250 kr','Forår2027','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23098</g:id>
@@ -8213,6 +8235,27 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:start_date>2027-04-24T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Endagskurser</g:custom_label_3>
       <g:internal_label>['Endagskurser','Forår2027','ledige pladser i næste sæson','København']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23439</g:id>
+      <g:title><![CDATA[Lejrliv i skoven - shelter]]></g:title>
+      <g:description><![CDATA[  Lær lejrliv på dagstur. Få praktisk erfaring med lejrplads, bålmad og spiselige planter på et friluftskursus i naturen uden overnatning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/shelter-lejrliv-i-skoven?holdnr=23439</g:link>
+      <g:image_link>https://www.fof.dk/media/vbdlpnmq/lejrliv-i-skoven.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>595.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Natur og udeliv</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Albertslund</g:custom_label_4>
+      <g:start_date>2027-04-24T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Albertslund']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-23234</g:id>
@@ -8564,7 +8607,8 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Glostrup</g:custom_label_4>
       <g:start_date>2027-05-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Glostrup']</g:internal_label>
+      <g:custom_label_3>Glostrup</g:custom_label_3>
+      <g:internal_label>['Glostrup','Forår2027','Keramik ledige pladser','ledige pladser i næste sæson']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-22038</g:id>
@@ -8764,6 +8808,28 @@ og bruger stemmen mere hensigtsmæssigt]]></g:description>
       <g:start_date>2027-05-15T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Herlev</g:custom_label_3>
       <g:internal_label>['Herlev','Forår2027','ledige pladser i næste sæson']</g:internal_label>
+    </item>
+<item>
+      <g:id>KBO-23035</g:id>
+      <g:title><![CDATA[Fra remise til metropol – Jernbanebyens forvandling]]></g:title>
+      <g:description><![CDATA[Tag med på en guidet byvandring i Jernbanebyen i København. Oplev Kaktustårnene, Banegaarden og Den Gule By, og hør om områdets historie og fremtid.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/fra-remise-til-metropol-jernbanebyens-forvandling?holdnr=23035</g:link>
+      <g:image_link>https://www.fof.dk/media/hglhd0lf/jernbanebyen-boligvaerkstedet-og-banegaarden.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>185.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Københavns Omegn</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type></g:product_type>
+      <g:custom_label_0></g:custom_label_0>
+      <g:custom_label_1></g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-05-15T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>København</g:custom_label_3>
+      <g:internal_label>['København']</g:internal_label>
     </item>
 <item>
       <g:id>KBO-33000</g:id>

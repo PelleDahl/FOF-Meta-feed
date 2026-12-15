@@ -552,8 +552,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710521</g:id>
@@ -600,28 +600,6 @@
       <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710800</g:id>
-      <g:title><![CDATA[Fransk for næsten begyndere]]></g:title>
-      <g:description><![CDATA[Lær fransk i Esbjerg. Kurser for begyndere, øvede og letøvede med fokus på udtale, samtale og fransk kultur. Find dit niveau og tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/fransk-1?holdnr=2710800</g:link>
-      <g:image_link>https://www.fof.dk/media/wijkwcuz/sprog-fransk-for-naesten-begyndere-vest-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1215.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710511</g:id>
       <g:title><![CDATA[Yoga - Anne Marie Lindquist]]></g:title>
       <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
@@ -642,6 +620,28 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710800</g:id>
+      <g:title><![CDATA[Fransk for næsten begyndere]]></g:title>
+      <g:description><![CDATA[Lær fransk i Esbjerg. Kurser for begyndere, øvede og letøvede med fokus på udtale, samtale og fransk kultur. Find dit niveau og tilmeld dig her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/fransk-1?holdnr=2710800</g:link>
+      <g:image_link>https://www.fof.dk/media/wijkwcuz/sprog-fransk-for-naesten-begyndere-vest-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1215.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710601</g:id>
@@ -1018,6 +1018,28 @@
       <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710519</g:id>
+      <g:title><![CDATA[Poweryoga - Gavin Rutherford]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710519</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Udsolgt</g:custom_label_3>
+      <g:internal_label>['Udsolgt','Yoga','Fanø','Varde','Esbjerg']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710815</g:id>
       <g:title><![CDATA[Spansk konversation]]></g:title>
       <g:description><![CDATA[Lær spansk eller bliv bedre til det i trygge rammer. FOF Aftenskolen tilbyder sjov og varieret undervisning i spansk på flere niveauer.]]></g:description>
@@ -1126,6 +1148,28 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
       <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710334</g:id>
+      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
+      <g:description><![CDATA[Kom på keramikkursus for begyndere og øvede i Esbjerg. Lær formgivning, glasering og brænding af ler i et trygt og kreativt læringsmiljø hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-begyndere-skab-med-ler-i-et-roligt-og-kreativt-faellesskab?holdnr=2710334</g:link>
+      <g:image_link>https://www.fof.dk/media/rs4jcwcp/keramik-fof-aftenskolen-08.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2704.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik</g:custom_label_3>
+      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Esbjerg N']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710310</g:id>
@@ -1260,28 +1304,6 @@
       <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710108</g:id>
-      <g:title><![CDATA[Stemmetræning og sang]]></g:title>
-      <g:description><![CDATA[Få professionel sangundervisning hos FOF. Lær at synge frit og sikkert med sund stemmeteknik i Esbjerg. Tilmeld dig i dag!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/stemmetraening-og-sang?holdnr=2710108</g:link>
-      <g:image_link>https://www.fof.dk/media/b50ahcpp/kor-fof-aftenskolen-07.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1560.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Musik og sang','Sang og stemmetræning','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710432</g:id>
       <g:title><![CDATA[Pasta making - In English, for adults]]></g:title>
       <g:description><![CDATA[Learn to make authentic fresh pasta from scratch and bring classic Italian techniques into your own kitchen. Register now]]></g:description>
@@ -1348,6 +1370,28 @@
       <g:internal_label>['Korte kurser','Få pladser tilbage','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710318</g:id>
+      <g:title><![CDATA[Keramik - Gitte Vammen Jørgensen]]></g:title>
+      <g:description><![CDATA[Lær pladeteknik, modellering og drejning på keramikkursus hos FOF. Skab smukke værker i ler i et kreativt og hyggeligt fællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-alle?holdnr=2710318</g:link>
+      <g:image_link>https://www.fof.dk/media/4y2pw24g/keramik-fof-aftenskolen-17.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Udsolgt</g:custom_label_3>
+      <g:internal_label>['Udsolgt','Keramik','Kreative kurser','Varde']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710641</g:id>
       <g:title><![CDATA[Hensyntagende pilates - Sussi Vincens]]></g:title>
       <g:description><![CDATA[Rolig og præcis pilates for alle. Styrk kroppens core, bevæg dig sikkert og deltag på dit niveau. Læs mere og tilmeld dig her]]></g:description>
@@ -1412,6 +1456,28 @@
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Fanø','Kreative kurser']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710319</g:id>
+      <g:title><![CDATA[Keramik - Gitte Vammen Jørgensen]]></g:title>
+      <g:description><![CDATA[Lær pladeteknik, modellering og drejning på keramikkursus hos FOF. Skab smukke værker i ler i et kreativt og hyggeligt fællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-alle?holdnr=2710319</g:link>
+      <g:image_link>https://www.fof.dk/media/4y2pw24g/keramik-fof-aftenskolen-17.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik</g:custom_label_3>
+      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710809</g:id>
@@ -2709,7 +2775,7 @@
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
+      <g:internal_label>['Korte kurser','Få pladser tilbage','Esbjerg','In English','Fanø','Varde','Nyhed','Madlavning og drikkevarer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710018</g:id>
@@ -3372,6 +3438,28 @@
       <g:internal_label>['Korte kurser','Bagning og søde sager','Madlavning og drikkevarer','Fanø','Bramming']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710309</g:id>
+      <g:title><![CDATA[Sykursus for alle]]></g:title>
+      <g:description><![CDATA[Lær at sy dit eget tøj på et hyggeligt sykursus hos FOF. For begyndere og øvede – få vejledning, inspiration og kreativt fællesskab. Se mere her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/sykursus-for-alle?holdnr=2710309</g:link>
+      <g:image_link>https://www.fof.dk/media/2p2hxvcg/syning-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1726.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Fanø</g:custom_label_4>
+      <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Udsolgt</g:custom_label_3>
+      <g:internal_label>['Udsolgt','Fanø','Syning','Kreative kurser']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710007</g:id>
       <g:title><![CDATA[Togrejser for begyndere i Norge og Sverige - foredrag med Nanna Hyldgaard]]></g:title>
       <g:description><![CDATA[Oplev togferie i Norge og Sverige med Nanna Hyldgaard. Få trygge råd om billetter, nattog, Interrail og smukke ruter. Find inspiration og book plads.]]></g:description>
@@ -3479,7 +3567,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-04-10T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
+      <g:internal_label>['Korte kurser','Få pladser tilbage','Madlavning og drikkevarer','Esbjerg','Varde','Ribe','Fanø']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710467</g:id>

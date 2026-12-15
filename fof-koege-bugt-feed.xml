@@ -157,7 +157,7 @@
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge','Partnerskab']</g:internal_label>
+      <g:internal_label>['Forår','Køge','1000','Partnerskab']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53211</g:id>
@@ -464,8 +464,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-50995</g:id>
@@ -642,6 +642,72 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Ishøj','700','ledige pladser seniorhøjskolen','seniorhøjskolen']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53514</g:id>
+      <g:title><![CDATA[Bevæg og bevar dig]]></g:title>
+      <g:description><![CDATA[Træn hele livet! Uanset skavanker. På disse hold hjælper dygtige dig undervisere dig til en ugentlig god træning på et niveau der passer, og med de hensyn, du har brug for. FOF Aftenskolen har hold med hensyntagende styrke og afspænding i Køge, Greve, Hvalsø og Solrød.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hensyntagende-styrke-og-afspaending?holdnr=53514</g:link>
+      <g:image_link>https://www.fof.dk/media/topbnmpx/11.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1099.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Hvalsø</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Hensyntagende</g:custom_label_3>
+      <g:internal_label>['Hensyntagende','Hvalsø']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52581</g:id>
+      <g:title><![CDATA[Seniorfitness]]></g:title>
+      <g:description><![CDATA[Kom med til Seniorfitness i Kirke Sonnerup hver mandag fra 14/9]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/seniorfitness?holdnr=52581</g:link>
+      <g:image_link>https://www.fof.dk/media/ejqjsdqw/yoga-fof-aftenskolen-10.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1099.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Hvalsø</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Partnerskab</g:custom_label_3>
+      <g:internal_label>['Partnerskab','Hvalsø']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53432</g:id>
+      <g:title><![CDATA[FOF's litteraturklub]]></g:title>
+      <g:description><![CDATA[Bogklub i Køge, for dig der virkelig kan lide god litteratur. Udvid din læsehorisont og del dine tanker. Deltag i FOF’s Litteraturklub i Køge og fordyb dig i samtaler om samfund, litteratur og idéer med ligesindede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/fofs-litteraturklub?holdnr=53432</g:link>
+      <g:image_link>https://www.fof.dk/media/3b3hkgr5/boeger-koegebugt-fof-aftenskolen-2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1299.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Litteratur</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
+      <g:custom_label_2>Litteratur</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52223</g:id>
@@ -1080,8 +1146,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Køge</g:custom_label_3>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53511</g:id>
@@ -1546,28 +1612,6 @@
       <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52343</g:id>
-      <g:title><![CDATA[Breathwork & Mindfulness]]></g:title>
-      <g:description><![CDATA[En skøn ugentlig træning, hvor du kombinerer yoga med breathwork; åndedrætstræning. Træn din vejrtrækning og yoga på en gang hos med breathwork og yoga hod FOF Køge Bugt. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-og-breathwork?holdnr=52343</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1712.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ølstykke</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Egedal','Ølstykke']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52455</g:id>
       <g:title><![CDATA[Reformer Pilates for seniorer - Ishøj]]></g:title>
       <g:description><![CDATA[Dyrk reformer pilates i aftenskolen i lille og hyggeligt pilatesstudio. Reformer Pilates for seniorer er for dig der gerne vil styrke muskulatur, balance og kropsbevidsthed. Kom med på vores hold i Ishøj.]]></g:description>
@@ -1588,6 +1632,28 @@
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Ishøj','Hensyntagende']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52343</g:id>
+      <g:title><![CDATA[Breathwork & Mindfulness]]></g:title>
+      <g:description><![CDATA[En skøn ugentlig træning, hvor du kombinerer yoga med breathwork; åndedrætstræning. Træn din vejrtrækning og yoga på en gang hos med breathwork og yoga hod FOF Køge Bugt. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-og-breathwork?holdnr=52343</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1712.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Ølstykke</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Ølstykke']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52557</g:id>
@@ -1652,8 +1718,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53672</g:id>
@@ -2378,7 +2444,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Smørum</g:custom_label_4>
       <g:start_date>2027-03-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Smørum']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Egedal','400','Smørum']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52339</g:id>
@@ -2401,28 +2468,6 @@
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Endagskurser','Køge','400']</g:internal_label>
-    </item>
-<item>
-      <g:id>KOE-53873</g:id>
-      <g:title><![CDATA[Rundt om Børsen - et handelshus af format]]></g:title>
-      <g:description><![CDATA[Rundvisning med FOF: Børsen rundvisning på Slotsholmen med Marianne Bentzen. Guidet tur om handelshistorie, branden i 2024 og den aktuelle genopbygning med besøg i udstillingen om Københavns ikoniske bygning.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/boersen-paa-ny-et-handelshus-af-format?holdnr=53873</g:link>
-      <g:image_link>https://www.fof.dk/media/zsdb0vxe/boersen-koege-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>185.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Rejser, ture og rundvisninger &gt; Rundvisninger</g:product_type>
-      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
-      <g:custom_label_1>Rundvisninger</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Endagskurser','200 kr','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52344</g:id>
@@ -2597,7 +2642,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-03-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Egedal','400','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52877</g:id>
@@ -2882,7 +2928,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-04-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','600']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53861</g:id>
@@ -2925,7 +2972,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-04-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','600']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53852</g:id>
@@ -3144,7 +3192,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Solrød Strand</g:custom_label_4>
       <g:start_date>2027-04-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Solrød Strand']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Solrød','400','Solrød Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52555</g:id>
@@ -3235,6 +3284,28 @@
       <g:internal_label>['Forår','Greve','1000']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-53439</g:id>
+      <g:title><![CDATA[Sådan bruger du kunstig intelligens i din hverdag]]></g:title>
+      <g:description><![CDATA[ Lær hvad kunstig intelligens er, hvordan ChatGPT fungerer, og hvordan du kan bruge AI i hverdagen, som en praktisk hjælper. Tag kursus i AI for begyndere i Køge, Roskilde og Stenløse hos FOF Køge Bugt. Åbent for alle aldre.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/ai-kunstig-intelligens?holdnr=53439</g:link>
+      <g:image_link>https://www.fof.dk/media/dipf31qg/ai-koegebugt-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>328.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; It og foto &gt; Kunstig intelligens - AI</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>It og foto</g:custom_label_1>
+      <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
+      <g:custom_label_4>Greve</g:custom_label_4>
+      <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Greve','400']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53015</g:id>
       <g:title><![CDATA[Keramik - eksklusivt drejekursus]]></g:title>
       <g:description><![CDATA[Keramik Greve: På vores drejekursus bliver du en haj til at dreje keramik på en drejeskive. Vores eksklusive drejekurser foregår i Greve hvor du på helt små hold får vejledning til at komme i gang med at dreje keramik]]></g:description>
@@ -3255,27 +3326,6 @@
       <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Greve','ledige pladser - keramik']</g:internal_label>
-    </item>
-<item>
-      <g:id>KOE-53439</g:id>
-      <g:title><![CDATA[Sådan bruger du kunstig intelligens i din hverdag]]></g:title>
-      <g:description><![CDATA[ Lær hvad kunstig intelligens er, hvordan ChatGPT fungerer, og hvordan du kan bruge AI i hverdagen, som en praktisk hjælper. Tag kursus i AI for begyndere i Køge, Roskilde og Stenløse hos FOF Køge Bugt. Åbent for alle aldre.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/ai-kunstig-intelligens?holdnr=53439</g:link>
-      <g:image_link>https://www.fof.dk/media/dipf31qg/ai-koegebugt-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>328.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; It og foto &gt; Kunstig intelligens - AI</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>It og foto</g:custom_label_1>
-      <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
-      <g:custom_label_4>Greve</g:custom_label_4>
-      <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53016</g:id>
@@ -3300,28 +3350,6 @@
       <g:internal_label>['Forår','Greve','ledige pladser - keramik']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53401</g:id>
-      <g:title><![CDATA[Fotokursus - tag bedre billeder med din iPhone/mobil]]></g:title>
-      <g:description><![CDATA[Bliv en dygtig fotograf, uden at investere i dyrt udstyr! Fotokursus for begyndere og øvede. Deltag i kursus i fotografering i Køge hos FOF Køge Bugt og  lær at bruge kameraets funktioner, arbejde med lys og komposition og få personlig feedback.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/fotografering?holdnr=53401</g:link>
-      <g:image_link>https://www.fof.dk/media/hjvfpmmc/iphone-fotokursus-koege-fof-aftenskolen.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>585.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; It og foto &gt; Foto og video</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>It og foto</g:custom_label_1>
-      <g:custom_label_2>Foto og video</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge','600','Weekend']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53878</g:id>
       <g:title><![CDATA[Tur til Badehotellet i Nyvang oplevelsescenter ]]></g:title>
       <g:description><![CDATA[Tag med på dagstur til Oplevelsescenter Nyvang. Oplev livet fra 1930 til 1959, besøg Badehotellet og nyd frokost på Madam Blå. Bus og entré inkluderet.]]></g:description>
@@ -3342,6 +3370,28 @@
       <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Endagskurser','1000']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53401</g:id>
+      <g:title><![CDATA[Fotokursus - tag bedre billeder med din iPhone/mobil]]></g:title>
+      <g:description><![CDATA[Bliv en dygtig fotograf, uden at investere i dyrt udstyr! Fotokursus for begyndere og øvede. Deltag i kursus i fotografering i Køge hos FOF Køge Bugt og  lær at bruge kameraets funktioner, arbejde med lys og komposition og få personlig feedback.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/fotografering?holdnr=53401</g:link>
+      <g:image_link>https://www.fof.dk/media/hjvfpmmc/iphone-fotokursus-koege-fof-aftenskolen.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>585.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; It og foto &gt; Foto og video</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>It og foto</g:custom_label_1>
+      <g:custom_label_2>Foto og video</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-04-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','600','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53017</g:id>
@@ -3432,6 +3482,27 @@
       <g:internal_label>['Forår','Endagskurser','200 kr']</g:internal_label>
     </item>
 <item>
+      <g:id>KOE-53440</g:id>
+      <g:title><![CDATA[Sådan bruger du kunstig intelligens i din hverdag]]></g:title>
+      <g:description><![CDATA[ Lær hvad kunstig intelligens er, hvordan ChatGPT fungerer, og hvordan du kan bruge AI i hverdagen, som en praktisk hjælper. Tag kursus i AI for begyndere i Køge, Roskilde og Stenløse hos FOF Køge Bugt. Åbent for alle aldre.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/ai-kunstig-intelligens?holdnr=53440</g:link>
+      <g:image_link>https://www.fof.dk/media/dipf31qg/ai-koegebugt-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>328.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; It og foto &gt; Kunstig intelligens - AI</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>It og foto</g:custom_label_1>
+      <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-05-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Køge']</g:internal_label>
+    </item>
+<item>
       <g:id>KOE-53863</g:id>
       <g:title><![CDATA[Kom på Letbanetur med Lindskov]]></g:title>
       <g:description><![CDATA[Nyhed i 2026: Oplev en tur med Letbanen og lær mere om byggeriet og de byudviklingstanker der ligger bag, når Frederik Lindskov tager dig med på tur.]]></g:description>
@@ -3496,6 +3567,27 @@
       <g:start_date>2027-05-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge','800','Weekend']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53441</g:id>
+      <g:title><![CDATA[Sådan bruger du kunstig intelligens i din hverdag]]></g:title>
+      <g:description><![CDATA[ Lær hvad kunstig intelligens er, hvordan ChatGPT fungerer, og hvordan du kan bruge AI i hverdagen, som en praktisk hjælper. Tag kursus i AI for begyndere i Køge, Roskilde og Stenløse hos FOF Køge Bugt. Åbent for alle aldre.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/ai-kunstig-intelligens?holdnr=53441</g:link>
+      <g:image_link>https://www.fof.dk/media/dipf31qg/ai-koegebugt-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>328.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; It og foto &gt; Kunstig intelligens - AI</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>It og foto</g:custom_label_1>
+      <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
+      <g:custom_label_4>Rønne</g:custom_label_4>
+      <g:start_date>2027-05-06T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Rønne']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52345</g:id>
