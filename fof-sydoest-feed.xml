@@ -172,10 +172,10 @@ Træningen foregår i et trygt fællesskab med fokus på balance, mobilitet, vel
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende']</g:internal_label>
+      <g:internal_label>['Hensyntagende','Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-256827</g:id>
@@ -215,8 +215,9 @@ Træningen foregår i et trygt fællesskab med fokus på balance, mobilitet, vel
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Haslev</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Haslev']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-275127</g:id>
@@ -361,8 +362,9 @@ Træningen foregår i et trygt fællesskab med fokus på balance, mobilitet, vel
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-335227</g:id>
@@ -407,24 +409,25 @@ Træningen foregår i et trygt fællesskab med fokus på balance, mobilitet, vel
       <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
-      <g:id>SYO-255427</g:id>
-      <g:title><![CDATA[Yoga og meditation for begyndere og fortsættere]]></g:title>
-      <g:description><![CDATA[Deltag i yoga og meditation på Møn. Kurser for begyndere og fortsættere med fokus på nærvær, stresshåndtering, koncentration og personlig udvikling.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/yoga-og-meditation-for-begyndere-og-fortsaettere?holdnr=255427</g:link>
-      <g:image_link>https://www.fof.dk/media/yb0fvfzd/yoga_fof_aftenskolen_2.jpg?width=1200</g:image_link>
+      <g:id>SYO-345227</g:id>
+      <g:title><![CDATA[Groovedance]]></g:title>
+      <g:description><![CDATA[Tilmeld dig Groove – et dansehold med fokus på glæde, bevægelse og fællesskab. Let motion, fed musik og plads til alle, uanset erfaring og alder.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/groovedance?holdnr=345227</g:link>
+      <g:image_link>https://www.fof.dk/media/qoznfwgf/groovedance_fof_aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>1490.00 DKK</g:price>
+      <g:price>965.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydøst</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-245727</g:id>
@@ -466,10 +469,10 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Præstø</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Håndværk']</g:internal_label>
+      <g:internal_label>['Kreative kurser','Håndværk','Præstø']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-355927</g:id>
@@ -551,8 +554,9 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-245327</g:id>
@@ -592,8 +596,9 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Askeby</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Askeby']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-246027</g:id>
@@ -612,10 +617,10 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende']</g:internal_label>
+      <g:internal_label>['Hensyntagende','Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-356027</g:id>
@@ -676,10 +681,10 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende']</g:internal_label>
+      <g:internal_label>['Hensyntagende','Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-139027</g:id>
@@ -720,10 +725,10 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende']</g:internal_label>
+      <g:internal_label>['Hensyntagende','Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-356227</g:id>
@@ -784,10 +789,10 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Stege</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreative kurser</g:custom_label_3>
-      <g:internal_label>['Kreative kurser','Håndværk']</g:internal_label>
+      <g:internal_label>['Kreative kurser','Håndværk','Stege']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-139127</g:id>
@@ -956,8 +961,9 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-155027</g:id>
@@ -1023,6 +1029,27 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:internal_label>['Vordingborg']</g:internal_label>
     </item>
 <item>
+      <g:id>SYO-255427</g:id>
+      <g:title><![CDATA[Yoga og meditation for begyndere og fortsættere]]></g:title>
+      <g:description><![CDATA[Deltag i yoga og meditation på Møn. Kurser for begyndere og fortsættere med fokus på nærvær, stresshåndtering, koncentration og personlig udvikling.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/yoga-og-meditation-for-begyndere-og-fortsaettere?holdnr=255427</g:link>
+      <g:image_link>https://www.fof.dk/media/yb0fvfzd/yoga_fof_aftenskolen_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1490.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Askeby</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Askeby']</g:internal_label>
+    </item>
+<item>
       <g:id>SYO-355227</g:id>
       <g:title><![CDATA[Yoga]]></g:title>
       <g:description><![CDATA[Gå til yoga hos FOF Sydøst i Vordingborg, Sakskøbing, Faxe Ladeplads og Stubbekøbing. Yogahold for både begyndere og øvede med fokus på ro, styrke og smidighed.]]></g:description>
@@ -1060,8 +1087,9 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>Nykøbing F</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Nykøbing F']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-355327</g:id>
@@ -1274,6 +1302,27 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:internal_label>['Haslev']</g:internal_label>
     </item>
 <item>
+      <g:id>SYO-106027</g:id>
+      <g:title><![CDATA[Debriefing af "Den sorte svane"]]></g:title>
+      <g:description><![CDATA[Kom bag om Den Sorte Svane i Kultunariet i Haslev. Hør Thomas Østerlin Koch og Peter Vesterlund fortælle om dokumentarens afsløringer og efterspil.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/den-sorte-svane?holdnr=106027</g:link>
+      <g:image_link>https://www.fof.dk/media/k03nwgjb/den-sorte-svane-foredrag-fof-aftenskolen.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>100.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; True crime</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>True crime</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Haslev</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Haslev']</g:internal_label>
+    </item>
+<item>
       <g:id>SYO-355127</g:id>
       <g:title><![CDATA[Yoga]]></g:title>
       <g:description><![CDATA[Gå til yoga hos FOF Sydøst i Vordingborg, Sakskøbing, Faxe Ladeplads og Stubbekøbing. Yogahold for både begyndere og øvede med fokus på ro, styrke og smidighed.]]></g:description>
@@ -1335,6 +1384,27 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_4>Rødby</g:custom_label_4>
       <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
       <g:internal_label>['Rødby']</g:internal_label>
+    </item>
+<item>
+      <g:id>SYO-205127</g:id>
+      <g:title><![CDATA[Nanna Hyldgaard - togrejser for begyndere]]></g:title>
+      <g:description><![CDATA[Få inspiration til togrejser i Norge, Sverige og Tyskland. Foredrag med Nanna Hyldgaard Hansen om togbilletter, Interrail, nattog og rejseplanlægning.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/togrejser-for-begyndere?holdnr=205127</g:link>
+      <g:image_link>https://www.fof.dk/media/k0lprywk/foredrag-1200x1200.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>80.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-235127</g:id>
@@ -1465,6 +1535,28 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:internal_label>['Rødby']</g:internal_label>
     </item>
 <item>
+      <g:id>SYO-267027</g:id>
+      <g:title><![CDATA[Sundt og velsmagende glutenfrit brød]]></g:title>
+      <g:description><![CDATA[Lær at bage smagfuldt og fiberrigt glutenfrit brød med surdej. Kursus med opskrifter, ernæringsviden og surdej med hjem. Perfekt for glutenfri livsstil.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/sundt-og-velsmagende-glutenfrit-broed?holdnr=267027</g:link>
+      <g:image_link>https://www.fof.dk/media/ulilaiuv/glutenfri-bagning.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>550.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Bagning og søde sager</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
+      <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Workshops</g:custom_label_3>
+      <g:internal_label>['Workshops','Sundhed og eksistens','Vordingborg']</g:internal_label>
+    </item>
+<item>
       <g:id>SYO-455327</g:id>
       <g:title><![CDATA[Pileflet - begyndere og letøvede]]></g:title>
       <g:description><![CDATA[Lær at flette med pil på FOF Sydøsts pilefletkursus i Rødby. Lær grundlæggende fletteteknikker, og skab dine egne kurve, bakker og andre kreationer.]]></g:description>
@@ -1484,6 +1576,27 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:custom_label_4>Rødby</g:custom_label_4>
       <g:start_date>2027-03-10T00:00:00.000Z</g:start_date>
       <g:internal_label>['Rødby']</g:internal_label>
+    </item>
+<item>
+      <g:id>SYO-285027</g:id>
+      <g:title><![CDATA[Hundetræning for familiehunde]]></g:title>
+      <g:description><![CDATA[Lær hundetræning i Vordingborg for hvalpe og voksne hunde. Klikkertræning, belønningsbaseret træning og socialisering skaber en gladere, lydigere hund og stærkt bånd.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/hundetraening-for-familiehunde-store-hunde?holdnr=285027</g:link>
+      <g:image_link>https://www.fof.dk/media/oljowp1l/hundetraening_fof_aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1040.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Natur og udeliv &gt; Hundetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Natur og udeliv</g:custom_label_1>
+      <g:custom_label_2>Hundetræning</g:custom_label_2>
+      <g:custom_label_4>Vordingborg</g:custom_label_4>
+      <g:start_date>2027-03-17T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vordingborg']</g:internal_label>
     </item>
 <item>
       <g:id>SYO-455427</g:id>
@@ -1549,6 +1662,26 @@ Styrk din kondition og dit hjerte i rolige, professionelle rammer på Stege Sund
       <g:start_date>2027-04-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Foredrag</g:custom_label_3>
       <g:internal_label>['Foredrag','Sundhed og eksistens','Livsstil og trivsel','Haslev']</g:internal_label>
+    </item>
+<item>
+      <g:id>SYO-106127</g:id>
+      <g:title><![CDATA[Maren Uthaug - Er du klar til den sidste procent?]]></g:title>
+      <g:description><![CDATA[Mød Maren Uthaug på Haslev Bibliotek til et forfatterforedrag om romanerne 11%, 88% og 1% og tankerne bag hendes provokerende procenttrilogi.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoest/maren-uthaug?holdnr=106127</g:link>
+      <g:image_link>https://www.fof.dk/media/anhh4gcy/maren-uthaug-foredrag-fof-aftenskolen.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>50.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøst</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Kultur og livsfortællinger</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Kultur og livsfortællinger</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-04-12T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>SYO-4062</g:id>

@@ -50,28 +50,6 @@
       <g:internal_label>['Starter snart','Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-139027</g:id>
-      <g:title><![CDATA[Selandia Brass]]></g:title>
-      <g:description><![CDATA[Spil med i Selandia Brass i Slagelse. Et engageret brassband med koncerter, konkurrencer og stærkt fællesskab. Instrumenter kan stilles til rådighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/selandia-brass?holdnr=139027</g:link>
-      <g:image_link>https://www.fof.dk/media/dhepv3ex/selandia-brass-faellesbillede-orkester-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sammenspil og orkestre</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sammenspil og orkestre</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Starter snart']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-136027</g:id>
       <g:title><![CDATA[Guitar]]></g:title>
       <g:description><![CDATA[Lær at spille guitar hos FOF. Undervisning i akustisk guitar med sang, rytme og noder for begyndere og øvede. Spil moderne musik med vores dygtige underviser.]]></g:description>
@@ -92,6 +70,28 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar','Starter snart','Familie']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-139027</g:id>
+      <g:title><![CDATA[Selandia Brass]]></g:title>
+      <g:description><![CDATA[Spil med i Selandia Brass i Slagelse. Et engageret brassband med koncerter, konkurrencer og stærkt fællesskab. Instrumenter kan stilles til rådighed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/selandia-brass?holdnr=139027</g:link>
+      <g:image_link>https://www.fof.dk/media/dhepv3ex/selandia-brass-faellesbillede-orkester-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sammenspil og orkestre</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sammenspil og orkestre</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Kalender - Januar','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-826027</g:id>
@@ -446,27 +446,6 @@
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-856627</g:id>
-      <g:title><![CDATA[Hensyntagende Yoga]]></g:title>
-      <g:description><![CDATA[Dyrk hensyntagende yoga i et roligt tempo med fokus på åndedræt, balance og afspænding. Små hold og plads til alle – uanset erfaring.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-yoga?holdnr=856627</g:link>
-      <g:image_link>https://www.fof.dk/media/krkpizno/hensyntagende-yoga-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1695.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Næstved</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Næstved']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-656127</g:id>
       <g:title><![CDATA[Hatha Yoga]]></g:title>
       <g:description><![CDATA[Dyrk Hatha Yoga i Slagelse, Næstved, Ringsted, Korsør og Skælskør. Skab balance i krop og sind med blide og styrkende øvelser. For både begyndere og øvede.]]></g:description>
@@ -487,6 +466,27 @@
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ringsted</g:custom_label_3>
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-856627</g:id>
+      <g:title><![CDATA[Hensyntagende Yoga]]></g:title>
+      <g:description><![CDATA[Dyrk hensyntagende yoga i et roligt tempo med fokus på åndedræt, balance og afspænding. Små hold og plads til alle – uanset erfaring.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-yoga?holdnr=856627</g:link>
+      <g:image_link>https://www.fof.dk/media/krkpizno/hensyntagende-yoga-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1695.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-827627</g:id>
@@ -863,28 +863,6 @@
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-126027</g:id>
-      <g:title><![CDATA[Babygymnastik 6-9 mdr.]]></g:title>
-      <g:description><![CDATA[Leg, motorik og bevægelse til babygymnastik i Slagelse hver uge. Styrk babys sanser og motorik. Find hold nær dig hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babygymnastik?holdnr=126027</g:link>
-      <g:image_link>https://www.fof.dk/media/q01jpuiz/babygymnastik-slagelse-naestved-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>480.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-857727</g:id>
       <g:title><![CDATA[Pilatesinspireret Yoga]]></g:title>
       <g:description><![CDATA[Oplev Pilatesinspireret Yoga hos FOF i Fensmark og Slagelse. Styrk krop, balance og fleksibilitet, øg kropsbevidsthed og opnå indre ro. For alle niveauer.]]></g:description>
@@ -929,27 +907,6 @@
       <g:internal_label>['Næstved','Kalender - Januar','Holmegaard']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-435627</g:id>
-      <g:title><![CDATA[Klaver for begyndere og let øvede - 45 min. hver anden uge]]></g:title>
-      <g:description><![CDATA[Få klaverundervisning i Slagelse, Næstved, Sorø og Ringsted. Lær at spille klaver, lær noder, akkorder og teknik i dit tempo. For begyndere og øvede i flere byer på Sjælland med FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/klaver-og-keyboard?holdnr=435627</g:link>
-      <g:image_link>https://www.fof.dk/media/eoadzgcf/klaver-og-keyboard-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1680.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Skælskør</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Skælskør']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-115427</g:id>
       <g:title><![CDATA[Varmtvandstræning i Slagelse Svømmehal]]></g:title>
       <g:description><![CDATA[Træn hele kroppen i varmt vand hos FOF i Slagelse Svømmehal. Skånsom og effektiv varmtvandstræning for styrke, bevægelighed og velvære.]]></g:description>
@@ -969,6 +926,27 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:internal_label>['Slagelse']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-435627</g:id>
+      <g:title><![CDATA[Klaver for begyndere og let øvede - 45 min. hver anden uge]]></g:title>
+      <g:description><![CDATA[Få klaverundervisning i Slagelse, Næstved, Sorø og Ringsted. Lær at spille klaver, lær noder, akkorder og teknik i dit tempo. For begyndere og øvede i flere byer på Sjælland med FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/klaver-og-keyboard?holdnr=435627</g:link>
+      <g:image_link>https://www.fof.dk/media/eoadzgcf/klaver-og-keyboard-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Skælskør</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Skælskør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-625027</g:id>
@@ -1147,6 +1125,27 @@
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-155827</g:id>
+      <g:title><![CDATA[Blid Yoga med mindfulness]]></g:title>
+      <g:description><![CDATA[Prøv Blid Yoga med mindfulness i Slagelse – blide yogaøvelser i roligt tempo, der reducerer stress, lindrer spændinger og styrker krop og sind. For alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga-med-mindfulness?holdnr=155827</g:link>
+      <g:image_link>https://www.fof.dk/media/uhelwohl/blid-yoga-med-mindfulness-motion-og-sundhed-aftenskolen-fof-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1230.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Slagelse']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-147327</g:id>
       <g:title><![CDATA[Bækkenbundstræning]]></g:title>
       <g:description><![CDATA[Styrk bækkenbunden med tryg og effektiv træning med fysioterapeut – for kvinder i alle aldre. Lær at knibe korrekt og forebygge inkontinens. Tilmeld dig i Slagelse.]]></g:description>
@@ -1169,27 +1168,6 @@
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-155827</g:id>
-      <g:title><![CDATA[Blid Yoga med mindfulness]]></g:title>
-      <g:description><![CDATA[Prøv Blid Yoga med mindfulness i Slagelse – blide yogaøvelser i roligt tempo, der reducerer stress, lindrer spændinger og styrker krop og sind. For alle niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga-med-mindfulness?holdnr=155827</g:link>
-      <g:image_link>https://www.fof.dk/media/uhelwohl/blid-yoga-med-mindfulness-motion-og-sundhed-aftenskolen-fof-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1230.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Slagelse']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-845127</g:id>
       <g:title><![CDATA[Pilates og Yoga]]></g:title>
       <g:description><![CDATA[Styrk krop og sind med Pilates & Yoga hos FOF i Næstved. Opnå større styrke, fleksibilitet, balance og velvære med øvelser fra begge verdener.]]></g:description>
@@ -1206,6 +1184,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Næstved</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Næstved']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-855727</g:id>
+      <g:title><![CDATA[Yinmind]]></g:title>
+      <g:description><![CDATA[Oplev Yinmind – en blid kombination af yin yoga og mindfulness, der skaber ro, smidighed og mental balance. Prøv holdet i Næstved hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/yinmind?holdnr=855727</g:link>
+      <g:image_link>https://www.fof.dk/media/0rpglr4i/yinmind-naestved-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1625.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Næstved</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:internal_label>['Næstved']</g:internal_label>
@@ -1253,27 +1252,6 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-855727</g:id>
-      <g:title><![CDATA[Yinmind]]></g:title>
-      <g:description><![CDATA[Oplev Yinmind – en blid kombination af yin yoga og mindfulness, der skaber ro, smidighed og mental balance. Prøv holdet i Næstved hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/yinmind?holdnr=855727</g:link>
-      <g:image_link>https://www.fof.dk/media/0rpglr4i/yinmind-naestved-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1625.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Næstved</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Næstved']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-147427</g:id>
@@ -1493,28 +1471,6 @@
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-356027</g:id>
-      <g:title><![CDATA[Blid Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=356027</g:link>
-      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1320.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-136427</g:id>
       <g:title><![CDATA[Harmonika]]></g:title>
       <g:description><![CDATA[Lær harmonika i Slagelse hos FOF. Undervisning for begyndere og øvede med fokus på teknik, melodier og sammenspil.]]></g:description>
@@ -1535,6 +1491,28 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-356027</g:id>
+      <g:title><![CDATA[Blid Yoga]]></g:title>
+      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=356027</g:link>
+      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1320.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-345227</g:id>
@@ -1602,50 +1580,6 @@
       <g:internal_label>['Kalender - Januar','Korsør']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-147927</g:id>
-      <g:title><![CDATA[Osteoporose]]></g:title>
-      <g:description><![CDATA[Osteoporose træning i Ringsted og Slagelse hos FOF. Målrettet styrketræning mod knogleskørhed. Styrk knogler, muskler og balance i trygge rammer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/osteoporose?holdnr=147927</g:link>
-      <g:image_link>https://www.fof.dk/media/cnyfdald/osteoporose-motion-og-sundhed-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>990.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-356127</g:id>
-      <g:title><![CDATA[Blid Yoga]]></g:title>
-      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=356127</g:link>
-      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1320.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-135227</g:id>
       <g:title><![CDATA[Solosang og stemmepleje 10 x a 45 min.]]></g:title>
       <g:description><![CDATA[Lær at synge med FOF Syd- og Vestsjælland. Sangteknik, vejrtrækning, frasering og stemmepleje. Sangundervisning for begyndere og øvede.]]></g:description>
@@ -1690,6 +1624,50 @@
       <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-147927</g:id>
+      <g:title><![CDATA[Osteoporose]]></g:title>
+      <g:description><![CDATA[Osteoporose træning i Ringsted og Slagelse hos FOF. Målrettet styrketræning mod knogleskørhed. Styrk knogler, muskler og balance i trygge rammer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/osteoporose?holdnr=147927</g:link>
+      <g:image_link>https://www.fof.dk/media/cnyfdald/osteoporose-motion-og-sundhed-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>990.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-356127</g:id>
+      <g:title><![CDATA[Blid Yoga]]></g:title>
+      <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/blid-yoga?holdnr=356127</g:link>
+      <g:image_link>https://www.fof.dk/media/zi1a2ja4/blid-yoga-kursus-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1320.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-856727</g:id>
       <g:title><![CDATA[MediYoga]]></g:title>
       <g:description><![CDATA[Prøv MediYoga i Slagelse, Næstved og Sorø. Blid yoga mod stress, spændinger og uro. Små hold i trygge rammer. Tilmeld dig her.]]></g:description>
@@ -1710,28 +1688,6 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-425027</g:id>
-      <g:title><![CDATA[Babysvømning]]></g:title>
-      <g:description><![CDATA[Babysvømning i trygge rammer i Næstved Svømmehal og på SANO i Skælskør. Styrk din babys motorik gennem leg, sang og bevægelse i vandet. Tilmeld jer et hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/babysvoemning?holdnr=425027</g:link>
-      <g:image_link>https://www.fof.dk/media/iqykerrk/babysvoemning-syd-og-vestsjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>880.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Skælskør</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
-      <g:internal_label>['Kalender - Januar','Skælskør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-135127</g:id>
@@ -1800,6 +1756,27 @@
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-135027</g:id>
+      <g:title><![CDATA[Solosang og stemmepleje - 45 min. hver anden uge]]></g:title>
+      <g:description><![CDATA[Lær at synge med FOF Syd- og Vestsjælland. Sangteknik, vejrtrækning, frasering og stemmepleje. Sangundervisning for begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sang-og-stemmetraening?holdnr=135027</g:link>
+      <g:image_link>https://www.fof.dk/media/ylbir1up/sang-og-stemmetraening-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Slagelse']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-315027</g:id>
       <g:title><![CDATA[Varmtvandstræning i Sorø Helsebad]]></g:title>
       <g:description><![CDATA[Træn hele kroppen i varmt vand hos FOF i Sorø Helsebad. Skånsom og effektiv varmtvandstræning for styrke, bevægelighed og velvære.]]></g:description>
@@ -1820,27 +1797,6 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sorø</g:custom_label_3>
       <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-135027</g:id>
-      <g:title><![CDATA[Solosang og stemmepleje - 45 min. hver anden uge]]></g:title>
-      <g:description><![CDATA[Lær at synge med FOF Syd- og Vestsjælland. Sangteknik, vejrtrækning, frasering og stemmepleje. Sangundervisning for begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/sang-og-stemmetraening?holdnr=135027</g:link>
-      <g:image_link>https://www.fof.dk/media/ylbir1up/sang-og-stemmetraening-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1680.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-345827</g:id>
@@ -1886,28 +1842,6 @@
       <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-345127</g:id>
-      <g:title><![CDATA[Vild med dans - let rutinerede]]></g:title>
-      <g:description><![CDATA[Vild med dans i Sorø – lær pardans som Cha cha cha, Jive og Vals. Sjov og lærerig danseundervisning for begyndere, letøvede og rutinerede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vild-med-dans?holdnr=345127</g:link>
-      <g:image_link>https://www.fof.dk/media/aoznolna/vild-med-dans-soroe-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>965.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-145827</g:id>
       <g:title><![CDATA[Smidighedstræning]]></g:title>
       <g:description><![CDATA[Smidighedstræning i Slagelse hos FOF Aftenskolen – få større bevægelighed, slip spændinger og styrk kroppen med stræk og øvelser for muskler og led. For alle.]]></g:description>
@@ -1950,6 +1884,50 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-345127</g:id>
+      <g:title><![CDATA[Vild med dans - let rutinerede]]></g:title>
+      <g:description><![CDATA[Vild med dans i Sorø – lær pardans som Cha cha cha, Jive og Vals. Sjov og lærerig danseundervisning for begyndere, letøvede og rutinerede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vild-med-dans?holdnr=345127</g:link>
+      <g:image_link>https://www.fof.dk/media/aoznolna/vild-med-dans-soroe-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>965.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-345327</g:id>
+      <g:title><![CDATA[Vild med dans - rutinerede]]></g:title>
+      <g:description><![CDATA[Vild med dans i Sorø – lær pardans som Cha cha cha, Jive og Vals. Sjov og lærerig danseundervisning for begyndere, letøvede og rutinerede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vild-med-dans?holdnr=345327</g:link>
+      <g:image_link>https://www.fof.dk/media/aoznolna/vild-med-dans-soroe-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>965.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Sorø</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sorø</g:custom_label_3>
+      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-855227</g:id>
@@ -2031,28 +2009,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Sorø</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sorø</g:custom_label_3>
-      <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-345327</g:id>
-      <g:title><![CDATA[Vild med dans - rutinerede]]></g:title>
-      <g:description><![CDATA[Vild med dans i Sorø – lær pardans som Cha cha cha, Jive og Vals. Sjov og lærerig danseundervisning for begyndere, letøvede og rutinerede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/vild-med-dans?holdnr=345327</g:link>
-      <g:image_link>https://www.fof.dk/media/aoznolna/vild-med-dans-soroe-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>965.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
       <g:custom_label_4>Sorø</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sorø</g:custom_label_3>
@@ -2232,6 +2188,27 @@
       <g:internal_label>['Sorø','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-635227</g:id>
+      <g:title><![CDATA[Klaver for begyndere og let øvede - 45 min. hver anden uge]]></g:title>
+      <g:description><![CDATA[Få klaverundervisning i Slagelse, Næstved, Sorø og Ringsted. Lær at spille klaver, lær noder, akkorder og teknik i dit tempo. For begyndere og øvede i flere byer på Sjælland med FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/klaver-og-keyboard?holdnr=635227</g:link>
+      <g:image_link>https://www.fof.dk/media/eoadzgcf/klaver-og-keyboard-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1680.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Ringsted']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-155627</g:id>
       <g:title><![CDATA[Plus Size Yoga]]></g:title>
       <g:description><![CDATA[Deltag i Plus Size Yoga i Slagelse, Næstved og Sorø. Trygt hold for alle kropsformer, med styrke, smidighed, velvære og dybdeafspænding for alle niveauer.]]></g:description>
@@ -2273,27 +2250,6 @@
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-635227</g:id>
-      <g:title><![CDATA[Klaver for begyndere og let øvede - 45 min. hver anden uge]]></g:title>
-      <g:description><![CDATA[Få klaverundervisning i Slagelse, Næstved, Sorø og Ringsted. Lær at spille klaver, lær noder, akkorder og teknik i dit tempo. For begyndere og øvede i flere byer på Sjælland med FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/klaver-og-keyboard?holdnr=635227</g:link>
-      <g:image_link>https://www.fof.dk/media/eoadzgcf/klaver-og-keyboard-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1680.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Ringsted</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-615127</g:id>
@@ -2448,6 +2404,27 @@
       <g:internal_label>['Slagelse','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-215227</g:id>
+      <g:title><![CDATA[Hensyntagende træning i varmtvandsbassin]]></g:title>
+      <g:description><![CDATA[Skånsom træning i varmt vand, der styrker led og muskler. Oplev ro, velvære og bevægelse med plads til individuelle hensyn hos FOF Aftenskolen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-traening-i-varmtvand?holdnr=215227</g:link>
+      <g:image_link>https://www.fof.dk/media/lp0mxwig/hensyntagende-varmtvandstraening-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>925.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Korsør</g:custom_label_4>
+      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Korsør']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-855327</g:id>
       <g:title><![CDATA[Blid Yoga]]></g:title>
       <g:description><![CDATA[Gå til Blid Yoga i Slagelse, Næstved, Ringsted, Sorø og Korsør. Skånsom yoga for alle, der styrker kroppen og øger smidighed.]]></g:description>
@@ -2468,27 +2445,6 @@
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Næstved</g:custom_label_3>
       <g:internal_label>['Næstved','Kalender - Januar']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-215227</g:id>
-      <g:title><![CDATA[Hensyntagende træning i varmtvandsbassin]]></g:title>
-      <g:description><![CDATA[Skånsom træning i varmt vand, der styrker led og muskler. Oplev ro, velvære og bevægelse med plads til individuelle hensyn hos FOF Aftenskolen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-traening-i-varmtvand?holdnr=215227</g:link>
-      <g:image_link>https://www.fof.dk/media/lp0mxwig/hensyntagende-varmtvandstraening-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>925.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Korsør</g:custom_label_4>
-      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Korsør']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-135327</g:id>
@@ -2685,27 +2641,6 @@
       <g:internal_label>['Korsør']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-216327</g:id>
-      <g:title><![CDATA[Hensyntagende træning i varmtvandsbassin]]></g:title>
-      <g:description><![CDATA[Skånsom træning i varmt vand, der styrker led og muskler. Oplev ro, velvære og bevægelse med plads til individuelle hensyn hos FOF Aftenskolen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-traening-i-varmtvand?holdnr=216327</g:link>
-      <g:image_link>https://www.fof.dk/media/lp0mxwig/hensyntagende-varmtvandstraening-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>875.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Korsør</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Korsør']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-315327</g:id>
       <g:title><![CDATA[Varmtvandstræning i Sorø Helsebad]]></g:title>
       <g:description><![CDATA[Træn hele kroppen i varmt vand hos FOF i Sorø Helsebad. Skånsom og effektiv varmtvandstræning for styrke, bevægelighed og velvære.]]></g:description>
@@ -2793,6 +2728,27 @@
       <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-146827</g:id>
+      <g:title><![CDATA[Frisk motion for seniorer]]></g:title>
+      <g:description><![CDATA[Få energi og styrke med frisk motion for seniorer i Slagelse. Sjov og varieret træning, der forbedrer kondition, balance og velvære – for alle niveauer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/frisk-motion-for-seniorer?holdnr=146827</g:link>
+      <g:image_link>https://www.fof.dk/media/oxinr1ai/frisk-motion-for-seniorer-slagelse-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1030.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Slagelse']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-166427</g:id>
       <g:title><![CDATA[Patchwork weekend]]></g:title>
       <g:description><![CDATA[Lær patchwork i Slagelse. Skab tæpper, tasker og gaver med stof, farver og mønstre. Kreativt kursus med plads til alle hos FOF.]]></g:description>
@@ -2813,27 +2769,6 @@
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Endagskurser</g:custom_label_3>
       <g:internal_label>['Endagskurser','Slagelse']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-146827</g:id>
-      <g:title><![CDATA[Frisk motion for seniorer]]></g:title>
-      <g:description><![CDATA[Få energi og styrke med frisk motion for seniorer i Slagelse. Sjov og varieret træning, der forbedrer kondition, balance og velvære – for alle niveauer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/frisk-motion-for-seniorer?holdnr=146827</g:link>
-      <g:image_link>https://www.fof.dk/media/oxinr1ai/frisk-motion-for-seniorer-slagelse-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1030.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Slagelse']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-126627</g:id>
@@ -2924,6 +2859,28 @@
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
+      <g:id>SVS-107227</g:id>
+      <g:title><![CDATA[Martinus' åndsvidenskab]]></g:title>
+      <g:description><![CDATA[Dyk ned i Martinus’ åndsvidenskab på kursus i Slagelse. Lær om kosmisk bevidsthed, livets struktur, symboler og hvordan tanker påvirker vores fysiske og psykiske velbefindende.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/martinus?holdnr=107227</g:link>
+      <g:image_link>https://www.fof.dk/media/5zchnecj/martinus-foraar-2027-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>900.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Foredragsrækker</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Foredragsrækker</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Kalender - Januar','Foredrag']</g:internal_label>
+    </item>
+<item>
       <g:id>SVS-157927</g:id>
       <g:title><![CDATA[Pilatesinspireret Yoga]]></g:title>
       <g:description><![CDATA[Oplev Pilatesinspireret Yoga hos FOF i Fensmark og Slagelse. Styrk krop, balance og fleksibilitet, øg kropsbevidsthed og opnå indre ro. For alle niveauer.]]></g:description>
@@ -2967,28 +2924,6 @@
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-107227</g:id>
-      <g:title><![CDATA[Martinus' åndsvidenskab]]></g:title>
-      <g:description><![CDATA[Dyk ned i Martinus’ åndsvidenskab på kursus i Slagelse. Lær om kosmisk bevidsthed, livets struktur, symboler og hvordan tanker påvirker vores fysiske og psykiske velbefindende.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/martinus?holdnr=107227</g:link>
-      <g:image_link>https://www.fof.dk/media/5zchnecj/martinus-foraar-2027-slagelse-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>900.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Foredragsrækker</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Foredragsrækker</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Foredrag']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-147827</g:id>
       <g:title><![CDATA[Nakke-, skulder- og rygtræning]]></g:title>
       <g:description><![CDATA[Få mindre spænding og stærkere bevægelighed med skånsom nakke-, skulder- og rygtræning. Trygt miljø og plads til alle niveauer. Tilmeld dig hos FOF i Slagelse.]]></g:description>
@@ -3008,28 +2943,6 @@
       <g:custom_label_4>Slagelse</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:internal_label>['Slagelse']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-136227</g:id>
-      <g:title><![CDATA[Guitar]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar hos FOF. Undervisning i akustisk guitar med sang, rytme og noder for begyndere og øvede. Spil moderne musik med vores dygtige underviser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/guitar?holdnr=136227</g:link>
-      <g:image_link>https://www.fof.dk/media/cvknxnh4/guitar-undervisning-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1200.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Slagelse</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Slagelse</g:custom_label_3>
-      <g:internal_label>['Slagelse','Kalender - Januar','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-168027</g:id>
@@ -3052,6 +2965,28 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar','Tema - Asien','Efterår']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-136227</g:id>
+      <g:title><![CDATA[Guitar]]></g:title>
+      <g:description><![CDATA[Lær at spille guitar hos FOF. Undervisning i akustisk guitar med sang, rytme og noder for begyndere og øvede. Spil moderne musik med vores dygtige underviser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/guitar?holdnr=136227</g:link>
+      <g:image_link>https://www.fof.dk/media/cvknxnh4/guitar-undervisning-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1200.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Slagelse</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Slagelse</g:custom_label_3>
+      <g:internal_label>['Slagelse','Kalender - Januar','Familie']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-325127</g:id>
@@ -3486,50 +3421,6 @@
       <g:internal_label>['Næstved','Kalender - Januar','Tema - Asien','Efterår']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-415327</g:id>
-      <g:title><![CDATA[Water fitness på SANO]]></g:title>
-      <g:description><![CDATA[Træn styrke, kondition og smidighed i vand. Water fitness er sjov, effektiv og skånsom motion for alle niveauer. I Sorø og Skælskør hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/water-fitness?holdnr=415327</g:link>
-      <g:image_link>https://www.fof.dk/media/ps3bbjxy/waterfitness-soroe-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1890.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Skælskør</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
-      <g:internal_label>['Kalender - Januar','Skælskør']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVS-215627</g:id>
-      <g:title><![CDATA[Hensyntagende træning i varmtvandsbassin]]></g:title>
-      <g:description><![CDATA[Skånsom træning i varmt vand, der styrker led og muskler. Oplev ro, velvære og bevægelse med plads til individuelle hensyn hos FOF Aftenskolen.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-traening-i-varmtvand?holdnr=215627</g:link>
-      <g:image_link>https://www.fof.dk/media/lp0mxwig/hensyntagende-varmtvandstraening-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>875.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Korsør</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
-      <g:internal_label>['Kalender - Januar','Korsør']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-165227</g:id>
       <g:title><![CDATA[Maleri med akryl]]></g:title>
       <g:description><![CDATA[Lær at male med akryl og kombinere farver, medier og teknikker. Få personlig vejledning i et kreativt fællesskab. Trygt kursus hos FOF.]]></g:description>
@@ -3568,6 +3459,50 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Korsør</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
+      <g:internal_label>['Kalender - Januar','Korsør']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-415327</g:id>
+      <g:title><![CDATA[Water fitness på SANO]]></g:title>
+      <g:description><![CDATA[Træn styrke, kondition og smidighed i vand. Water fitness er sjov, effektiv og skånsom motion for alle niveauer. I Sorø og Skælskør hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/water-fitness?holdnr=415327</g:link>
+      <g:image_link>https://www.fof.dk/media/ps3bbjxy/waterfitness-soroe-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1890.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Skælskør</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kalender - Januar</g:custom_label_3>
+      <g:internal_label>['Kalender - Januar','Skælskør']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-215627</g:id>
+      <g:title><![CDATA[Hensyntagende træning i varmtvandsbassin]]></g:title>
+      <g:description><![CDATA[Skånsom træning i varmt vand, der styrker led og muskler. Oplev ro, velvære og bevægelse med plads til individuelle hensyn hos FOF Aftenskolen.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hensyntagende-traening-i-varmtvand?holdnr=215627</g:link>
+      <g:image_link>https://www.fof.dk/media/lp0mxwig/hensyntagende-varmtvandstraening-sjaelland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>875.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Korsør</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kalender - Januar</g:custom_label_3>
@@ -3835,27 +3770,6 @@
       <g:internal_label>['Ringsted','Kalender - Januar']</g:internal_label>
     </item>
 <item>
-      <g:id>SVS-656027</g:id>
-      <g:title><![CDATA[Hatha Yoga]]></g:title>
-      <g:description><![CDATA[Dyrk Hatha Yoga i Slagelse, Næstved, Ringsted, Korsør og Skælskør. Skab balance i krop og sind med blide og styrkende øvelser. For både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hatha-yoga?holdnr=656027</g:link>
-      <g:image_link>https://www.fof.dk/media/c3fjtpd1/hatha-yoga-syd-og-vestsjaelland-fof-aftenskolen-01.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>970.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Syd- og Vestsjælland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ringsted</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Ringsted']</g:internal_label>
-    </item>
-<item>
       <g:id>SVS-146227</g:id>
       <g:title><![CDATA[Coretræning for begyndere]]></g:title>
       <g:description><![CDATA[Få stærkere core og bedre balance med coretræning hos FOF i Slagelse og Næstved. Kombinér smidighed, styrke og rolige yoga-udstræk.]]></g:description>
@@ -3898,6 +3812,27 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Slagelse</g:custom_label_3>
       <g:internal_label>['Slagelse','Kalender - Januar','Nyhed','Endagskurser']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVS-656027</g:id>
+      <g:title><![CDATA[Hatha Yoga]]></g:title>
+      <g:description><![CDATA[Dyrk Hatha Yoga i Slagelse, Næstved, Ringsted, Korsør og Skælskør. Skab balance i krop og sind med blide og styrkende øvelser. For både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-syd-og-vestsjaelland/hatha-yoga?holdnr=656027</g:link>
+      <g:image_link>https://www.fof.dk/media/c3fjtpd1/hatha-yoga-syd-og-vestsjaelland-fof-aftenskolen-01.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>970.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Syd- og Vestsjælland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Ringsted</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Ringsted']</g:internal_label>
     </item>
 <item>
       <g:id>SVS-157827</g:id>
