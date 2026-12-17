@@ -90,8 +90,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Yoga</g:custom_label_3>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710528</g:id>
@@ -222,8 +222,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Fanø','Syning','Kreative kurser','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Fanø','Syning','Kreative kurser','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710533</g:id>
@@ -332,8 +332,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Varde','Yoga','Motion og sundhed']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Varde','Yoga','Motion og sundhed','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710516</g:id>
@@ -662,8 +662,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Sprog</g:custom_label_3>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710511</g:id>
@@ -816,8 +816,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Sprog</g:custom_label_3>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710539</g:id>
@@ -930,28 +930,6 @@
       <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710507</g:id>
-      <g:title><![CDATA[Yoga, yoga nidra og meditation for øvede]]></g:title>
-      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710507</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1640.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Ribe</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710111</g:id>
       <g:title><![CDATA[Saxofon]]></g:title>
       <g:description><![CDATA[Lær saxofon på dit niveau med personlig undervisning. Trygt, fleksibelt og inspirerende for både begyndere og øvede.  Læs mere og tilmeld dig her.]]></g:description>
@@ -972,6 +950,28 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Musik og sang','Blæsere','Ribe']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710507</g:id>
+      <g:title><![CDATA[Yoga, yoga nidra og meditation for øvede]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710507</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1640.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Ribe</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710802</g:id>
@@ -1080,8 +1080,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Yoga','Fanø','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710815</g:id>
@@ -1212,8 +1212,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Esbjerg N']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Esbjerg N']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710310</g:id>
@@ -1278,8 +1278,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Sprog</g:custom_label_3>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710816</g:id>
@@ -1300,8 +1300,8 @@
       <g:custom_label_2>Tysk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Esbjerg','Sprog']</g:internal_label>
+      <g:custom_label_3>Esbjerg</g:custom_label_3>
+      <g:internal_label>['Esbjerg','Sprog']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710100</g:id>
@@ -1344,8 +1344,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Sprog</g:custom_label_3>
+      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710432</g:id>
@@ -1410,8 +1410,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Keramik','Kreative kurser','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710641</g:id>
@@ -1455,7 +1455,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
+      <g:internal_label>['Korte kurser','Få pladser tilbage','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710303</g:id>
@@ -1498,8 +1498,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710809</g:id>
@@ -1700,28 +1700,6 @@
       <g:internal_label>['Esbjerg','Yoga','Motion og sundhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710002</g:id>
-      <g:title><![CDATA[Brian Mørk - Krænk mig!]]></g:title>
-      <g:description><![CDATA[Oplev Brian Mørks foredrag om satire, ytringsfrihed og dialog. Et tankevækkende foredrag med humor og perspektiv. Tilmeld dig hos FOF nu.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/brian-moerk-kraenk-mig?holdnr=2710002</g:link>
-      <g:image_link>https://www.fof.dk/media/ds2ka20k/foredrag-brian-moerk-kraenk-mig-foredrag-samfund-og-historie-fof-aftenskolen-sydvestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>150.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710644</g:id>
       <g:title><![CDATA[Hensyntagende yoga for mænd]]></g:title>
       <g:description><![CDATA[Prøv hensyntagende yoga for mænd med fokus på styrke, smidighed og balance. Ingen erfaring nødvendig. Læs mere og tilmeld dig her.]]></g:description>
@@ -1742,6 +1720,28 @@
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Yoga','Motion og sundhed','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710002</g:id>
+      <g:title><![CDATA[Brian Mørk - Krænk mig!]]></g:title>
+      <g:description><![CDATA[Oplev Brian Mørks foredrag om satire, ytringsfrihed og dialog. Et tankevækkende foredrag med humor og perspektiv. Tilmeld dig hos FOF nu.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/brian-moerk-kraenk-mig?holdnr=2710002</g:link>
+      <g:image_link>https://www.fof.dk/media/ds2ka20k/foredrag-brian-moerk-kraenk-mig-foredrag-samfund-og-historie-fof-aftenskolen-sydvestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>150.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Samfund og historie</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Esbjerg</g:custom_label_3>
+      <g:internal_label>['Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710541</g:id>
@@ -2360,28 +2360,6 @@
       <g:internal_label>['Få pladser tilbage','Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710457</g:id>
-      <g:title><![CDATA[Antiinflammatorisk kost]]></g:title>
-      <g:description><![CDATA[Lær antiinflammatorisk mad, der dæmper symptomer og giver mere energi. Få viden og inspiration til sunde retter. Trygt kursus for alle – tilmeld dig hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/antiinflammatorisk-kost?holdnr=2710457</g:link>
-      <g:image_link>https://www.fof.dk/media/m0kem2e5/mad-antiinflammatorisk-kost-mediyoga-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>320.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Fest- og hverdagsmad</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710648</g:id>
       <g:title><![CDATA[Fra stress til styrke - redskaber til et mere balanceret liv]]></g:title>
       <g:description><![CDATA[Find ro efter stress med blid yoga, meditation og åndedrætsøvelser. Få redskaber til mere balance på et trygt kursus hos FOF. Læs mere her.]]></g:description>
@@ -2402,6 +2380,28 @@
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Varde','Motion og sundhed','Borgens Hjerterum']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710457</g:id>
+      <g:title><![CDATA[Antiinflammatorisk kost]]></g:title>
+      <g:description><![CDATA[Lær antiinflammatorisk mad, der dæmper symptomer og giver mere energi. Få viden og inspiration til sunde retter. Trygt kursus for alle – tilmeld dig hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/antiinflammatorisk-kost?holdnr=2710457</g:link>
+      <g:image_link>https://www.fof.dk/media/m0kem2e5/mad-antiinflammatorisk-kost-mediyoga-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>320.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Fest- og hverdagsmad</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Madlavning og drikkevarer','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710650</g:id>
@@ -2624,28 +2624,6 @@
       <g:internal_label>['Graviditet og barsel','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710433</g:id>
-      <g:title><![CDATA[Pasta making - In English, for adults]]></g:title>
-      <g:description><![CDATA[Learn to make authentic fresh pasta from scratch and bring classic Italian techniques into your own kitchen. Register now]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/pasta-making-in-english?holdnr=2710433</g:link>
-      <g:image_link>https://www.fof.dk/media/vjrjxzid/madlaving-pastamaking-in-english-adult-children-fof-aftenskolen-sydvestjylland-03.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>275.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Verdenskøkkenet</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
-      <g:custom_label_4>Varde</g:custom_label_4>
-      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710649</g:id>
       <g:title><![CDATA[Workshop: Stresshåndtering - brug din vejrtrækning og find ro i en travl hverdag]]></g:title>
       <g:description><![CDATA[Lær stresshåndtering med enkle åndedrætsøvelser, og find ro i hverdagen. Få tryg vejledning af en uddannet underviser hos FOF. Tilmeld dig her.]]></g:description>
@@ -2666,6 +2644,28 @@
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Nyhed','Varde','Borgens Hjerterum']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710433</g:id>
+      <g:title><![CDATA[Pasta making - In English, for adults]]></g:title>
+      <g:description><![CDATA[Learn to make authentic fresh pasta from scratch and bring classic Italian techniques into your own kitchen. Register now]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/pasta-making-in-english?holdnr=2710433</g:link>
+      <g:image_link>https://www.fof.dk/media/vjrjxzid/madlaving-pastamaking-in-english-adult-children-fof-aftenskolen-sydvestjylland-03.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>275.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Verdenskøkkenet</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Verdenskøkkenet</g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','In English','Fanø','Madlavning og drikkevarer','Ribe','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710459</g:id>
@@ -3350,28 +3350,6 @@
       <g:internal_label>['Korte kurser','Nyhed','Esbjerg','Madlavning og drikkevarer','Bagning og søde sager']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710203</g:id>
-      <g:title><![CDATA[Workshop: Stå stærkt i dig selv]]></g:title>
-      <g:description><![CDATA[Lær mental træning i trygge rammer i Esbjerg og Varde. Få konkrete værktøjer til ro, fokus og trivsel på en inspirerende workshop hos FOF. Læs mere.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/workshop-staa-staerkt-i-dig-selv?holdnr=2710203</g:link>
-      <g:image_link>https://www.fof.dk/media/jqodsscs/kurser-motion-og-sundhed-workshop-staa-staerkt-i-dig-selv-personlig-udvikling-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>275.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Livsstil og trivsel</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Livsstil og trivsel</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Varde</g:custom_label_4>
-      <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Varde']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710338</g:id>
       <g:title><![CDATA[Workshop med Monotypi]]></g:title>
       <g:description><![CDATA[Prøv monotypi på en kreativ workshop hos FOF. Lær at lave unikke grafiske tryk uden presse i trygge rammer. Alle kan være med. Tilmeld dig her.]]></g:description>
@@ -3392,6 +3370,28 @@
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Varde','Nyhed','Kreative kurser','Ølgod']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710203</g:id>
+      <g:title><![CDATA[Workshop: Stå stærkt i dig selv]]></g:title>
+      <g:description><![CDATA[Lær mental træning i trygge rammer i Esbjerg og Varde. Få konkrete værktøjer til ro, fokus og trivsel på en inspirerende workshop hos FOF. Læs mere.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/workshop-staa-staerkt-i-dig-selv?holdnr=2710203</g:link>
+      <g:image_link>https://www.fof.dk/media/jqodsscs/kurser-motion-og-sundhed-workshop-staa-staerkt-i-dig-selv-personlig-udvikling-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>275.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Livsstil og trivsel</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Livsstil og trivsel</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Varde</g:custom_label_4>
+      <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710468</g:id>
@@ -3478,8 +3478,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Fanø','Syning','Kreative kurser']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Fanø','Syning','Kreative kurser','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710007</g:id>

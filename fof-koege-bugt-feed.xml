@@ -310,6 +310,8 @@
       <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53008</g:id>
@@ -660,30 +662,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Hvalsø</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Hvalsø']</g:internal_label>
-    </item>
-<item>
-      <g:id>KOE-52581</g:id>
-      <g:title><![CDATA[Seniorfitness]]></g:title>
-      <g:description><![CDATA[Kom med til Seniorfitness i Kirke Sonnerup hver mandag fra 14/9]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/seniorfitness?holdnr=52581</g:link>
-      <g:image_link>https://www.fof.dk/media/ejqjsdqw/yoga-fof-aftenskolen-10.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1099.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Hvalsø</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Partnerskab</g:custom_label_3>
-      <g:internal_label>['Partnerskab','Hvalsø']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Lejre','Hensyntagende','Hvalsø']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53432</g:id>
@@ -706,6 +686,28 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52581</g:id>
+      <g:title><![CDATA[Seniorfitness]]></g:title>
+      <g:description><![CDATA[Kom med til Seniorfitness i Kirke Sonnerup hver mandag fra 14/9]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/seniorfitness?holdnr=52581</g:link>
+      <g:image_link>https://www.fof.dk/media/ejqjsdqw/yoga-fof-aftenskolen-10.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1099.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Hvalsø</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Lejre','Partnerskab','Hvalsø']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52223</g:id>
@@ -1386,6 +1388,8 @@
       <g:custom_label_2>Hundetræning</g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52065</g:id>
@@ -1494,6 +1498,8 @@
       <g:custom_label_2>Hundetræning</g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52348</g:id>
@@ -1650,28 +1656,6 @@
       <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52455</g:id>
-      <g:title><![CDATA[Reformer Pilates for seniorer - Ishøj]]></g:title>
-      <g:description><![CDATA[Dyrk reformer pilates i aftenskolen i lille og hyggeligt pilatesstudio. Reformer Pilates for seniorer er for dig der gerne vil styrke muskulatur, balance og kropsbevidsthed. Kom med på vores hold i Ishøj.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/reformer-pilates?holdnr=52455</g:link>
-      <g:image_link>https://www.fof.dk/media/hftffccg/reformer-pilates-for-seniorer-fof-koege-bugt.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1060.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Ishøj</g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Ishøj','Hensyntagende']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52343</g:id>
       <g:title><![CDATA[Breathwork & Mindfulness]]></g:title>
       <g:description><![CDATA[En skøn ugentlig træning, hvor du kombinerer yoga med breathwork; åndedrætstræning. Træn din vejrtrækning og yoga på en gang hos med breathwork og yoga hod FOF Køge Bugt. ]]></g:description>
@@ -1692,6 +1676,28 @@
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Egedal','Ølstykke']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52455</g:id>
+      <g:title><![CDATA[Reformer Pilates for seniorer - Ishøj]]></g:title>
+      <g:description><![CDATA[Dyrk reformer pilates i aftenskolen i lille og hyggeligt pilatesstudio. Reformer Pilates for seniorer er for dig der gerne vil styrke muskulatur, balance og kropsbevidsthed. Kom med på vores hold i Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/reformer-pilates?holdnr=52455</g:link>
+      <g:image_link>https://www.fof.dk/media/hftffccg/reformer-pilates-for-seniorer-fof-koege-bugt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1060.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Ishøj</g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Ishøj','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52557</g:id>
@@ -2812,7 +2818,8 @@
       <g:custom_label_2>Grafik og trykketeknik</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','1000']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52342</g:id>
@@ -3321,28 +3328,6 @@
       <g:internal_label>['Forår','Greve','1000']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53015</g:id>
-      <g:title><![CDATA[Keramik - eksklusivt drejekursus]]></g:title>
-      <g:description><![CDATA[Keramik Greve: På vores drejekursus bliver du en haj til at dreje keramik på en drejeskive. Vores eksklusive drejekurser foregår i Greve hvor du på helt små hold får vejledning til at komme i gang med at dreje keramik]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/keramik-eksklusivt-drejekursus?holdnr=53015</g:link>
-      <g:image_link>https://www.fof.dk/media/2jknbbwj/5.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2695.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4>Greve</g:custom_label_4>
-      <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Greve','ledige pladser - keramik']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53439</g:id>
       <g:title><![CDATA[Sådan bruger du kunstig intelligens i din hverdag]]></g:title>
       <g:description><![CDATA[ Lær hvad kunstig intelligens er, hvordan ChatGPT fungerer, og hvordan du kan bruge AI i hverdagen, som en praktisk hjælper. Tag kursus i AI for begyndere i Køge, Roskilde og Stenløse hos FOF Køge Bugt. Åbent for alle aldre.]]></g:description>
@@ -3363,6 +3348,28 @@
       <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Endagskurser','Greve','400']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53015</g:id>
+      <g:title><![CDATA[Keramik - eksklusivt drejekursus]]></g:title>
+      <g:description><![CDATA[Keramik Greve: På vores drejekursus bliver du en haj til at dreje keramik på en drejeskive. Vores eksklusive drejekurser foregår i Greve hvor du på helt små hold får vejledning til at komme i gang med at dreje keramik]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/keramik-eksklusivt-drejekursus?holdnr=53015</g:link>
+      <g:image_link>https://www.fof.dk/media/2jknbbwj/5.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2695.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Greve</g:custom_label_4>
+      <g:start_date>2027-04-26T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','ledige pladser - keramik']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53016</g:id>
@@ -3537,7 +3544,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-05-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Køge','400']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53863</g:id>
@@ -3624,7 +3632,8 @@
       <g:custom_label_2>Kunstig intelligens - AI</g:custom_label_2>
       <g:custom_label_4>Rønne</g:custom_label_4>
       <g:start_date>2027-05-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Rønne']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Bornholm','400','Rønne']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52345</g:id>
