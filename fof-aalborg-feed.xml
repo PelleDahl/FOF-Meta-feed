@@ -769,28 +769,6 @@
       <g:internal_label>['Nyhed','FVU Digital','Gratis kurser','Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105052</g:id>
-      <g:title><![CDATA[Keramik - Torsdag 10 uger]]></g:title>
-      <g:description><![CDATA[Fordyb dig i keramik hos FOF Aalborg. Lær modellering, pladeteknik, drejning, glasering og dekoration på et keramikkursus i Aalborg for både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-tid-til-fordybelse?holdnr=27105052</g:link>
-      <g:image_link>https://www.fof.dk/media/h31hakkg/anne-keramik-1.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2985.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
-      <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27160510</g:id>
       <g:title><![CDATA[iPhone/iPad begynder (trin 2)]]></g:title>
       <g:description><![CDATA[Bliv endnu bedre til at bruge din iPhone eller iPad på et gratis fortsætterkursus hos FOF Aalborg. Få større digital tryghed og bliv mere selvhjulpen.]]></g:description>
@@ -811,6 +789,28 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>FVU Digital</g:custom_label_3>
       <g:internal_label>['FVU Digital','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105052</g:id>
+      <g:title><![CDATA[Keramik - Torsdag 10 uger]]></g:title>
+      <g:description><![CDATA[Fordyb dig i keramik hos FOF Aalborg. Lær modellering, pladeteknik, drejning, glasering og dekoration på et keramikkursus i Aalborg for både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-tid-til-fordybelse?holdnr=27105052</g:link>
+      <g:image_link>https://www.fof.dk/media/h31hakkg/anne-keramik-1.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2985.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
+      <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-26270210</g:id>
@@ -1416,6 +1416,27 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27135005</g:id>
+      <g:title><![CDATA[Engelsk A1]]></g:title>
+      <g:description><![CDATA[Styrk dit engelske på A1-niveau med simple dialoger, ordforråd og tryghed i hverdagens samtaler. For begyndere videre. Tilmeld dig og lær engelsk i Aalborg.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/engelsk-a1?holdnr=27135005</g:link>
+      <g:image_link>https://www.fof.dk/media/dl1etwp5/england-3italiensk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Engelsk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105961</g:id>
       <g:title><![CDATA[Malerkursus – maleri med olie og akryl]]></g:title>
       <g:description><![CDATA[Lær at male med olie- eller akrylmaling hos FOF Aalborg. Få individuel vejledning, udvikl dine maleteknikker og find glæden ved at male. Alle niveauer.]]></g:description>
@@ -1436,27 +1457,6 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
       <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27135005</g:id>
-      <g:title><![CDATA[Engelsk A1]]></g:title>
-      <g:description><![CDATA[Styrk dit engelske på A1-niveau med simple dialoger, ordforråd og tryghed i hverdagens samtaler. For begyndere videre. Tilmeld dig og lær engelsk i Aalborg.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/engelsk-a1?holdnr=27135005</g:link>
-      <g:image_link>https://www.fof.dk/media/dl1etwp5/england-3italiensk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1205.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Engelsk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27130010</g:id>
@@ -1885,27 +1885,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27130256</g:id>
-      <g:title><![CDATA[Guitar for let øvede]]></g:title>
-      <g:description><![CDATA[Bliv bedre til guitar hos FOF Aalborg. Guitarundervisning for let øvede med fokus på nye akkorder, rytmer, fingerspil og sammenspil. Perfekt til dig, der vil udvikle dit guitarspil.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/guitar-for-let-oevede?holdnr=27130256</g:link>
-      <g:image_link>https://www.fof.dk/media/ukdligle/guitar_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1705.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27135006</g:id>
       <g:title><![CDATA[Engelsk A1]]></g:title>
       <g:description><![CDATA[Styrk dit engelske på A1-niveau med simple dialoger, ordforråd og tryghed i hverdagens samtaler. For begyndere videre. Tilmeld dig og lær engelsk i Aalborg.]]></g:description>
@@ -1943,6 +1922,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27130256</g:id>
+      <g:title><![CDATA[Guitar for let øvede]]></g:title>
+      <g:description><![CDATA[Bliv bedre til guitar hos FOF Aalborg. Guitarundervisning for let øvede med fokus på nye akkorder, rytmer, fingerspil og sammenspil. Perfekt til dig, der vil udvikle dit guitarspil.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/guitar-for-let-oevede?holdnr=27130256</g:link>
+      <g:image_link>https://www.fof.dk/media/ukdligle/guitar_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1705.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
