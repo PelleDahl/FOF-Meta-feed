@@ -863,27 +863,6 @@
       <g:internal_label>['Workshops','Kulturpas','Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274600</g:id>
-      <g:title><![CDATA[Klaverundervisning]]></g:title>
-      <g:description><![CDATA[Vil du lære at spille klaver? Få individuel klaverundervisning i Vejle for både begyndere og øvede. Lær noder, teknik og musikalsk udtryk i dit eget tempo.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/klaverundervisning-jonas?holdnr=274600</g:link>
-      <g:image_link>https://www.fof.dk/media/t3jeersj/harmonika.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1830.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Vejle Øst</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle Øst']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270551</g:id>
       <g:title><![CDATA[Bevægelse i vand - Hensyn]]></g:title>
       <g:description><![CDATA[Varmtvandstræning i Forum Horsens hos FOF. Vi udnytter vandets egenskaber til at lave nogle gode bevægelser, der styrker både led og muskler. Vi arbejder med bevægelses- og styrketræning i vand, da vandet reducerer kroppens vægt, er denne motionsform især velegnet for deltagere med ledsmerter, slidgigt, dårlig ryg o.l. ]]></g:description>
@@ -903,6 +882,27 @@
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274600</g:id>
+      <g:title><![CDATA[Klaverundervisning]]></g:title>
+      <g:description><![CDATA[Vil du lære at spille klaver? Få individuel klaverundervisning i Vejle for både begyndere og øvede. Lær noder, teknik og musikalsk udtryk i dit eget tempo.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/klaverundervisning-jonas?holdnr=274600</g:link>
+      <g:image_link>https://www.fof.dk/media/t3jeersj/harmonika.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1830.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Vejle Øst</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle Øst']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274256</g:id>
@@ -1394,28 +1394,6 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270044</g:id>
-      <g:title><![CDATA[Dans dig glad]]></g:title>
-      <g:description><![CDATA[Dans dig glad i Horsens hos FOF. Sjov dansetræning til samba og rumba, hvor du får motion, energi og smil på læben i et hyggeligt dansefællesskab.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/dans-dig-glad?holdnr=270044</g:link>
-      <g:image_link>https://www.fof.dk/media/he0disbh/dans-dig-glad-3-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>565.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kulturpas</g:custom_label_3>
-      <g:internal_label>['Kulturpas','Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270510</g:id>
       <g:title><![CDATA[Stole Yoga  - hensyn]]></g:title>
       <g:description><![CDATA[Stole yoga i Horsens og Vejle. Skånsom og siddende yoga, der styrker balance, smidighed og ro i kroppen. Ideel ved smerter eller nedsat mobilitet.]]></g:description>
@@ -1436,6 +1414,28 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sommer</g:custom_label_3>
       <g:internal_label>['Sommer','Nyhed','Horsens']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270044</g:id>
+      <g:title><![CDATA[Dans dig glad]]></g:title>
+      <g:description><![CDATA[Dans dig glad i Horsens hos FOF. Sjov dansetræning til samba og rumba, hvor du får motion, energi og smil på læben i et hyggeligt dansefællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/dans-dig-glad?holdnr=270044</g:link>
+      <g:image_link>https://www.fof.dk/media/he0disbh/dans-dig-glad-3-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>565.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kulturpas</g:custom_label_3>
+      <g:internal_label>['Kulturpas','Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270028</g:id>
@@ -1653,27 +1653,6 @@
       <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-274531</g:id>
-      <g:title><![CDATA[Blid Yoga - Hensyn]]></g:title>
-      <g:description><![CDATA[Gå til blid yoga i Vejle, Skanderborg og Hedensted. Skånsom og rolig yoga med fokus på afspænding, balance, smidighed og mental ro. Yoga for begyndere, letøvede og hensyn.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/blid-yoga?holdnr=274531</g:link>
-      <g:image_link>https://www.fof.dk/media/ewkl4hli/blid-yoga.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>770.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-270024</g:id>
       <g:title><![CDATA[Restorativ Yoga - Ro og balance]]></g:title>
       <g:description><![CDATA[Restorativ yoga i Horsens med fokus på ro, afspænding og restitution. Perfekt mod stress, uro og søvnproblemer. Små hold og tryg undervisning.]]></g:description>
@@ -1696,11 +1675,32 @@
       <g:internal_label>['Gaveidéer','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270341</g:id>
-      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
-      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=270341</g:link>
-      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
+      <g:id>SOJ-274531</g:id>
+      <g:title><![CDATA[Blid Yoga - Hensyn]]></g:title>
+      <g:description><![CDATA[Gå til blid yoga i Vejle, Skanderborg og Hedensted. Skånsom og rolig yoga med fokus på afspænding, balance, smidighed og mental ro. Yoga for begyndere, letøvede og hensyn.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/blid-yoga?holdnr=274531</g:link>
+      <g:image_link>https://www.fof.dk/media/ewkl4hli/blid-yoga.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>770.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270342</g:id>
+      <g:title><![CDATA[Italiensk Let øvet A2 ]]></g:title>
+      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=270342</g:link>
+      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1300.00 DKK</g:price>
@@ -1739,11 +1739,11 @@
       <g:internal_label>['Nyhed','Horsens']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270342</g:id>
-      <g:title><![CDATA[Italiensk Let øvet A2 ]]></g:title>
-      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=270342</g:link>
-      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
+      <g:id>SOJ-270341</g:id>
+      <g:title><![CDATA[Italiensk Øvet B1]]></g:title>
+      <g:description><![CDATA[Lær italiensk på B1 niveau i Vejle hos FOF Sydøstjylland. Italiensk for øvede med fokus på samtale, kultur, ordforråd og mere flydende kommunikation.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-b1-oevet?holdnr=270341</g:link>
+      <g:image_link>https://www.fof.dk/media/vl0d4oxv/italiensk-b1.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1300.00 DKK</g:price>
@@ -2214,6 +2214,48 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
+      <g:id>SOJ-274335</g:id>
+      <g:title><![CDATA[Italiensk Øvet til rutineret B2]]></g:title>
+      <g:description><![CDATA[For dig, der allerede behersker italiensk på et højt niveau og ønsker at styrke din kommunikation, udvide dit ordforråd og fordybe dig i italiensk kultur og samfund.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-oevet-til-rutineret-b2?holdnr=274335</g:link>
+      <g:image_link>https://www.fof.dk/media/5vofvlsd/italiensk-venedig-sprog-fof-sydoestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-274331</g:id>
+      <g:title><![CDATA[Italiensk Let øvet A2]]></g:title>
+      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=274331</g:link>
+      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Vejle</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Vejle']</g:internal_label>
+    </item>
+<item>
       <g:id>SOJ-270040</g:id>
       <g:title><![CDATA[Medi Yoga]]></g:title>
       <g:description><![CDATA[Prøv MediYoga i Horsens hos FOF. Få ro, bedre søvn og mindre stress med meditativ yoga og åndedrætsøvelser. For begyndere og øvede.]]></g:description>
@@ -2255,48 +2297,6 @@
       <g:custom_label_4>Horsens</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-274335</g:id>
-      <g:title><![CDATA[Italiensk Øvet til rutineret B2]]></g:title>
-      <g:description><![CDATA[For dig, der allerede behersker italiensk på et højt niveau og ønsker at styrke din kommunikation, udvide dit ordforråd og fordybe dig i italiensk kultur og samfund.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-oevet-til-rutineret-b2?holdnr=274335</g:link>
-      <g:image_link>https://www.fof.dk/media/5vofvlsd/italiensk-venedig-sprog-fof-sydoestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
-    </item>
-<item>
-      <g:id>SOJ-274331</g:id>
-      <g:title><![CDATA[Italiensk Let øvet A2]]></g:title>
-      <g:description><![CDATA[Udvid dit italienske på A2-niveau. Få bedre samtaleflow, større ordforråd og tydelig progression i trygge rammer. Tilmeld dig et A2-hold hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/italiensk-letoevet-a2?holdnr=274331</g:link>
-      <g:image_link>https://www.fof.dk/media/xuwpjf4t/italiensk-sprog-fof-sydoestjylland-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Vejle</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-274663</g:id>
@@ -3056,27 +3056,6 @@
       <g:internal_label>['Vejle']</g:internal_label>
     </item>
 <item>
-      <g:id>SOJ-270314</g:id>
-      <g:title><![CDATA[Fransk Let øvet A2]]></g:title>
-      <g:description><![CDATA[Lær fransk på A2-niveau i Skanderborg. FOF tilbyder franskundervisning for voksne med fokus på samtale, ordforråd, udtale og praktisk sprogbrug i hverdagen og på rejser.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/fransk-a2?holdnr=270314</g:link>
-      <g:image_link>https://www.fof.dk/media/uzkiq5km/fransk-a1plus-fof-sydoestjylland-5.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1210.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydøstjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Horsens</g:custom_label_4>
-      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Horsens']</g:internal_label>
-    </item>
-<item>
       <g:id>SOJ-274525</g:id>
       <g:title><![CDATA[Smertefri bevægelse - Hensyn.]]></g:title>
       <g:description><![CDATA[Skånsom træning i Vejle for dig med kroniske eller langvarige smerter. Få bedre bevægelighed, balance og større tryghed ved bevægelse.]]></g:description>
@@ -3096,6 +3075,27 @@
       <g:custom_label_4>Vejle</g:custom_label_4>
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:internal_label>['Vejle']</g:internal_label>
+    </item>
+<item>
+      <g:id>SOJ-270314</g:id>
+      <g:title><![CDATA[Fransk Let øvet A2]]></g:title>
+      <g:description><![CDATA[Lær fransk på A2-niveau i Skanderborg. FOF tilbyder franskundervisning for voksne med fokus på samtale, ordforråd, udtale og praktisk sprogbrug i hverdagen og på rejser.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydoestjylland/fransk-a2?holdnr=270314</g:link>
+      <g:image_link>https://www.fof.dk/media/uzkiq5km/fransk-a1plus-fof-sydoestjylland-5.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1210.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydøstjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Horsens</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Horsens']</g:internal_label>
     </item>
 <item>
       <g:id>SOJ-270316</g:id>
