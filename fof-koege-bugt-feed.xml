@@ -2007,28 +2007,6 @@
       <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53001</g:id>
-      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
-      <g:description><![CDATA[Bliver hurtigt udsolgt: Vil du have en kyndig indkøring i keramik på et hyggeligt hold, med plads til hyggesnak og vejledning? Vi har keramik i Køge, Ishøj, Greve, Solrød, Bjæverskov.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/keramik?holdnr=53001</g:link>
-      <g:image_link>https://www.fof.dk/media/jpfbdl4s/keramik-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2273.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52100</g:id>
       <g:title><![CDATA[Italiensk niveau 1 (A1)]]></g:title>
       <g:description><![CDATA[Lær italiensk Greve og Køge med FOF Køge Bugt. Få glæden af et nyt sprog fra en erfaren underviser. Vi er din aftenskole i Køge og Greve og vores dygtige underviser kan lære dig at tale italiensk.]]></g:description>
@@ -2049,6 +2027,28 @@
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Greve','1000']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53001</g:id>
+      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
+      <g:description><![CDATA[Bliver hurtigt udsolgt: Vil du have en kyndig indkøring i keramik på et hyggeligt hold, med plads til hyggesnak og vejledning? Vi har keramik i Køge, Ishøj, Greve, Solrød, Bjæverskov.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/keramik?holdnr=53001</g:link>
+      <g:image_link>https://www.fof.dk/media/jpfbdl4s/keramik-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2273.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53000</g:id>
@@ -3575,7 +3575,7 @@
       <g:image_link>https://www.fof.dk/media/finlrtzy/pilates-fof-aftenskolen-koege-bugt.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>751.00 DKK</g:price>
+      <g:price>938.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Køge Bugt</g:brand>
       <g:google_product_category>Education</g:google_product_category>
@@ -4441,8 +4441,9 @@
       <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
       <g:custom_label_1>Rundvisninger</g:custom_label_1>
       <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
+      <g:custom_label_4>København</g:custom_label_4>
       <g:start_date>2027-04-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['København V']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53413</g:id>
