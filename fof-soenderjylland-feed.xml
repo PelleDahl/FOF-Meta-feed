@@ -2293,28 +2293,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-3270737</g:id>
-      <g:title><![CDATA[Guitarspil]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar i hyggelige rammer. Akkorder, fingerspil, sange og spilleglæde – uanset erfaring. Se mere og tilmeld dig på hjemmesiden.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/guitarundervisning?holdnr=3270737</g:link>
-      <g:image_link>https://www.fof.dk/media/vmwhhtkj/guitar.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1125.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Vojens</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev','Vojens']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271666</g:id>
       <g:title><![CDATA[Kinesisk for nybegyndere A0-A1]]></g:title>
       <g:description><![CDATA[ Lær kinesisk hos FOF Sønderjylland. Kurser i Sønderborg for begyndere og øvede. Tryg undervisning i sprog og kultur. Tilmeld dig i dag.]]></g:description>
@@ -2335,6 +2313,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
       <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-3270737</g:id>
+      <g:title><![CDATA[Guitarspil]]></g:title>
+      <g:description><![CDATA[Lær at spille guitar i hyggelige rammer. Akkorder, fingerspil, sange og spilleglæde – uanset erfaring. Se mere og tilmeld dig på hjemmesiden.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/guitarundervisning?holdnr=3270737</g:link>
+      <g:image_link>https://www.fof.dk/media/vmwhhtkj/guitar.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1125.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Vojens</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Vojens']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3270738</g:id>
@@ -2535,11 +2535,11 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-2271419</g:id>
-      <g:title><![CDATA[Pilates fleksibilitet]]></g:title>
-      <g:description><![CDATA[Vil du arbejde med kroppens bevægelighed, styrke og smidighed på en grundig og systematisk måde? På dette pilateshold i Aabenraa kombinerer vi opvarmning, dynamiske stræk og mobilitetsøvelser, så hele kroppen bliver arbejdet igennem fra ankler til håndled. Vi tager udgangspunkt i kroppens behov og arbejder i et tempo, hvor der er plads til at udvikle sig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-fleksibilitet?holdnr=2271419</g:link>
-      <g:image_link>https://www.fof.dk/media/xmueok5g/pilates-oevede-soenderborg-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:id>SDJ-2271418</g:id>
+      <g:title><![CDATA[Pilates for alle]]></g:title>
+      <g:description><![CDATA[Med klassisk Matwork Pilates i Aabenraa og Padborg får du træning, der styrker kroppen indefra. Du arbejder med muskler, led og kropsholdning gennem præcise bevægelser, der forbedrer din styrke, smidighed og balance.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-aabenraa-padborg?holdnr=2271418</g:link>
+      <g:image_link>https://www.fof.dk/media/fzjlq5t1/pilates-aabenraa-padborg-fof-soenderjylland.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>795.00 DKK</g:price>
@@ -2557,11 +2557,11 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-2271418</g:id>
-      <g:title><![CDATA[Pilates for alle]]></g:title>
-      <g:description><![CDATA[Med klassisk Matwork Pilates i Aabenraa og Padborg får du træning, der styrker kroppen indefra. Du arbejder med muskler, led og kropsholdning gennem præcise bevægelser, der forbedrer din styrke, smidighed og balance.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-aabenraa-padborg?holdnr=2271418</g:link>
-      <g:image_link>https://www.fof.dk/media/fzjlq5t1/pilates-aabenraa-padborg-fof-soenderjylland.png?width=1200</g:image_link>
+      <g:id>SDJ-2271419</g:id>
+      <g:title><![CDATA[Pilates fleksibilitet]]></g:title>
+      <g:description><![CDATA[Vil du arbejde med kroppens bevægelighed, styrke og smidighed på en grundig og systematisk måde? På dette pilateshold i Aabenraa kombinerer vi opvarmning, dynamiske stræk og mobilitetsøvelser, så hele kroppen bliver arbejdet igennem fra ankler til håndled. Vi tager udgangspunkt i kroppens behov og arbejder i et tempo, hvor der er plads til at udvikle sig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/pilates-fleksibilitet?holdnr=2271419</g:link>
+      <g:image_link>https://www.fof.dk/media/xmueok5g/pilates-oevede-soenderborg-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>795.00 DKK</g:price>
@@ -2817,8 +2817,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nygadehuset</g:custom_label_3>
-      <g:internal_label>['Nygadehuset','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Aabenraa</g:custom_label_3>
+      <g:internal_label>['Aabenraa','Nygadehuset']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271650</g:id>
@@ -2887,28 +2887,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Nyhed','Julegave','Sønderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271565</g:id>
-      <g:title><![CDATA[Tegne- og akrylmalekursus - let øvede og øvede]]></g:title>
-      <g:description><![CDATA[Lær at tegne og male, udforsk stilleben, landskaber og egne projekter med individuel vejledning og inspiration i et kreativt fællesskab. Se mere og tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tegne-og-akrylmalekursus?holdnr=1271565</g:link>
-      <g:image_link>https://www.fof.dk/media/niibifyp/6.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1525.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-3271849</g:id>
       <g:title><![CDATA[Mensendieck]]></g:title>
       <g:description><![CDATA[Lær Mensendieck på små hold med fokus på holdning, styrke, smidighed og kropsbevidsthed. Start din træning i dag. Se mere og tilmeld dig i dag. ]]></g:description>
@@ -2929,6 +2907,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
       <g:internal_label>['Haderslev','Motion','Hensyntagende','Gram']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271565</g:id>
+      <g:title><![CDATA[Tegne- og akrylmalekursus - let øvede og øvede]]></g:title>
+      <g:description><![CDATA[Lær at tegne og male, udforsk stilleben, landskaber og egne projekter med individuel vejledning og inspiration i et kreativt fællesskab. Se mere og tilmeld dig her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tegne-og-akrylmalekursus?holdnr=1271565</g:link>
+      <g:image_link>https://www.fof.dk/media/niibifyp/6.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1525.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sønderborg</g:custom_label_3>
+      <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271597</g:id>
@@ -3631,8 +3631,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nygadehuset</g:custom_label_3>
-      <g:internal_label>['Nygadehuset','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Aabenraa</g:custom_label_3>
+      <g:internal_label>['Aabenraa','Nygadehuset']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271003</g:id>
@@ -4058,8 +4058,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-03-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Nygadehuset','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Aabenraa</g:custom_label_3>
+      <g:internal_label>['Aabenraa','Nyhed','Nygadehuset']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271340</g:id>
@@ -5464,8 +5464,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-09-15T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nygadehuset</g:custom_label_3>
-      <g:internal_label>['Nygadehuset','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Aabenraa</g:custom_label_3>
+      <g:internal_label>['Aabenraa','Nygadehuset']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271083</g:id>
@@ -5486,8 +5486,8 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-10-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nygadehuset</g:custom_label_3>
-      <g:internal_label>['Nygadehuset','Aabenraa']</g:internal_label>
+      <g:custom_label_3>Aabenraa</g:custom_label_3>
+      <g:internal_label>['Aabenraa','Nygadehuset']</g:internal_label>
     </item>
 </channel>
 </rss>

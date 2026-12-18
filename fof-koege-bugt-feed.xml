@@ -266,7 +266,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Roskilde']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-5220</g:id>
@@ -287,7 +288,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Roskilde']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52217</g:id>
@@ -308,8 +310,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Svaneke</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Svaneke']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Bornholm','Hensyntagende','Svaneke']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53434</g:id>
@@ -374,8 +376,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53686</g:id>
@@ -418,8 +420,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53008</g:id>
@@ -638,7 +640,8 @@
       <g:custom_label_2>Håndarbejde</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-50996</g:id>
@@ -769,8 +772,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Kirke Såby</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Partnerskab','Kirke Såby']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Lejre','700','Hensyntagende','Partnerskab','Kirke Såby']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52333</g:id>
@@ -791,8 +794,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-50998</g:id>
@@ -923,7 +926,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Ishøj</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Ishøj']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Ishøj']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52897</g:id>
@@ -966,8 +970,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Smørum</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Smørum']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Weekend','Smørum']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52224</g:id>
@@ -1076,8 +1080,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Roskilde']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52062</g:id>
@@ -1120,7 +1124,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Ishøj</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Ishøj']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Ishøj']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53212</g:id>
@@ -1145,28 +1150,6 @@
       <g:internal_label>['Endagskurser','Køge','Forår','400']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52801</g:id>
-      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
-      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
-      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1182.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Køge</g:custom_label_3>
-      <g:internal_label>['Køge','Forår']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53026</g:id>
       <g:title><![CDATA[Knivkursus]]></g:title>
       <g:description><![CDATA[Hvis du elsker godt håndværk - eller kender en der gør - er et weekendkursus i knivmageri et godt valg. Tilmeld dig og bliv helt skarp i Køge]]></g:description>
@@ -1187,6 +1170,28 @@
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52801</g:id>
+      <g:title><![CDATA[Pelskursus - sy i pels]]></g:title>
+      <g:description><![CDATA[Deltag i kursus i sy i pels hos FOF Køge Bugt. Lær pels- og skindsyning: skæring, sømme og montage. For dig med interesse i kvalitetsmaterialer og kreativ syning. Flere hold på programmet, find den dato der passer dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/sy-i-pels?holdnr=52801</g:link>
+      <g:image_link>https://www.fof.dk/media/3wgnvrye/sy-i-pels-koege-fof-aftenskolen-1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1182.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Køge</g:custom_label_3>
+      <g:internal_label>['Køge','Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53213</g:id>
@@ -1251,8 +1256,8 @@
       <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53656</g:id>
@@ -1273,7 +1278,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Ølstykke</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Ølstykke']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Ølstykke']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53217</g:id>
@@ -1316,7 +1322,8 @@
       <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52061</g:id>
@@ -1359,8 +1366,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Solrød Strand</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Solrød Strand']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Solrød','ledige pladser - keramik','Weekend','Solrød Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53685</g:id>
@@ -1425,7 +1432,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53675</g:id>
@@ -1468,8 +1476,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Solrød Strand</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Solrød Strand']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Solrød','1000','Hensyntagende','Solrød Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53206</g:id>
@@ -1578,8 +1586,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','ledige pladser - keramik','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53888</g:id>
@@ -1644,7 +1652,8 @@
       <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52215</g:id>
@@ -1665,8 +1674,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53201</g:id>
@@ -1731,8 +1740,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52100</g:id>
@@ -1841,7 +1850,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52064</g:id>
@@ -1885,7 +1895,7 @@
       <g:custom_label_4>Tureby</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Tureby']</g:internal_label>
+      <g:internal_label>['Forår','Køge','Tureby']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52065</g:id>
@@ -1995,7 +2005,7 @@
       <g:custom_label_4>Tureby</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Tureby']</g:internal_label>
+      <g:internal_label>['Forår','Køge','Tureby']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52348</g:id>
@@ -2192,8 +2202,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52343</g:id>
@@ -2236,8 +2246,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','900','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52204</g:id>
@@ -2258,7 +2268,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Roskilde</g:custom_label_4>
       <g:start_date>2027-02-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Roskilde']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52216</g:id>
@@ -2279,8 +2290,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52557</g:id>
@@ -2323,8 +2334,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','1000','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52230</g:id>
@@ -2345,8 +2356,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','700','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52554</g:id>
@@ -2367,7 +2378,8 @@
       <g:custom_label_2>Dans</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','1000']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53427</g:id>
@@ -2392,27 +2404,6 @@
       <g:internal_label>['Forår','Greve','900']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52211</g:id>
-      <g:title><![CDATA[Hatha yoga - Hårlev]]></g:title>
-      <g:description><![CDATA[Dygtige undervisere, trygge hold i dejlige lokaler. Dyrk hatha yoga med FOF Køge Bugt i ni kommuner på Sjælland. Vi har mange hold i 2026 og endnu flere på vej, ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hatha-yoga?holdnr=52211</g:link>
-      <g:image_link>https://www.fof.dk/media/wxzkblvf/yoga-fof-aftenskolen-19.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>952.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Hårlev</g:custom_label_4>
-      <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Hårlev']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52212</g:id>
       <g:title><![CDATA[Yin yoga - Hårlev]]></g:title>
       <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
@@ -2431,8 +2422,30 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Hårlev</g:custom_label_4>
       <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Hårlev']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Stevns','1000','Weekend','Hårlev']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52211</g:id>
+      <g:title><![CDATA[Hatha yoga - Hårlev]]></g:title>
+      <g:description><![CDATA[Dygtige undervisere, trygge hold i dejlige lokaler. Dyrk hatha yoga med FOF Køge Bugt i ni kommuner på Sjælland. Vi har mange hold i 2026 og endnu flere på vej, ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hatha-yoga?holdnr=52211</g:link>
+      <g:image_link>https://www.fof.dk/media/wxzkblvf/yoga-fof-aftenskolen-19.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>952.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Hårlev</g:custom_label_4>
+      <g:start_date>2027-02-09T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Stevns','1000','Hårlev']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52222</g:id>
@@ -2475,7 +2488,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-02-10T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52227</g:id>
@@ -2496,7 +2510,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-02-10T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52229</g:id>
@@ -2517,7 +2532,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-02-10T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53672</g:id>
@@ -2626,8 +2642,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52200</g:id>
@@ -2736,6 +2752,8 @@
       <g:custom_label_2>Smykkekurser</g:custom_label_2>
       <g:custom_label_4></g:custom_label_4>
       <g:start_date>2027-02-15T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53858</g:id>
@@ -2800,8 +2818,8 @@
       <g:custom_label_2>Dans</g:custom_label_2>
       <g:custom_label_4>Solrød Strand</g:custom_label_4>
       <g:start_date>2027-02-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Partnerskab</g:custom_label_3>
-      <g:internal_label>['Partnerskab','Solrød Strand']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Solrød','800','Partnerskab','Solrød Strand']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53859</g:id>
@@ -2844,8 +2862,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-02-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53405</g:id>
@@ -2954,8 +2972,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Greve</g:custom_label_4>
       <g:start_date>2027-03-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Greve']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Greve','900','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53021</g:id>
@@ -2976,8 +2994,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Ishøj</g:custom_label_4>
       <g:start_date>2027-03-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Ishøj']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Ishøj','ledige pladser - keramik','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53014</g:id>
@@ -3284,8 +3302,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Stenløse</g:custom_label_4>
       <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Weekend</g:custom_label_3>
-      <g:internal_label>['Weekend','Stenløse']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53857</g:id>
@@ -3834,7 +3852,8 @@
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Smørum</g:custom_label_4>
       <g:start_date>2027-04-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Smørum']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','800','Smørum']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53884</g:id>
@@ -4009,7 +4028,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Endagskurser','Køge','200 kr']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53431</g:id>
@@ -4118,7 +4138,8 @@
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Køge']</g:internal_label>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge','800']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52879</g:id>
