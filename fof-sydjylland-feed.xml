@@ -69,7 +69,7 @@
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Krea','Keramik']</g:internal_label>
+      <g:internal_label>['Kolding','Få pladser tilbage','Krea','Keramik']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2718452</g:id>
@@ -292,28 +292,6 @@
       <g:internal_label>['Kolding','Motion og sundhed','Yoga']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2718576</g:id>
-      <g:title><![CDATA[GOK bevægelse for gigtramte i varmt vand]]></g:title>
-      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718576</g:link>
-      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1085.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Rødding</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Vejen</g:custom_label_3>
-      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2713980</g:id>
       <g:title><![CDATA[Kolding Pipe Band]]></g:title>
       <g:description><![CDATA[Et sækkepibeband for dig der har den basale teknik på plads. Se mere og bliv en del af det musikalske fællesskab.]]></g:description>
@@ -334,6 +312,28 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Orkester og samspil']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2718576</g:id>
+      <g:title><![CDATA[GOK bevægelse for gigtramte i varmt vand]]></g:title>
+      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718576</g:link>
+      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1085.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Rødding</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Vejen</g:custom_label_3>
+      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715204</g:id>
@@ -490,28 +490,6 @@
       <g:internal_label>['Foredrag','Vejen','Hold til under 200 kr','Rødding']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2718575</g:id>
-      <g:title><![CDATA[GOK bevægelse for gigtramte i varmt vand]]></g:title>
-      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718575</g:link>
-      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1085.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Rødding</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Vejen</g:custom_label_3>
-      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2718444</g:id>
       <g:title><![CDATA[Bevægelse i varmt vand]]></g:title>
       <g:description><![CDATA[Vandet er med til at holde dig oppe, samtidig med, at det giver lidt modstand i øvelserne. Der vil blive taget hensyn til den enkelte. Se mere og tilmeld dig.]]></g:description>
@@ -532,6 +510,28 @@
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Motion og sundhed','Træning i vand','Hensyntagende','Vamdrup']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2718575</g:id>
+      <g:title><![CDATA[GOK bevægelse for gigtramte i varmt vand]]></g:title>
+      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718575</g:link>
+      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1085.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Rødding</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Vejen</g:custom_label_3>
+      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2715511</g:id>
@@ -864,28 +864,6 @@
       <g:internal_label>['Kolding','Få pladser tilbage','Mensendieck','Motion og sundhed','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2718580</g:id>
-      <g:title><![CDATA[GOK bevægelse for gigt ramte i varmt vand]]></g:title>
-      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718580</g:link>
-      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1035.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Rødding</g:custom_label_4>
-      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Vejen</g:custom_label_3>
-      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2715508</g:id>
       <g:title><![CDATA[Mensendieck]]></g:title>
       <g:description><![CDATA[God bevægelse og optimal holdning starter her. Få en velfungerende krop med en god holdning. Se mere og tilmeld dig.]]></g:description>
@@ -906,6 +884,28 @@
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Mensendieck','Motion og sundhed','Bevægelse og afspænding']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2718580</g:id>
+      <g:title><![CDATA[GOK bevægelse for gigt ramte i varmt vand]]></g:title>
+      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718580</g:link>
+      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1035.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Rødding</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Vejen</g:custom_label_3>
+      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2718579</g:id>
@@ -993,7 +993,7 @@
       <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Krea','Keramik','OK-Skolen','Keramik - Drejning']</g:internal_label>
+      <g:internal_label>['Kolding','Få pladser tilbage','Krea','Keramik','OK-Skolen','Keramik - Drejning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2716082</g:id>
@@ -1326,28 +1326,6 @@
       <g:internal_label>['Kolding','Graviditet og barsel']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2718578</g:id>
-      <g:title><![CDATA[GOK bevægelse for gigt ramte i varmt vand]]></g:title>
-      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718578</g:link>
-      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1085.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Rødding</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Vejen</g:custom_label_3>
-      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2713952</g:id>
       <g:title><![CDATA[Bække sangkor]]></g:title>
       <g:description><![CDATA[Syng med i et voksenkor med højt humør og et godt fællesskab. Vi synger primært danske og nordiske sange. Se mere og tilmeld dig.]]></g:description>
@@ -1368,6 +1346,28 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Vejen</g:custom_label_3>
       <g:internal_label>['Vejen','Kor og fællessang','Bække']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2718578</g:id>
+      <g:title><![CDATA[GOK bevægelse for gigt ramte i varmt vand]]></g:title>
+      <g:description><![CDATA[For dig som har behov for skånsom træning, og derfor ikke kan deltage på almindeligt hold i bassin. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/gok-saerligt-tilrettelagt?holdnr=2718578</g:link>
+      <g:image_link>https://www.fof.dk/media/vnnjc5yq/vandhold-8.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1085.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Rødding</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Vejen</g:custom_label_3>
+      <g:internal_label>['Vejen','Hensyntagende','Træning i vand','Motion og sundhed','For gigtramte','Rødding']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2717505</g:id>
@@ -2778,28 +2778,6 @@
       <g:internal_label>['Kolding','Dans','Motion og sundhed','For demensramte og pårørende','Hensyntagende','Vamdrup']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2716220</g:id>
-      <g:title><![CDATA[Mal hele eftermiddagen med Adam Gabriel]]></g:title>
-      <g:description><![CDATA[Udvikl dit kunstneriske udtryk med Adam Gabriel. Lær maleteknikker, få personlig vejledning og udforsk kreativiteten i trygge rammer. Tilmeld dig i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mal-med-adam-gabriel?holdnr=2716220</g:link>
-      <g:image_link>https://www.fof.dk/media/zatp252o/maleri-2023.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2595.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Kolding</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Maleri','Krea']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2716091</g:id>
       <g:title><![CDATA[Hækling for alle - slip kreativiteten fri]]></g:title>
       <g:description><![CDATA[Lær at hækle eller byg videre på det du allerede kan. Du kan måske lære at freestyle. Anja står klar med råd og vejledning. Se mere og tilmeld dig.]]></g:description>
@@ -2820,6 +2798,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Krea','Håndarbejde']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2716220</g:id>
+      <g:title><![CDATA[Mal hele eftermiddagen med Adam Gabriel]]></g:title>
+      <g:description><![CDATA[Udvikl dit kunstneriske udtryk med Adam Gabriel. Lær maleteknikker, få personlig vejledning og udforsk kreativiteten i trygge rammer. Tilmeld dig i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/mal-med-adam-gabriel?holdnr=2716220</g:link>
+      <g:image_link>https://www.fof.dk/media/zatp252o/maleri-2023.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2595.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Kolding</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Maleri','Krea']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2712400</g:id>
@@ -2888,28 +2888,6 @@
       <g:internal_label>['Tønder','Motion og sundhed','Yoga']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2716002</g:id>
-      <g:title><![CDATA[Design med nål og tråd (sykursus)]]></g:title>
-      <g:description><![CDATA[Her lærer du at sy tøj, enten ud fra mønstre eller egne mål. Det er også for dig, der måske mangler inspiration til at komme i gang. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/design-med-naal-og-traad?holdnr=2716002</g:link>
-      <g:image_link>https://www.fof.dk/media/f1hhzz4w/syning-2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2349.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Kolding</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kolding</g:custom_label_3>
-      <g:internal_label>['Kolding','Krea','Syning']</g:internal_label>
-    </item>
-<item>
       <g:id>SJY-2712650</g:id>
       <g:title><![CDATA[Dansk for begyndere]]></g:title>
       <g:description><![CDATA[Lær dansk i dit eget tempo. Der vil være masser af plads til individuelle behov og ønsker til hvad din læring angår. Se mere og tilmeld dig.]]></g:description>
@@ -2932,26 +2910,26 @@
       <g:internal_label>['Tønder','Sprog','Dansk - Danish','Sprog niveau - Begyndere og fortsættere','Bredebro']</g:internal_label>
     </item>
 <item>
-      <g:id>SJY-2712652</g:id>
-      <g:title><![CDATA[Dansk for fortsættere]]></g:title>
-      <g:description><![CDATA[For dig, der allerede kan snakke lidt dansk. Styrk både det grammatiske og hverdagssproget i hyggelige rammer - helt lokalt. Se mere og tilmeld dig.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-fortsaettere?holdnr=2712652</g:link>
-      <g:image_link>https://www.fof.dk/media/fkuluwls/dansk-251.jpg?width=1200</g:image_link>
+      <g:id>SJY-2716002</g:id>
+      <g:title><![CDATA[Design med nål og tråd (sykursus)]]></g:title>
+      <g:description><![CDATA[Her lærer du at sy tøj, enten ud fra mønstre eller egne mål. Det er også for dig, der måske mangler inspiration til at komme i gang. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/design-med-naal-og-traad?holdnr=2716002</g:link>
+      <g:image_link>https://www.fof.dk/media/f1hhzz4w/syning-2.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
-      <g:price>875.00 DKK</g:price>
+      <g:price>2349.00 DKK</g:price>
       <g:condition>new</g:condition>
       <g:brand>FOF Sydjylland</g:brand>
       <g:google_product_category>Education</g:google_product_category>
       <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
       <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
-      <g:custom_label_4>Bredebro</g:custom_label_4>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Kolding</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tønder</g:custom_label_3>
-      <g:internal_label>['Tønder','Sprog','Dansk - Danish','Sprog niveau - Begyndere og fortsættere','Bredebro']</g:internal_label>
+      <g:custom_label_3>Kolding</g:custom_label_3>
+      <g:internal_label>['Kolding','Krea','Syning']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2718242</g:id>
@@ -2996,6 +2974,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kolding</g:custom_label_3>
       <g:internal_label>['Kolding','Sprog','Kinesisk','Sprog niveau - Begyndere og fortsættere']</g:internal_label>
+    </item>
+<item>
+      <g:id>SJY-2712652</g:id>
+      <g:title><![CDATA[Dansk for fortsættere]]></g:title>
+      <g:description><![CDATA[For dig, der allerede kan snakke lidt dansk. Styrk både det grammatiske og hverdagssproget i hyggelige rammer - helt lokalt. Se mere og tilmeld dig.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydjylland/dansk-for-fortsaettere?holdnr=2712652</g:link>
+      <g:image_link>https://www.fof.dk/media/fkuluwls/dansk-251.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>875.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
+      <g:custom_label_4>Bredebro</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Tønder</g:custom_label_3>
+      <g:internal_label>['Tønder','Sprog','Dansk - Danish','Sprog niveau - Begyndere og fortsættere','Bredebro']</g:internal_label>
     </item>
 <item>
       <g:id>SJY-2712315</g:id>

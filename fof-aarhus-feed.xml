@@ -6,28 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Aarhus</description>
 <language>da-DK</language>
 <item>
-      <g:id>AAR-428888</g:id>
-      <g:title><![CDATA[First aid (traffic related)]]></g:title>
-      <g:description><![CDATA[At FOF Aarhus you can get your first aid certificate right in the heart of Aarhus.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/first-aid-traffic-related?holdnr=428888</g:link>
-      <g:image_link>https://www.fof.dk/media/1qxgv3tv/foerstehjaelp-4_.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>575.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Førstehjælp</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Førstehjælp</g:custom_label_2>
-      <g:custom_label_4>Åbyhøj</g:custom_label_4>
-      <g:start_date>2026-12-21T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Førstehjælp til kørekort</g:custom_label_3>
-      <g:internal_label>['Førstehjælp til kørekort','In English','Korte kurser','Starter om &lt; 14 dage','Åbyhøj']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-437011</g:id>
       <g:title><![CDATA[Interesseliste: Ballet i København ]]></g:title>
       <g:description><![CDATA[Tilmeld dig interesselisten og vær den første til at få besked, når vi åbner for tilmelding til FOF Aarhus' tur til København, hvor vi skal opleve Den Kongelige Ballet i en af de store klassiske Bournonville-balletter.]]></g:description>
@@ -667,27 +645,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435112</g:id>
-      <g:title><![CDATA[Efter-efterfødselstræning]]></g:title>
-      <g:description><![CDATA[Efter-efterfødselstræning ved FOF Aftenskolen Aarhus til dig som har født for 3-12 måneder siden.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/efter-efterfoedselstraening?holdnr=435112</g:link>
-      <g:image_link>https://www.fof.dk/media/vrwfn21y/efterf-4.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Efterfødselstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
-      <g:custom_label_4>Åbyhøj</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Åbyhøj']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-439055</g:id>
       <g:title><![CDATA[TRX-træning (hensyntagende)]]></g:title>
       <g:description><![CDATA[Deltag på FOF Aarhus’ hensyntagende TRX-hold, hvor du træner styrke, balance, stabilitet og smidighed med din egen kropsvægt. Små hold med individuel vejledning, tilpasset alle niveauer og behov.]]></g:description>
@@ -750,6 +707,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435112</g:id>
+      <g:title><![CDATA[Efter-efterfødselstræning]]></g:title>
+      <g:description><![CDATA[Efter-efterfødselstræning ved FOF Aftenskolen Aarhus til dig som har født for 3-12 måneder siden.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/efter-efterfoedselstraening?holdnr=435112</g:link>
+      <g:image_link>https://www.fof.dk/media/vrwfn21y/efterf-4.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Efterfødselstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
+      <g:custom_label_4>Åbyhøj</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Åbyhøj']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-433816</g:id>
@@ -1007,27 +985,6 @@
       <g:internal_label>['Hensyntagende','Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435366</g:id>
-      <g:title><![CDATA[Forbliv stærk for K60+]]></g:title>
-      <g:description><![CDATA[Hold dig aktiv og glad med Forbliv stærk for K60+ i FOF Aarhus. Et kursus for kvinder 60+, der kombinerer styrketræning, bevægelse og afspænding i trygge rammer.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/forbliv-staerk-for-k60plus?holdnr=435366</g:link>
-      <g:image_link>https://www.fof.dk/media/k0ah2caa/forbliv-staerk-1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2105.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-438970</g:id>
       <g:title><![CDATA[Førstehjælp (hjertestop)]]></g:title>
       <g:description><![CDATA[Lær at redde liv på et førstehjælpskursus hos FOF Aarhus. Lær at give hjertemassage, kunstigt åndedræt, bruge en hjertestarter og meget mere.]]></g:description>
@@ -1048,6 +1005,27 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435366</g:id>
+      <g:title><![CDATA[Forbliv stærk for K60+]]></g:title>
+      <g:description><![CDATA[Hold dig aktiv og glad med Forbliv stærk for K60+ i FOF Aarhus. Et kursus for kvinder 60+, der kombinerer styrketræning, bevægelse og afspænding i trygge rammer.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/forbliv-staerk-for-k60plus?holdnr=435366</g:link>
+      <g:image_link>https://www.fof.dk/media/k0ah2caa/forbliv-staerk-1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2105.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435470</g:id>
@@ -1395,27 +1373,6 @@
       <g:internal_label>['Hensyntagende','Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435473</g:id>
-      <g:title><![CDATA[Ashtanga yoga for letøvede]]></g:title>
-      <g:description><![CDATA[Dyrk Ashtanga yoga for letøvede i Aarhus. Oplev meditativt flow, styrke og balance gennem traditionel undervisning med fokus på vejrtrækning og teknik.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ashtanga-yoga-for-letoevede?holdnr=435473</g:link>
-      <g:image_link>https://www.fof.dk/media/r52pfyro/ashtanga-yoga-for-letoevede-fof-aftenskolen-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1750.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-434501</g:id>
       <g:title><![CDATA[Prøvetime i sang]]></g:title>
       <g:description><![CDATA[Prøv kræfter med sang på FOF Aftenskolen Aarhus’ prøvetime. Få en introduktion til grundlæggende teknik, vejrtrækning og melodier og oplev glæden ved at udfolde din stemme i et trygt og sjovt miljø.]]></g:description>
@@ -1435,6 +1392,27 @@
       <g:custom_label_4>Åbyhøj</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:internal_label>['Åbyhøj']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435473</g:id>
+      <g:title><![CDATA[Ashtanga yoga for letøvede]]></g:title>
+      <g:description><![CDATA[Dyrk Ashtanga yoga for letøvede i Aarhus. Oplev meditativt flow, styrke og balance gennem traditionel undervisning med fokus på vejrtrækning og teknik.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ashtanga-yoga-for-letoevede?holdnr=435473</g:link>
+      <g:image_link>https://www.fof.dk/media/r52pfyro/ashtanga-yoga-for-letoevede-fof-aftenskolen-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1750.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436127</g:id>
@@ -1715,27 +1693,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435393</g:id>
-      <g:title><![CDATA[Mavedans for letøvede]]></g:title>
-      <g:description><![CDATA[Et kursus for dig, der allerede har prøvet kræfter med mavedans og som kender grundbevægelserne | FOF Aftenskolen Aarhus ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/mavedans-for-letoevede?holdnr=435393</g:link>
-      <g:image_link>https://www.fof.dk/media/lgycktrt/mavedans_3_1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1750.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-435425</g:id>
       <g:title><![CDATA[Mindful yoga]]></g:title>
       <g:description><![CDATA[Giv dig selv en pause i hverdagen. FOF Aarhus tilbyder mindful yoga med styrke, stræk og nærvær. En praksis for både krop og sind, hvor alle kan være med.]]></g:description>
@@ -1752,6 +1709,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Motion og sundhed</g:custom_label_1>
       <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435393</g:id>
+      <g:title><![CDATA[Mavedans for letøvede]]></g:title>
+      <g:description><![CDATA[Et kursus for dig, der allerede har prøvet kræfter med mavedans og som kender grundbevægelserne | FOF Aftenskolen Aarhus ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/mavedans-for-letoevede?holdnr=435393</g:link>
+      <g:image_link>https://www.fof.dk/media/lgycktrt/mavedans_3_1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1750.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -2016,6 +1994,27 @@
       <g:internal_label>['Hensyntagende','Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-435333</g:id>
+      <g:title><![CDATA[SANS - sang og dans]]></g:title>
+      <g:description><![CDATA[SANS - en unik mulighed for seniorer til at træne både krop og sind gennem sang og dans | Styrk dit fysiske og mentale helbred hos FOF Aarhus]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sans-sang-og-dans?holdnr=435333</g:link>
+      <g:image_link>https://www.fof.dk/media/ktomt0ll/sans-sang-og-dans_fof-aftenskolen-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1115.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Dans</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-432903</g:id>
       <g:title><![CDATA[Møbelpolstring og redesign]]></g:title>
       <g:description><![CDATA[Tag dine gamle møbler med på kursus og giv dem en makeover med møbelpolstring eller redesign.]]></g:description>
@@ -2057,27 +2056,6 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-435333</g:id>
-      <g:title><![CDATA[SANS - sang og dans]]></g:title>
-      <g:description><![CDATA[SANS - en unik mulighed for seniorer til at træne både krop og sind gennem sang og dans | Styrk dit fysiske og mentale helbred hos FOF Aarhus]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sans-sang-og-dans?holdnr=435333</g:link>
-      <g:image_link>https://www.fof.dk/media/ktomt0ll/sans-sang-og-dans_fof-aftenskolen-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1115.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Dans</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Dans</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435368</g:id>
@@ -2165,28 +2143,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-434567</g:id>
-      <g:title><![CDATA[Drop in kor]]></g:title>
-      <g:description><![CDATA[Skab musikalsk magi på bare én aften | Har du ikke tid til ugentligt at skulle synge i kor, så er dette kor lige noget for dig! ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/drop-in-kor?holdnr=434567</g:link>
-      <g:image_link>https://www.fof.dk/media/yjzdvlnp/dropin-kor-1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>75.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-439038</g:id>
       <g:title><![CDATA[Træning allround for K60+ (hensyntagende)]]></g:title>
       <g:description><![CDATA[Et trygt træningsrum for dig over 65. Få øget balance, styrke og mobilitet med skånsom træning i FOF Aftenskolen Aarhus.]]></g:description>
@@ -2272,7 +2228,7 @@
       <g:custom_label_4>Åbyhøj</g:custom_label_4>
       <g:start_date>2027-01-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Førstehjælp til kørekort</g:custom_label_3>
-      <g:internal_label>['Førstehjælp til kørekort','In English','Korte kurser','Starter om &lt; 14 dage','Åbyhøj']</g:internal_label>
+      <g:internal_label>['Førstehjælp til kørekort','In English','Korte kurser','Åbyhøj']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435440</g:id>
@@ -2633,27 +2589,6 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
     </item>
 <item>
-      <g:id>AAR-435467</g:id>
-      <g:title><![CDATA[Fyraftensyoga]]></g:title>
-      <g:description><![CDATA[Afslut dagen med en times rolig yoga, der løsner spændinger og reducerer stress. Alle kan være med – uanset erfaring og kropstype.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fyraftensyoga?holdnr=435467</g:link>
-      <g:image_link>https://www.fof.dk/media/5oibdmn2/fyraftensyoga_1200x1200-komp-geo.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1390.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus N']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-435091</g:id>
       <g:title><![CDATA[Yoga og pilates for gravide]]></g:title>
       <g:description><![CDATA[Ønsker du træning tilpasset den gravide krop? Tilmeld dig på Yoga og pilates for gravide ved FOF Aftenskolen Aarhus. ]]></g:description>
@@ -2673,6 +2608,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435467</g:id>
+      <g:title><![CDATA[Fyraftensyoga]]></g:title>
+      <g:description><![CDATA[Afslut dagen med en times rolig yoga, der løsner spændinger og reducerer stress. Alle kan være med – uanset erfaring og kropstype.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fyraftensyoga?holdnr=435467</g:link>
+      <g:image_link>https://www.fof.dk/media/5oibdmn2/fyraftensyoga_1200x1200-komp-geo.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1390.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus N']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436061</g:id>
@@ -2952,6 +2908,26 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-431809</g:id>
+      <g:title><![CDATA[Italiensk 1a (A1) for de morgenfriske - online begynderkursus]]></g:title>
+      <g:description><![CDATA[Bliv bedre til italiensk med et kursus i FOF Aarhus. Det foregår om morgenen, så du kan udnytte morgentimerne effektivt inden arbejde eller studie. Tilmeld dig her!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/italiensk-1a-a1-for-de-morgenfriske-online-begynderkursus?holdnr=431809</g:link>
+      <g:image_link>https://www.fof.dk/media/ajcltkni/colosseum-ii_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1425.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
+    </item>
+<item>
       <g:id>AAR-435336</g:id>
       <g:title><![CDATA[Morgenyoga med solhilsner]]></g:title>
       <g:description><![CDATA[Start dagen roligt ud med morgenyoga i FOF Aarhus, og løsn spændinger i kroppen gennem solhilsner.]]></g:description>
@@ -2971,26 +2947,6 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-431809</g:id>
-      <g:title><![CDATA[Italiensk 1a (A1) for de morgenfriske - online begynderkursus]]></g:title>
-      <g:description><![CDATA[Bliv bedre til italiensk med et kursus i FOF Aarhus. Det foregår om morgenen, så du kan udnytte morgentimerne effektivt inden arbejde eller studie. Tilmeld dig her!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/italiensk-1a-a1-for-de-morgenfriske-online-begynderkursus?holdnr=431809</g:link>
-      <g:image_link>https://www.fof.dk/media/ajcltkni/colosseum-ii_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>AAR-435475</g:id>
@@ -3485,27 +3441,6 @@
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431994</g:id>
-      <g:title><![CDATA[Dansk for fortsættere 1 (A2)]]></g:title>
-      <g:description><![CDATA[Tag på kursus i dansk og bliv bedre til at tale og skrive dansk]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/dansk-for-fortsaettere-1-a2?holdnr=431994</g:link>
-      <g:image_link>https://www.fof.dk/media/q5vlo44v/dansk-aarhus-moellestien_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1825.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431400</g:id>
       <g:title><![CDATA[Tysk 1 (A1) - begynderkursus]]></g:title>
       <g:description><![CDATA[Er du absolut begynder i tysk, så kom med på vores begynderkursus i tysk i FOF Aftenskolen Aarhus.]]></g:description>
@@ -3527,6 +3462,27 @@
       <g:internal_label>['Aarhus V']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-431994</g:id>
+      <g:title><![CDATA[Dansk for fortsættere 1 (A2)]]></g:title>
+      <g:description><![CDATA[Tag på kursus i dansk og bliv bedre til at tale og skrive dansk]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/dansk-for-fortsaettere-1-a2?holdnr=431994</g:link>
+      <g:image_link>https://www.fof.dk/media/q5vlo44v/dansk-aarhus-moellestien_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1825.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Dansk - Danish</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Dansk - Danish</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-434671</g:id>
       <g:title><![CDATA[Guitar - begyndere/letøvede]]></g:title>
       <g:description><![CDATA[Kan du allerede de grundlæggende akkorder på guitaren, men har mod på mere? Så er dette kursus lige noget for dig!]]></g:description>
@@ -3546,6 +3502,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus V']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-436122</g:id>
+      <g:title><![CDATA[Forfatterværksted]]></g:title>
+      <g:description><![CDATA[Et kreativt forfatterværksted for dig, der gerne vil i gang med at skrive, men mangler redskaberne til at få historien ud af hovedet og ned på papiret på FOF Aftenskolen Aarhus.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/forfattervaerksted?holdnr=436122</g:link>
+      <g:image_link>https://www.fof.dk/media/2roheogt/forfattervaerksted_3-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1980.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kommunikation og drama &gt; Skrivekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kommunikation og drama</g:custom_label_1>
+      <g:custom_label_2>Skrivekurser</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-431991</g:id>
@@ -3607,27 +3584,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Koreansk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-436122</g:id>
-      <g:title><![CDATA[Forfatterværksted]]></g:title>
-      <g:description><![CDATA[Et kreativt forfatterværksted for dig, der gerne vil i gang med at skrive, men mangler redskaberne til at få historien ud af hovedet og ned på papiret på FOF Aftenskolen Aarhus.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/forfattervaerksted?holdnr=436122</g:link>
-      <g:image_link>https://www.fof.dk/media/2roheogt/forfattervaerksted_3-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1980.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kommunikation og drama &gt; Skrivekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kommunikation og drama</g:custom_label_1>
-      <g:custom_label_2>Skrivekurser</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -4265,27 +4221,6 @@
       <g:internal_label>['Korte kurser','Familie','Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431800</g:id>
-      <g:title><![CDATA[Italiensk 1a (A1) - begynderkursus]]></g:title>
-      <g:description><![CDATA[Kom godt i gang med det skønne italienske sprog på en logisk og pædagogisk måde på dette sprogkursus i italiensk i Aarhus.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/italiensk-1a-a1-begynderkursus?holdnr=431800</g:link>
-      <g:image_link>https://www.fof.dk/media/hbkguind/barok-springvand-italien_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1605.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Italiensk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-434578</g:id>
       <g:title><![CDATA[Con ritmo]]></g:title>
       <g:description><![CDATA[Elsker du rytmisk korsang? Gå til korsang i koret Con ritmo i FOF Aarhus og syng rytmisk, og klassisk, musik.]]></g:description>
@@ -4305,6 +4240,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus V']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431800</g:id>
+      <g:title><![CDATA[Italiensk 1a (A1) - begynderkursus]]></g:title>
+      <g:description><![CDATA[Kom godt i gang med det skønne italienske sprog på en logisk og pædagogisk måde på dette sprogkursus i italiensk i Aarhus.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/italiensk-1a-a1-begynderkursus?holdnr=431800</g:link>
+      <g:image_link>https://www.fof.dk/media/hbkguind/barok-springvand-italien_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1605.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Italiensk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Italiensk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-426927</g:id>
@@ -4348,27 +4304,6 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
     </item>
 <item>
-      <g:id>AAR-431642</g:id>
-      <g:title><![CDATA[Fransk 4 (A2)]]></g:title>
-      <g:description><![CDATA[På FOF Aarhus’ Fransk 4-kursus for letøvede og tidligere studenter får du styrket talefærdighed, udvidet ordforråd og opfrisket grammatik. Kurset er ideelt, hvis du vil genopfriske og videreudvikle dit fransk.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-4-a2?holdnr=431642</g:link>
-      <g:image_link>https://www.fof.dk/media/gf4blynh/fransk-land-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Lystrup</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lystrup']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431181</g:id>
       <g:title><![CDATA[Engelsk mellemniveau: "Keep Talking!" (B1-B2)]]></g:title>
       <g:description><![CDATA[Deltag på FOF Aarhus’ engelskkursus for B1-B2-niveau og styrk din talefærdighed gennem tekster, diskussioner og sjove spil. Få mod på samtale, udbyg dit ordforråd og øv dig i en afslappet atmosfære.]]></g:description>
@@ -4388,6 +4323,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431642</g:id>
+      <g:title><![CDATA[Fransk 4 (A2)]]></g:title>
+      <g:description><![CDATA[På FOF Aarhus’ Fransk 4-kursus for letøvede og tidligere studenter får du styrket talefærdighed, udvidet ordforråd og opfrisket grammatik. Kurset er ideelt, hvis du vil genopfriske og videreudvikle dit fransk.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-4-a2?holdnr=431642</g:link>
+      <g:image_link>https://www.fof.dk/media/gf4blynh/fransk-land-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1425.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Lystrup</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Lystrup']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-434619</g:id>
@@ -4621,6 +4577,27 @@
       <g:internal_label>['Lystrup']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-431610</g:id>
+      <g:title><![CDATA[Fransk 1b (A1)]]></g:title>
+      <g:description><![CDATA[Deltag i FOF Aarhus’ kursus for dig, der vil repetere grundlæggende fransk uden at starte forfra. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-1b-a1?holdnr=431610</g:link>
+      <g:image_link>https://www.fof.dk/media/4eyhg15j/fransk-by-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1605.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-432200</g:id>
       <g:title><![CDATA[Smykkekursus for alle]]></g:title>
       <g:description><![CDATA[Tag på en rejse ind i verden af smykkefremstilling og oplev magien ved at skabe hjemmelavede smykker i sølv. På kurset lærer du alt fra de grundlæggende teknikker som at save, file og lodde, til at forme ædelmetallerne til smykker, der afspejler din personlige stil og kreativitet.]]></g:description>
@@ -4684,27 +4661,6 @@
       <g:internal_label>['Aarhus N']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431610</g:id>
-      <g:title><![CDATA[Fransk 1b (A1)]]></g:title>
-      <g:description><![CDATA[Deltag i FOF Aarhus’ kursus for dig, der vil repetere grundlæggende fransk uden at starte forfra. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-1b-a1?holdnr=431610</g:link>
-      <g:image_link>https://www.fof.dk/media/4eyhg15j/fransk-by-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1605.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431960</g:id>
       <g:title><![CDATA[Portugisisk (brasiliansk) 1]]></g:title>
       <g:description><![CDATA[Tilmeld dig et begynderkursus i brasiliansk portugisisk. Undervisning i Aarhus. Tilmeld dig i dag og start din sprogrejse.]]></g:description>
@@ -4724,6 +4680,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus V']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-432205</g:id>
+      <g:title><![CDATA[Smykkekursus for alle]]></g:title>
+      <g:description><![CDATA[Tag på en rejse ind i verden af smykkefremstilling og oplev magien ved at skabe hjemmelavede smykker i sølv. På kurset lærer du alt fra de grundlæggende teknikker som at save, file og lodde, til at forme ædelmetallerne til smykker, der afspejler din personlige stil og kreativitet.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/smykkekursus-for-alle?holdnr=432205</g:link>
+      <g:image_link>https://www.fof.dk/media/zf2c23lb/henrik-saugbjerg-fof-aarhus-5.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1960.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Smykkekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Smykkekurser</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-431200</g:id>
@@ -4785,27 +4762,6 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-432205</g:id>
-      <g:title><![CDATA[Smykkekursus for alle]]></g:title>
-      <g:description><![CDATA[Tag på en rejse ind i verden af smykkefremstilling og oplev magien ved at skabe hjemmelavede smykker i sølv. På kurset lærer du alt fra de grundlæggende teknikker som at save, file og lodde, til at forme ædelmetallerne til smykker, der afspejler din personlige stil og kreativitet.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/smykkekursus-for-alle?holdnr=432205</g:link>
-      <g:image_link>https://www.fof.dk/media/zf2c23lb/henrik-saugbjerg-fof-aarhus-5.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1960.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Smykkekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Smykkekurser</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -5084,6 +5040,48 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-431161</g:id>
+      <g:title><![CDATA[Engelsk mellemniveau (B1)]]></g:title>
+      <g:description><![CDATA[Kom videre med dit engelsk på kursus i FOF Aarhus]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/engelsk-mellemniveau-b1?holdnr=431161</g:link>
+      <g:image_link>https://www.fof.dk/media/yrrnera0/engelsk_6_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1425.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Engelsk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431450</g:id>
+      <g:title><![CDATA[Tysk 5 (B1)]]></g:title>
+      <g:description><![CDATA[Frisk dit tysk op i FOF Aarhus. Vi læser tekster og træner det mundtlige. Tag en gratis sprogtest og find dit niveau.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tysk-5-b1?holdnr=431450</g:link>
+      <g:image_link>https://www.fof.dk/media/pngajink/tysk-rhinslot_2_.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1155.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-436125</g:id>
       <g:title><![CDATA[Skriv dit liv]]></g:title>
       <g:description><![CDATA[Få hjælp til at skrive dine erindringer og finde din egen fortællestil i et trygt og inspirerende skrivefællesskab | FOF Aftenskolen Aarhus]]></g:description>
@@ -5147,48 +5145,6 @@
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sommer</g:custom_label_3>
       <g:internal_label>['Sommer','Risskov']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-431161</g:id>
-      <g:title><![CDATA[Engelsk mellemniveau (B1)]]></g:title>
-      <g:description><![CDATA[Kom videre med dit engelsk på kursus i FOF Aarhus]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/engelsk-mellemniveau-b1?holdnr=431161</g:link>
-      <g:image_link>https://www.fof.dk/media/yrrnera0/engelsk_6_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Engelsk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-431450</g:id>
-      <g:title><![CDATA[Tysk 5 (B1)]]></g:title>
-      <g:description><![CDATA[Frisk dit tysk op i FOF Aarhus. Vi læser tekster og træner det mundtlige. Tag en gratis sprogtest og find dit niveau.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tysk-5-b1?holdnr=431450</g:link>
-      <g:image_link>https://www.fof.dk/media/pngajink/tysk-rhinslot_2_.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1155.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-431900</g:id>
@@ -5865,6 +5821,27 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-434540</g:id>
+      <g:title><![CDATA[Jazz Vocal - øvede]]></g:title>
+      <g:description><![CDATA[Dyk ned i jazzens verden med FOF Aftenskolen Aarhus’ Jazz Vocal-hold for letøvede eller øvede. Her arbejder vi med improvisation, fortolkning og stemmetræning og fordyber os i et varieret jazzrepertoire. Perfekt til dig, der har erfaring med sang og vil udvikle din personlige jazzstil.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/jazz-vocal?holdnr=434540</g:link>
+      <g:image_link>https://www.fof.dk/media/z1lkbxwm/jazz-vokal-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2025.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-432207</g:id>
       <g:title><![CDATA[Smykkekursus for alle]]></g:title>
       <g:description><![CDATA[Tag på en rejse ind i verden af smykkefremstilling og oplev magien ved at skabe hjemmelavede smykker i sølv. På kurset lærer du alt fra de grundlæggende teknikker som at save, file og lodde, til at forme ædelmetallerne til smykker, der afspejler din personlige stil og kreativitet.]]></g:description>
@@ -5926,27 +5903,6 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus N']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-434540</g:id>
-      <g:title><![CDATA[Jazz Vocal - øvede]]></g:title>
-      <g:description><![CDATA[Dyk ned i jazzens verden med FOF Aftenskolen Aarhus’ Jazz Vocal-hold for letøvede eller øvede. Her arbejder vi med improvisation, fortolkning og stemmetræning og fordyber os i et varieret jazzrepertoire. Perfekt til dig, der har erfaring med sang og vil udvikle din personlige jazzstil.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/jazz-vocal?holdnr=434540</g:link>
-      <g:image_link>https://www.fof.dk/media/z1lkbxwm/jazz-vokal-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2025.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-431945</g:id>
@@ -6096,26 +6052,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431444</g:id>
-      <g:title><![CDATA[Tysk for de morgenfriske - online kursus (A2-B1)]]></g:title>
-      <g:description><![CDATA[Lær tysk i morgentimerne til et kursus i FOF Aarhus. Kurset ligger tidligt på dagen, så du kan udnytte morgenen effektivt inden arbejde eller studie. Tilmeld dig her!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tysk-for-de-morgenfriske-online-kursus-a2-b1?holdnr=431444</g:link>
-      <g:image_link>https://www.fof.dk/media/iebpgi0d/tysk-berlin_1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>970.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-    </item>
-<item>
       <g:id>AAR-431924</g:id>
       <g:title><![CDATA[Færøsk 2]]></g:title>
       <g:description><![CDATA[Bliv bedre til færøsk på et kursus i Aarhus. Kurset er for dig, der allerede kan tale sproget lidt, men som gerne vil blive endnu bedre. Tilmeld dig her!]]></g:description>
@@ -6135,6 +6071,26 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431444</g:id>
+      <g:title><![CDATA[Tysk for de morgenfriske - online kursus (A2-B1)]]></g:title>
+      <g:description><![CDATA[Lær tysk i morgentimerne til et kursus i FOF Aarhus. Kurset ligger tidligt på dagen, så du kan udnytte morgenen effektivt inden arbejde eller studie. Tilmeld dig her!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tysk-for-de-morgenfriske-online-kursus-a2-b1?holdnr=431444</g:link>
+      <g:image_link>https://www.fof.dk/media/iebpgi0d/tysk-berlin_1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>970.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>AAR-435070</g:id>
@@ -6285,27 +6241,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-432128</g:id>
-      <g:title><![CDATA[Akvarel - øvede]]></g:title>
-      <g:description><![CDATA[For dig, der allerede har erfaring med akvarel: På FOF Aarhus’ kursus for øvede arbejder vi med fordybelse, avancerede teknikker og eksperimenter, så du kan udvikle dit personlige udtryk og tage din akvarelkunst til næste niveau.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/akvarel-oevede?holdnr=432128</g:link>
-      <g:image_link>https://www.fof.dk/media/0sfprbgk/akvarel-oevede_1200x1200_aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2285.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Åbyhøj</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Åbyhøj']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431803</g:id>
       <g:title><![CDATA[Italiensk 1a (A1) - begynderkursus]]></g:title>
       <g:description><![CDATA[Kom godt i gang med det skønne italienske sprog på en logisk og pædagogisk måde på dette sprogkursus i italiensk i Aarhus.]]></g:description>
@@ -6325,6 +6260,27 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-432128</g:id>
+      <g:title><![CDATA[Akvarel - øvede]]></g:title>
+      <g:description><![CDATA[For dig, der allerede har erfaring med akvarel: På FOF Aarhus’ kursus for øvede arbejder vi med fordybelse, avancerede teknikker og eksperimenter, så du kan udvikle dit personlige udtryk og tage din akvarelkunst til næste niveau.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/akvarel-oevede?holdnr=432128</g:link>
+      <g:image_link>https://www.fof.dk/media/0sfprbgk/akvarel-oevede_1200x1200_aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2285.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Åbyhøj</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Åbyhøj']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436134</g:id>
@@ -6369,27 +6325,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-433050</g:id>
-      <g:title><![CDATA[Lær at sy]]></g:title>
-      <g:description><![CDATA[Vil du gerne lære at sy? Tag på sykursus i Aarhus, hvor du lærer grundlæggende syteknikker og meget mere i FOF Aarhus. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/laer-at-sy?holdnr=433050</g:link>
-      <g:image_link>https://www.fof.dk/media/ix1jro0z/syning_symaskine_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1605.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-432201</g:id>
       <g:title><![CDATA[Smykkekursus for alle]]></g:title>
       <g:description><![CDATA[Tag på en rejse ind i verden af smykkefremstilling og oplev magien ved at skabe hjemmelavede smykker i sølv. På kurset lærer du alt fra de grundlæggende teknikker som at save, file og lodde, til at forme ædelmetallerne til smykker, der afspejler din personlige stil og kreativitet.]]></g:description>
@@ -6406,6 +6341,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Smykkekurser</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-433050</g:id>
+      <g:title><![CDATA[Lær at sy]]></g:title>
+      <g:description><![CDATA[Vil du gerne lære at sy? Tag på sykursus i Aarhus, hvor du lærer grundlæggende syteknikker og meget mere i FOF Aarhus. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/laer-at-sy?holdnr=433050</g:link>
+      <g:image_link>https://www.fof.dk/media/ix1jro0z/syning_symaskine_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1605.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -6432,27 +6388,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431927</g:id>
-      <g:title><![CDATA[Islandsk 1]]></g:title>
-      <g:description><![CDATA[Deltag i Islandsk 1 og lær det spændende sprog fra bunden. Få styr på udtale, ordforråd og grammatik – og bliv klog på den islandske kultur med natur, mad og historie på kursus i FOF Aarhus.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/islandsk-1?holdnr=431927</g:link>
-      <g:image_link>https://www.fof.dk/media/yyeh43nq/lunder-paa-klippekant-island-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1535.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Islandsk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Islandsk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus V']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-434631</g:id>
       <g:title><![CDATA[Klaver]]></g:title>
       <g:description><![CDATA[Kom med til klaverundervisning i FOF Aarhus. Kurset er både for begyndere, letøvede og øvede. Undervisningen tilrettelægges individuelt.]]></g:description>
@@ -6472,6 +6407,27 @@
       <g:custom_label_4>Åbyhøj</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Åbyhøj']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431927</g:id>
+      <g:title><![CDATA[Islandsk 1]]></g:title>
+      <g:description><![CDATA[Deltag i Islandsk 1 og lær det spændende sprog fra bunden. Få styr på udtale, ordforråd og grammatik – og bliv klog på den islandske kultur med natur, mad og historie på kursus i FOF Aarhus.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/islandsk-1?holdnr=431927</g:link>
+      <g:image_link>https://www.fof.dk/media/yyeh43nq/lunder-paa-klippekant-island-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1535.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Islandsk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Islandsk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus V']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-432209</g:id>
@@ -6558,48 +6514,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-434603</g:id>
-      <g:title><![CDATA[Brugsklaver for alle]]></g:title>
-      <g:description><![CDATA[Kom med til brugsklaver for alle i FOF Aarhus. Du lærer at spille efter becifring, med akkorder og lærer at akkompagnere på klaver.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/brugsklaver-for-alle?holdnr=434603</g:link>
-      <g:image_link>https://www.fof.dk/media/ey4is0dr/klaver_6_1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2035.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-434531</g:id>
-      <g:title><![CDATA[Sang - letøvede]]></g:title>
-      <g:description><![CDATA[Har du før gået til sang og ønsker at genoptage sangglæden? På FOF Aftenskolen Aarhus tilbyder vi sangkurser for letøvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sang-letoevede?holdnr=434531</g:link>
-      <g:image_link>https://www.fof.dk/media/kz4bttru/sang-letoevede-1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2025.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Åbyhøj</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Åbyhøj']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431756</g:id>
       <g:title><![CDATA[Spansk 5-6 samtaletræning (B1)]]></g:title>
       <g:description><![CDATA[Kom med på et spanskkursus i FOF Aarhus, hvor vi læser og diskuterer emner inden for spansk kultur, historie og samfund og træner på den måde dine mundtlige sprogfærdighed og udvider dit aktive ordforråd. Tilmeld dig nu!]]></g:description>
@@ -6661,6 +6575,48 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus V']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-434603</g:id>
+      <g:title><![CDATA[Brugsklaver for alle]]></g:title>
+      <g:description><![CDATA[Kom med til brugsklaver for alle i FOF Aarhus. Du lærer at spille efter becifring, med akkorder og lærer at akkompagnere på klaver.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/brugsklaver-for-alle?holdnr=434603</g:link>
+      <g:image_link>https://www.fof.dk/media/ey4is0dr/klaver_6_1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2035.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-434531</g:id>
+      <g:title><![CDATA[Sang - letøvede]]></g:title>
+      <g:description><![CDATA[Har du før gået til sang og ønsker at genoptage sangglæden? På FOF Aftenskolen Aarhus tilbyder vi sangkurser for letøvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sang-letoevede?holdnr=434531</g:link>
+      <g:image_link>https://www.fof.dk/media/kz4bttru/sang-letoevede-1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>2025.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
+      <g:custom_label_4>Åbyhøj</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Åbyhøj']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-433604</g:id>
@@ -7002,27 +6958,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-431183</g:id>
-      <g:title><![CDATA[Engelsk mellemniveau: "Keep Talking!" (B1-B2)]]></g:title>
-      <g:description><![CDATA[Deltag på FOF Aarhus’ engelskkursus for B1-B2-niveau og styrk din talefærdighed gennem tekster, diskussioner og sjove spil. Få mod på samtale, udbyg dit ordforråd og øv dig i en afslappet atmosfære.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/engelsk-mellemniveau-keep-talking-b1-b2?holdnr=431183</g:link>
-      <g:image_link>https://www.fof.dk/media/g4xp40gd/engelskuge_2_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Engelsk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-431652</g:id>
       <g:title><![CDATA[Fransk 5 (A2)]]></g:title>
       <g:description><![CDATA[På FOF Aarhus’ kursus for fransk - letøvede udvikler du dit aktive franske ordforråd og styrker grammatikken, mens du læser lettere litteratur, avisartikler og deltager i spil, lytteøvelser og kreative aktiviteter, der gør sproget levende.]]></g:description>
@@ -7060,6 +6995,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Sprog</g:custom_label_1>
       <g:custom_label_2>Spansk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-431183</g:id>
+      <g:title><![CDATA[Engelsk mellemniveau: "Keep Talking!" (B1-B2)]]></g:title>
+      <g:description><![CDATA[Deltag på FOF Aarhus’ engelskkursus for B1-B2-niveau og styrk din talefærdighed gennem tekster, diskussioner og sjove spil. Få mod på samtale, udbyg dit ordforråd og øv dig i en afslappet atmosfære.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/engelsk-mellemniveau-keep-talking-b1-b2?holdnr=431183</g:link>
+      <g:image_link>https://www.fof.dk/media/g4xp40gd/engelskuge_2_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1425.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Engelsk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Engelsk</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -7234,6 +7190,27 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-431611</g:id>
+      <g:title><![CDATA[Fransk 1b (A1)]]></g:title>
+      <g:description><![CDATA[Deltag i FOF Aarhus’ kursus for dig, der vil repetere grundlæggende fransk uden at starte forfra. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-1b-a1?holdnr=431611</g:link>
+      <g:image_link>https://www.fof.dk/media/4eyhg15j/fransk-by-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1605.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-431696</g:id>
       <g:title><![CDATA[Franskkursus: C1 DALF - eksamenstræning]]></g:title>
       <g:description><![CDATA[Vil du mestre fransk som en næsten indfødt? Tag et kursus på DALF C1-niveau og styrk dine færdigheder til studie- og arbejdsliv i fransktalende miljøer.]]></g:description>
@@ -7254,27 +7231,6 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>DELF/DALF</g:custom_label_3>
       <g:internal_label>['DELF/DALF','Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-431611</g:id>
-      <g:title><![CDATA[Fransk 1b (A1)]]></g:title>
-      <g:description><![CDATA[Deltag i FOF Aarhus’ kursus for dig, der vil repetere grundlæggende fransk uden at starte forfra. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/fransk-1b-a1?holdnr=431611</g:link>
-      <g:image_link>https://www.fof.dk/media/4eyhg15j/fransk-by-1_1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1605.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-434670</g:id>
@@ -7383,27 +7339,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-436117</g:id>
-      <g:title><![CDATA[Gotisk skriftlæsning for letøvede]]></g:title>
-      <g:description><![CDATA[Tag med på kursus i gotisk skriftlæsning for letøvede, og tag din læsning af originalt kildemateriale til næste niveau | FOF Aftenskolen Aarhus]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/gotisk-skriftlaesning-for-letoevede?holdnr=436117</g:link>
-      <g:image_link>https://www.fof.dk/media/v2bb02u2/slaegtsforskning-3-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1245.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Slægtsforskning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
-      <g:custom_label_2>Slægtsforskning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-434589</g:id>
       <g:title><![CDATA[Formiddagskor]]></g:title>
       <g:description><![CDATA[Start dagen med sang og glæde i FOF Aarhus’ formiddagskor. Vi synger alt lige fra højskolesange til viser, swing og rock i et hyggeligt fællesskab, hvor alle stemmer er velkomne.]]></g:description>
@@ -7420,6 +7355,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-436117</g:id>
+      <g:title><![CDATA[Gotisk skriftlæsning for letøvede]]></g:title>
+      <g:description><![CDATA[Tag med på kursus i gotisk skriftlæsning for letøvede, og tag din læsning af originalt kildemateriale til næste niveau | FOF Aftenskolen Aarhus]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/gotisk-skriftlaesning-for-letoevede?holdnr=436117</g:link>
+      <g:image_link>https://www.fof.dk/media/v2bb02u2/slaegtsforskning-3-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1245.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kulturfag og samfund &gt; Slægtsforskning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kulturfag og samfund</g:custom_label_1>
+      <g:custom_label_2>Slægtsforskning</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
@@ -7854,27 +7810,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-433013</g:id>
-      <g:title><![CDATA[Sykursus]]></g:title>
-      <g:description><![CDATA[Lær at sy alt lige fra begynderens t-shirt til den øvedes festtøj på sykursus i FOF Aarhus. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sykursus?holdnr=433013</g:link>
-      <g:image_link>https://www.fof.dk/media/r1tf52en/sykursus_1_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1425.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-433901</g:id>
       <g:title><![CDATA[Food Maker]]></g:title>
       <g:description><![CDATA[Her samler vi ung madglæde, hyggeligt samvær og lækre retter i FOF Aarhus' køkken i midtbyen!]]></g:description>
@@ -7895,6 +7830,27 @@
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-433013</g:id>
+      <g:title><![CDATA[Sykursus]]></g:title>
+      <g:description><![CDATA[Lær at sy alt lige fra begynderens t-shirt til den øvedes festtøj på sykursus i FOF Aarhus. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sykursus?holdnr=433013</g:link>
+      <g:image_link>https://www.fof.dk/media/r1tf52en/sykursus_1_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1425.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-433010</g:id>
@@ -8171,6 +8127,26 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-436890</g:id>
+      <g:title><![CDATA[Niels Ulrik Drescher: Hvordan hygger man sig alene i 40 dage?]]></g:title>
+      <g:description><![CDATA[Kom tæt på Niels Ulrik Dreschers oplevelser fra Alene i Vildmarken og hør, hvad mødet med naturens udfordringer kan lære os om at klare os selv.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/niels-ulrik-drescher-hvordan-hygger-man-sig-alene-i-40-dage?holdnr=436890</g:link>
+      <g:image_link>https://www.fof.dk/media/0ohhl0xm/niels_ulrik_drescher_foredrag_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Natur og haver</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Natur og haver</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+    </item>
+<item>
       <g:id>AAR-435315</g:id>
       <g:title><![CDATA[Qigong – få indre ro og balance ]]></g:title>
       <g:description><![CDATA[Find ro og nærvær gennem blid bevægelse på et Qigong-kursus midt i Aarhus. Vores dygtige underviser glæder sig til at byde dig velkommen.]]></g:description>
@@ -8255,26 +8231,6 @@
       <g:internal_label>['Åbyhøj']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-434577</g:id>
-      <g:title><![CDATA[Aarhus Musicalkor]]></g:title>
-      <g:description><![CDATA[Syng musicalhits og Disneysange i et musicalkor i Aarhus. Arbejd med klang, sangteknik og flerstemmig korsang sammen med andre musicalglade sangere. Kom med!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/aarhus-musicalkor?holdnr=434577</g:link>
-      <g:image_link>https://www.fof.dk/media/iuqbxz0r/glade-amatoerers-kor-fof-aarhus-17.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>575.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
-      <g:custom_label_4></g:custom_label_4>
-      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-    </item>
-<item>
       <g:id>AAR-431796</g:id>
       <g:title><![CDATA[Viva el español: Vayamos al grano (om konjunktiv på spansk)]]></g:title>
       <g:description><![CDATA[Kursus for dig, der kan en del spansk og er kommet i gang med at bruge spansk datid. Nu vil du gerne have styr på dine spanske konjunktiver. Tilmeld dig her!]]></g:description>
@@ -8294,6 +8250,26 @@
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-434577</g:id>
+      <g:title><![CDATA[Aarhus Musicalkor]]></g:title>
+      <g:description><![CDATA[Syng musicalhits og Disneysange i et musicalkor i Aarhus. Arbejd med klang, sangteknik og flerstemmig korsang sammen med andre musicalglade sangere. Kom med!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/aarhus-musicalkor?holdnr=434577</g:link>
+      <g:image_link>https://www.fof.dk/media/iuqbxz0r/glade-amatoerers-kor-fof-aarhus-17.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>575.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
+      <g:custom_label_4></g:custom_label_4>
+      <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
     </item>
 <item>
       <g:id>AAR-432121</g:id>
@@ -8643,27 +8619,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-426951</g:id>
-      <g:title><![CDATA[Kåre Johannessen: Tilfældets magt - vilkårlighed i verdenshistorien]]></g:title>
-      <g:description><![CDATA[Bliv klogere på hvordan tilfældighed har ændret verdenshistorien. Kom til humoristisk og tankevækkende foredrag. Tilmeld dig i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/kaare-johannessen-tilfaeldets-magt-vilkaarlighed-i-verdenshistorien?holdnr=426951</g:link>
-      <g:image_link>https://www.fof.dk/media/dpfl4mw1/kaare-johannessen_foto-jorgelar-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>155.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-435005</g:id>
       <g:title><![CDATA[Ve-træning]]></g:title>
       <g:description><![CDATA[Tag til ve-træning ved FOF Aftenskolen Aarhus og forbered dig på fødslen ved at lære at tackle dine veer. ]]></g:description>
@@ -8684,6 +8639,27 @@
       <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-426951</g:id>
+      <g:title><![CDATA[Kåre Johannessen: Tilfældets magt - vilkårlighed i verdenshistorien]]></g:title>
+      <g:description><![CDATA[Bliv klogere på hvordan tilfældighed har ændret verdenshistorien. Kom til humoristisk og tankevækkende foredrag. Tilmeld dig i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/kaare-johannessen-tilfaeldets-magt-vilkaarlighed-i-verdenshistorien?holdnr=426951</g:link>
+      <g:image_link>https://www.fof.dk/media/dpfl4mw1/kaare-johannessen_foto-jorgelar-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>155.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Samfund og historie</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-02-08T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436857</g:id>
@@ -9326,7 +9302,7 @@
       <g:custom_label_4>Åbyhøj</g:custom_label_4>
       <g:start_date>2027-02-21T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Førstehjælp til kørekort</g:custom_label_3>
-      <g:internal_label>['Førstehjælp til kørekort','In English','Korte kurser','Starter om &lt; 14 dage','Åbyhøj']</g:internal_label>
+      <g:internal_label>['Førstehjælp til kørekort','In English','Korte kurser','Åbyhøj']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435343</g:id>
@@ -9502,27 +9478,6 @@
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435342</g:id>
-      <g:title><![CDATA[Tai Chi Chuan for letøvede]]></g:title>
-      <g:description><![CDATA[Tai chi er et bevægelsessystem som fremmer og styrker centrering og grounding. Kom og vær med i FOF Aarhus. Tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tai-chi-chuan-for-letoevede?holdnr=435342</g:link>
-      <g:image_link>https://www.fof.dk/media/wlffygt0/taichi-karstenjakobsen-1-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1660.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Tai Chi og Qi Gong</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-435006</g:id>
       <g:title><![CDATA[Ve-træning]]></g:title>
       <g:description><![CDATA[Tag til ve-træning ved FOF Aftenskolen Aarhus og forbered dig på fødslen ved at lære at tackle dine veer. ]]></g:description>
@@ -9543,6 +9498,27 @@
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435342</g:id>
+      <g:title><![CDATA[Tai Chi Chuan for letøvede]]></g:title>
+      <g:description><![CDATA[Tai chi er et bevægelsessystem som fremmer og styrker centrering og grounding. Kom og vær med i FOF Aarhus. Tilmeld dig her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/tai-chi-chuan-for-letoevede?holdnr=435342</g:link>
+      <g:image_link>https://www.fof.dk/media/wlffygt0/taichi-karstenjakobsen-1-1200x1200-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1660.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Tai Chi og Qi Gong</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436876</g:id>
@@ -10645,28 +10621,6 @@
       <g:internal_label>['Familie','Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-433218</g:id>
-      <g:title><![CDATA[Visible mending]]></g:title>
-      <g:description><![CDATA[Lær at lave synlige reparationer og broderingsteknikker, der fornyer dit tøj. Perfekt til både begyndere og erfarne. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/visible-mending?holdnr=433218</g:link>
-      <g:image_link>https://www.fof.dk/media/zcndn5bt/visible-mending-workshop_1200x1200-komp-geo.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>580.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndarbejde</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-438927</g:id>
       <g:title><![CDATA[Førstehjælp til babyer]]></g:title>
       <g:description><![CDATA[Er du blevet forældre, og har brug for at lære førstehjælp til babyer? Hos FOF Aarhus kan du lære førstehjælp til små børn på et af vores kurser | FOF Aftenskolen Aarhus]]></g:description>
@@ -10687,6 +10641,28 @@
       <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-433218</g:id>
+      <g:title><![CDATA[Visible mending]]></g:title>
+      <g:description><![CDATA[Lær at lave synlige reparationer og broderingsteknikker, der fornyer dit tøj. Perfekt til både begyndere og erfarne. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/visible-mending?holdnr=433218</g:link>
+      <g:image_link>https://www.fof.dk/media/zcndn5bt/visible-mending-workshop_1200x1200-komp-geo.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>580.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndarbejde</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-03-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-434840</g:id>
@@ -10841,6 +10817,27 @@
       <g:internal_label>['Åbyhøj']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-433022</g:id>
+      <g:title><![CDATA[Sy selv - aktuel mode og design]]></g:title>
+      <g:description><![CDATA[Skab din helt egen, unikke garderobe, og opnå større kendskab til gode syteknikker]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sy-selv-aktuel-mode-og-design?holdnr=433022</g:link>
+      <g:image_link>https://www.fof.dk/media/sp0gpuxz/syning-konstruktion_2_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1075.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-435102</g:id>
       <g:title><![CDATA[Efterfødselstræning]]></g:title>
       <g:description><![CDATA[Efterfødselstræning ved FOF Aarhus til dig som har født for 2-12 uger siden (v. kejsersnit 5-12 uger) | FOF Aftenskolen Aarhus]]></g:description>
@@ -10882,27 +10879,6 @@
       <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-433022</g:id>
-      <g:title><![CDATA[Sy selv - aktuel mode og design]]></g:title>
-      <g:description><![CDATA[Skab din helt egen, unikke garderobe, og opnå større kendskab til gode syteknikker]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/sy-selv-aktuel-mode-og-design?holdnr=433022</g:link>
-      <g:image_link>https://www.fof.dk/media/sp0gpuxz/syning-konstruktion_2_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1075.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-433589</g:id>
@@ -11594,27 +11570,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-436835</g:id>
-      <g:title><![CDATA[Lykke Friis: EU – hvad nu?]]></g:title>
-      <g:description><![CDATA[Kom og mød Lykke Friis til foredrag på Dokk1, hvor hun fortæller om Europa lige nu | Tilmeld dig nu!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/eu-hvad-nu?holdnr=436835</g:link>
-      <g:image_link>https://www.fof.dk/media/k1tf3kin/lykke-friis_1200x1200-fof-aftenskolen-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>200.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-03-15T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-437006</g:id>
       <g:title><![CDATA[Lisbet Christoffersen: Det danske monarki er ikke helligt – men…]]></g:title>
       <g:description><![CDATA[Hvad forbinder kong Frederik 10., kong Salomo og kristendommens historie? Hør professor Lisbet Christoffersen udfolde monarkiets mytiske rødder i Aarhus. Tilmeld dig.]]></g:description>
@@ -11680,28 +11635,6 @@
       <g:internal_label>['Hensyntagende','Højbjerg']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-433906</g:id>
-      <g:title><![CDATA[Food Maker]]></g:title>
-      <g:description><![CDATA[Her samler vi ung madglæde, hyggeligt samvær og lækre retter i FOF Aarhus' køkken i midtbyen!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/food-maker?holdnr=433906</g:link>
-      <g:image_link>https://www.fof.dk/media/cdmlt0km/food_maker_madlavningskursus_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>50.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Fest- og hverdagsmad</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
-      <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-438929</g:id>
       <g:title><![CDATA[Førstehjælp til babyer]]></g:title>
       <g:description><![CDATA[Er du blevet forældre, og har brug for at lære førstehjælp til babyer? Hos FOF Aarhus kan du lære førstehjælp til små børn på et af vores kurser | FOF Aftenskolen Aarhus]]></g:description>
@@ -11722,6 +11655,28 @@
       <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Åbyhøj']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-433906</g:id>
+      <g:title><![CDATA[Food Maker]]></g:title>
+      <g:description><![CDATA[Her samler vi ung madglæde, hyggeligt samvær og lækre retter i FOF Aarhus' køkken i midtbyen!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/food-maker?holdnr=433906</g:link>
+      <g:image_link>https://www.fof.dk/media/cdmlt0km/food_maker_madlavningskursus_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>50.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Madlavning og drikkevarer &gt; Fest- og hverdagsmad</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
+      <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-437000</g:id>
@@ -12383,7 +12338,6 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-432122</g:id>
@@ -12534,27 +12488,6 @@
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-436802</g:id>
-      <g:title><![CDATA[Feltpræst i verdens brændpunkter]]></g:title>
-      <g:description><![CDATA[Hør et spændende foredrag med feltpræst Andreas Christensen i FOF Aarhus. Han fortæller om livet som præst i krigszoner og mødet med livets store spørgsmål.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/feltpraest-i-afghanistan-irak-guineabugten-og-i-danmark?holdnr=436802</g:link>
-      <g:image_link>https://www.fof.dk/media/3hohh31b/andreas_christensen_foredrag_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>155.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436079</g:id>
@@ -13674,6 +13607,27 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-435314</g:id>
+      <g:title><![CDATA[Træn i naturen 50+]]></g:title>
+      <g:description><![CDATA[Er du 50+ og måske ikke i super form, men har stor lyst til at bevæge dig? | Denne træning er nænsom og mindful, og alle kan være med | FOF Aarhus ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/traen-i-naturen-50plus?holdnr=435314</g:link>
+      <g:image_link>https://www.fof.dk/media/22ffjabn/naensom-naturtraening-1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1065.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-433562</g:id>
       <g:title><![CDATA[Ramen with Two Flavors ]]></g:title>
       <g:description><![CDATA[Lær at lave autentisk japansk ramen uden instant-nudler på kursus i FOF Aarhus. Skab smagfulde varianter som Pork Broth Soy Sauce og Miso og få indblik i japansk madkultur.]]></g:description>
@@ -13694,27 +13648,6 @@
       <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>In English</g:custom_label_3>
       <g:internal_label>['In English','Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-435314</g:id>
-      <g:title><![CDATA[Træn i naturen 50+]]></g:title>
-      <g:description><![CDATA[Er du 50+ og måske ikke i super form, men har stor lyst til at bevæge dig? | Denne træning er nænsom og mindful, og alle kan være med | FOF Aarhus ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/traen-i-naturen-50plus?holdnr=435314</g:link>
-      <g:image_link>https://www.fof.dk/media/22ffjabn/naensom-naturtraening-1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1065.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-04-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-434836</g:id>
@@ -13869,6 +13802,27 @@
       <g:internal_label>['Korte kurser','Lystrup']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-432909</g:id>
+      <g:title><![CDATA[Organisk skulpturering i metal]]></g:title>
+      <g:description><![CDATA[Eksperimenter med kreativt metalarbejde i FOF Aarhus. Lær at forme metal til organiske skulpturer på et weekendkursus. Tilmeld dig her!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/organisk-skulpturering-i-metal?holdnr=432909</g:link>
+      <g:image_link>https://www.fof.dk/media/1nbhl1re/soelvfisk_organisk_skulpturering_kreativt_kursus_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1880.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-435350</g:id>
       <g:title><![CDATA[Mini-yogaretreat: Yin, Restorativ og Nidra]]></g:title>
       <g:description><![CDATA[Kom på et 1-dags yogaretreat midt i Aarhus. Vores dygtige underviser vil guide dig igennem flere yogaformer på en dag i yogaens tegn.]]></g:description>
@@ -13889,27 +13843,6 @@
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-432909</g:id>
-      <g:title><![CDATA[Organisk skulpturering i metal]]></g:title>
-      <g:description><![CDATA[Eksperimenter med kreativt metalarbejde i FOF Aarhus. Lær at forme metal til organiske skulpturer på et weekendkursus. Tilmeld dig her!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/organisk-skulpturering-i-metal?holdnr=432909</g:link>
-      <g:image_link>https://www.fof.dk/media/1nbhl1re/soelvfisk_organisk_skulpturering_kreativt_kursus_fof_aarhus_1200x1200.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1880.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-432834</g:id>
@@ -14557,8 +14490,6 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-04-24T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Familie</g:custom_label_3>
-      <g:internal_label>['Familie','Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-436861</g:id>
@@ -16165,7 +16096,6 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-05-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435073</g:id>
@@ -16212,6 +16142,27 @@
       <g:internal_label>['Sommer','Aarhus C']</g:internal_label>
     </item>
 <item>
+      <g:id>AAR-432636</g:id>
+      <g:title><![CDATA[En dag på Brænderiet Limfjorden]]></g:title>
+      <g:description><![CDATA[Tag med til Brænderiet Limfjorden, og lær at sanke vilde planter og skabe dine egne botaniske blandinger til gin og snaps. Heldagstur fra Aarhus. Tilmeld dig!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/en-dag-paa-braenderiet-limfjorden?holdnr=432636</g:link>
+      <g:image_link>https://www.fof.dk/media/mfejb0x2/braenderiet-limfjorden_2-tur-fof-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>995.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Rejser, ture og rundvisninger &gt; Udflugter og dagsture</g:product_type>
+      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
+      <g:custom_label_1>Udflugter og dagsture</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-05-19T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aarhus C']</g:internal_label>
+    </item>
+<item>
       <g:id>AAR-439098</g:id>
       <g:title><![CDATA[Qigong i naturen for begyndere (hensyntagende)]]></g:title>
       <g:description><![CDATA[Få mere ro og nærvær i hverdagen med traditionel kinesisk qigong i naturen omkring Aarhus.]]></g:description>
@@ -16232,27 +16183,6 @@
       <g:start_date>2027-05-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Risskov']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAR-432636</g:id>
-      <g:title><![CDATA[En dag på Brænderiet Limfjorden]]></g:title>
-      <g:description><![CDATA[Tag med til Brænderiet Limfjorden, og lær at sanke vilde planter og skabe dine egne botaniske blandinger til gin og snaps. Heldagstur fra Aarhus. Tilmeld dig!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/en-dag-paa-braenderiet-limfjorden?holdnr=432636</g:link>
-      <g:image_link>https://www.fof.dk/media/mfejb0x2/braenderiet-limfjorden_2-tur-fof-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>995.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Rejser, ture og rundvisninger &gt; Udflugter og dagsture</g:product_type>
-      <g:custom_label_0>Rejser, ture og rundvisninger</g:custom_label_0>
-      <g:custom_label_1>Udflugter og dagsture</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-05-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435082</g:id>
@@ -16532,28 +16462,6 @@
       <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-433062</g:id>
-      <g:title><![CDATA[Lær at sy lynlåse]]></g:title>
-      <g:description><![CDATA[Lær at sy usynlige, delbare og almindelige lynlåse med professionelle resultater – også selvom du er nybegynder.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/laer-at-sy-lynlaase?holdnr=433062</g:link>
-      <g:image_link>https://www.fof.dk/media/vizlpmwo/sy-lynlaas_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>635.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Syning</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-433572</g:id>
       <g:title><![CDATA[Gua Bao]]></g:title>
       <g:description><![CDATA[Tag med på workshop i Århus og lær at lave de lækre, bløde bao-boller med smagfuldt fyld på dette kursus i FOF Aarhus. Tilmeld dig i dag.]]></g:description>
@@ -16570,6 +16478,28 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Madlavning og drikkevarer</g:custom_label_1>
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-433062</g:id>
+      <g:title><![CDATA[Lær at sy lynlåse]]></g:title>
+      <g:description><![CDATA[Lær at sy usynlige, delbare og almindelige lynlåse med professionelle resultater – også selvom du er nybegynder.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/laer-at-sy-lynlaase?holdnr=433062</g:link>
+      <g:image_link>https://www.fof.dk/media/vizlpmwo/sy-lynlaas_1200x1200_aarhus_2.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>635.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Syning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Aarhus</g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
@@ -16920,28 +16850,6 @@
       <g:internal_label>['Aarhus C']</g:internal_label>
     </item>
 <item>
-      <g:id>AAR-435019</g:id>
-      <g:title><![CDATA[Ve-træning]]></g:title>
-      <g:description><![CDATA[Tag til ve-træning ved FOF Aftenskolen Aarhus og forbered dig på fødslen ved at lære at tackle dine veer. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ve-traening?holdnr=435019</g:link>
-      <g:image_link>https://www.fof.dk/media/tinlo44g/vetraening_5_1200x1200-aarhus.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aarhus</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Fødselsforberedelse</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Fødselsforberedelse</g:custom_label_2>
-      <g:custom_label_4>Aarhus</g:custom_label_4>
-      <g:start_date>2027-06-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
-    </item>
-<item>
       <g:id>AAR-439118</g:id>
       <g:title><![CDATA[Blid Iyengar yoga - sommerhold (hensyntagende)]]></g:title>
       <g:description><![CDATA[Kom med på et yogakursus som tager udgangspunkt i klassisk Iyengar yoga - en metodisk og detaljeret yogaform | FOF Aftenskolen Aarhus]]></g:description>
@@ -16962,6 +16870,28 @@
       <g:start_date>2027-06-01T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Aarhus C']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAR-435019</g:id>
+      <g:title><![CDATA[Ve-træning]]></g:title>
+      <g:description><![CDATA[Tag til ve-træning ved FOF Aftenskolen Aarhus og forbered dig på fødslen ved at lære at tackle dine veer. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aarhus/ve-traening?holdnr=435019</g:link>
+      <g:image_link>https://www.fof.dk/media/tinlo44g/vetraening_5_1200x1200-aarhus.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>195.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aarhus</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Fødselsforberedelse</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Fødselsforberedelse</g:custom_label_2>
+      <g:custom_label_4>Aarhus</g:custom_label_4>
+      <g:start_date>2027-06-01T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Korte kurser</g:custom_label_3>
+      <g:internal_label>['Korte kurser','Aarhus C']</g:internal_label>
     </item>
 <item>
       <g:id>AAR-435096</g:id>
