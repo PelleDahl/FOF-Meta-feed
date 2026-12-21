@@ -6,28 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Djursland</description>
 <language>da-DK</language>
 <item>
-      <g:id>DJU-271213</g:id>
-      <g:title><![CDATA[Hatha yoga for mænd - Grenaa]]></g:title>
-      <g:description><![CDATA[Gå til hatha yoga for mænd i Grenaa. Opbyg styrke, smidighed og balance i et trygt mandehold med åndedræt og afspænding. Tilmeld dig hos FOF Djursland i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/hatha-yoga-for-maend-grenaa?holdnr=271213</g:link>
-      <g:image_link>https://www.fof.dk/media/foljlauh/hatha-yoga-maend-grenaa-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1055.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Grenaa</g:custom_label_4>
-      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Grenaa','Bevægelse','Yoga','Herrehold']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-271232</g:id>
       <g:title><![CDATA[Mandehold - grundøvelser og afspænding - Ørum Djurs]]></g:title>
       <g:description><![CDATA[Kom på mandehold med grundøvelser og afspænding i Ørum Aktiv Center. Funktionel træning med styrke, puls og smidighed – for mænd i alle aldre hos FOF Djursland]]></g:description>
@@ -48,6 +26,28 @@
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
       <g:internal_label>['Starter snart','Ørum','Bevægelse','Bevægelse og afspænding','Herrehold','Ørum Djurs']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-271213</g:id>
+      <g:title><![CDATA[Hatha yoga for mænd - Grenaa]]></g:title>
+      <g:description><![CDATA[Gå til hatha yoga for mænd i Grenaa. Opbyg styrke, smidighed og balance i et trygt mandehold med åndedræt og afspænding. Tilmeld dig hos FOF Djursland i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/hatha-yoga-for-maend-grenaa?holdnr=271213</g:link>
+      <g:image_link>https://www.fof.dk/media/foljlauh/hatha-yoga-maend-grenaa-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1055.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Grenaa</g:custom_label_4>
+      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Grenaa','Bevægelse','Yoga','Herrehold']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271209</g:id>
@@ -487,7 +487,7 @@
       <g:custom_label_4>Kolind</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Kolind','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+      <g:internal_label>['Starter snart','Få pladser','Kolind','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271245</g:id>
@@ -706,8 +706,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Kreative fag','Keramik']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Ebeltoft','Kreative fag','Keramik']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273845</g:id>
@@ -728,8 +728,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Grenaa','Hornslet','Hensyntagende','Musik og sang']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Ebeltoft','Grenaa','Hornslet','Hensyntagende','Musik og sang']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273955</g:id>
@@ -751,7 +751,7 @@
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271388</g:id>
@@ -773,7 +773,7 @@
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Bevægelse i vand']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Grenaa','Bevægelse i vand']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271305</g:id>
@@ -795,7 +795,7 @@
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Hensyntagende','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Grenaa','Hensyntagende','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273226</g:id>
@@ -817,29 +817,7 @@
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Rønde','Mols','Bevægelse','Yoga']</g:internal_label>
-    </item>
-<item>
-      <g:id>DJU-273958</g:id>
-      <g:title><![CDATA[Kompenserende svømning - Tirstrup]]></g:title>
-      <g:description><![CDATA[Deltag i skånsom træning i varmt vand for borgere med særlige behov. Kompenserende svømning lindrer smerter, styrker kroppen og øger bevægelsesfriheden. Undervisning ved erfaren Halliwick-instruktør.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/kompenserende-svoemning-tirstrup?holdnr=273958</g:link>
-      <g:image_link>https://www.fof.dk/media/ebobqoye/kompenserende-svoemning-bevaegelseshaemmede-tirstrup-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Ebeltoft</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Rønde','Mols','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273961</g:id>
@@ -861,7 +839,29 @@
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Ebeltoft','Kreative fag','Male- og tegnekurser']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Grenaa','Ebeltoft','Kreative fag','Male- og tegnekurser']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273958</g:id>
+      <g:title><![CDATA[Kompenserende svømning - Tirstrup]]></g:title>
+      <g:description><![CDATA[Deltag i skånsom træning i varmt vand for borgere med særlige behov. Kompenserende svømning lindrer smerter, styrker kroppen og øger bevægelsesfriheden. Undervisning ved erfaren Halliwick-instruktør.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/kompenserende-svoemning-tirstrup?holdnr=273958</g:link>
+      <g:image_link>https://www.fof.dk/media/ebobqoye/kompenserende-svoemning-bevaegelseshaemmede-tirstrup-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Ebeltoft</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser</g:custom_label_3>
+      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271361</g:id>
@@ -883,7 +883,7 @@
       <g:custom_label_4>Auning</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Auning','Bevægelse','Bevægelse i vand']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Auning','Bevægelse','Bevægelse i vand']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273203</g:id>
@@ -904,8 +904,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hornslet</g:custom_label_3>
-      <g:internal_label>['Hornslet','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Hornslet','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273956</g:id>
@@ -927,7 +927,7 @@
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273957</g:id>
@@ -949,7 +949,7 @@
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271382</g:id>
@@ -970,8 +970,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Grenaa</g:custom_label_3>
-      <g:internal_label>['Grenaa','Bevægelse i vand']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Grenaa','Bevægelse i vand']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271241</g:id>
@@ -992,8 +992,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Gjerrild</g:custom_label_3>
-      <g:internal_label>['Gjerrild','Hensyntagende','Bevægelse','Yoga','Qigong','Grenaa']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Gjerrild','Hensyntagende','Bevægelse','Yoga','Qigong','Grenaa']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273262</g:id>
@@ -1015,7 +1015,7 @@
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Hornslet','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Hornslet','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271355</g:id>
@@ -1037,7 +1037,7 @@
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Bevægelse i vand']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Grenaa','Bevægelse i vand']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273279</g:id>
@@ -1058,8 +1058,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rønde</g:custom_label_3>
-      <g:internal_label>['Rønde','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Rønde','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271331</g:id>
@@ -1081,7 +1081,7 @@
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Gjerrild','Hensyntagende','Bevægelse','Yoga','Qigong','Grenaa']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Gjerrild','Hensyntagende','Bevægelse','Yoga','Qigong','Grenaa']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273846</g:id>
@@ -1102,8 +1102,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Grenaa','Hornslet','Hensyntagende','Musik og sang']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Ebeltoft','Grenaa','Hornslet','Hensyntagende','Musik og sang']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271226</g:id>
@@ -1590,6 +1590,28 @@
       <g:internal_label>['Grenaa','Hensyntagende','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
+      <g:id>DJU-273840</g:id>
+      <g:title><![CDATA[Syng sammen i Rønde]]></g:title>
+      <g:description><![CDATA[Syng sammen i Rønde. Kor med fokus på sangglæde, fællesskab og let korsang – for alle uanset erfaring hos FOF Djursland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/syng-sammen-roende?holdnr=273840</g:link>
+      <g:image_link>https://www.fof.dk/media/yzpd34es/noder-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>900.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
+      <g:custom_label_4>Rønde</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Rønde</g:custom_label_3>
+      <g:internal_label>['Rønde','Musik og sang']</g:internal_label>
+    </item>
+<item>
       <g:id>DJU-271341</g:id>
       <g:title><![CDATA[Blid hensyntagende yoga - Ørsted]]></g:title>
       <g:description><![CDATA[Gå til blid hensyntagende yoga i Ørsted. Blid og skånsom yoga med individuel støtte, åndedræt og afspænding – trygt hold hos FOF Djursland.]]></g:description>
@@ -1632,28 +1654,6 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Grenaa</g:custom_label_3>
       <g:internal_label>['Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners']</g:internal_label>
-    </item>
-<item>
-      <g:id>DJU-273840</g:id>
-      <g:title><![CDATA[Syng sammen i Rønde]]></g:title>
-      <g:description><![CDATA[Syng sammen i Rønde. Kor med fokus på sangglæde, fællesskab og let korsang – for alle uanset erfaring hos FOF Djursland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/syng-sammen-roende?holdnr=273840</g:link>
-      <g:image_link>https://www.fof.dk/media/yzpd34es/noder-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>900.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Kor og fællessang</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Kor og fællessang</g:custom_label_2>
-      <g:custom_label_4>Rønde</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rønde</g:custom_label_3>
-      <g:internal_label>['Rønde','Musik og sang']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273290</g:id>
@@ -1854,28 +1854,6 @@
       <g:internal_label>['Få pladser','Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273131</g:id>
-      <g:title><![CDATA[Fransk - øvede - Ebeltoft]]></g:title>
-      <g:description><![CDATA[Tag dine franskfærdigheder til næste niveau med vores sprogkursus for øvede hos FOF Djursland. Vælg mellem Grenaa eller Ebeltoft som din studielokation, og dyk ned i en verden af sprog og kultur.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/fransk-oevede-ebeltoft-grenaa?holdnr=273131</g:link>
-      <g:image_link>https://www.fof.dk/media/d1aovrao/fransk-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1255.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Fransk</g:custom_label_2>
-      <g:custom_label_4>Ebeltoft</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Grenaa','Sproghold','Fransk']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273345</g:id>
       <g:title><![CDATA[Effektiv kropstræning - Ebeltoft]]></g:title>
       <g:description><![CDATA[Bliv stærk og smidig med effektiv kropstræning i Ebeltoft. Funktionel træning med puls, variation og god energi – for alle niveauer hos FOF Djursland]]></g:description>
@@ -1896,6 +1874,28 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
       <g:internal_label>['Få pladser','Ebeltoft','Hensyntagende','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273131</g:id>
+      <g:title><![CDATA[Fransk - øvede - Ebeltoft]]></g:title>
+      <g:description><![CDATA[Tag dine franskfærdigheder til næste niveau med vores sprogkursus for øvede hos FOF Djursland. Vælg mellem Grenaa eller Ebeltoft som din studielokation, og dyk ned i en verden af sprog og kultur.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/fransk-oevede-ebeltoft-grenaa?holdnr=273131</g:link>
+      <g:image_link>https://www.fof.dk/media/d1aovrao/fransk-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1255.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Ebeltoft</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Ebeltoft</g:custom_label_3>
+      <g:internal_label>['Ebeltoft','Grenaa','Sproghold','Fransk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273157</g:id>
@@ -2184,28 +2184,6 @@
       <g:internal_label>['Hornslet','Bevægelse','Pilates']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-271314</g:id>
-      <g:title><![CDATA[Mensendieck - øvede]]></g:title>
-      <g:description><![CDATA[Træn Mensendieck hos FOF Djursland i Ørum og få en stærk, stabil krop med god holdning. Anatomisk korrekt træning for både begyndere og øvede.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mensendieck-oerum?holdnr=271314</g:link>
-      <g:image_link>https://www.fof.dk/media/mhmdvaa3/mensendieck-oerum-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1145.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Ørum Djurs</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Ørum','Hensyntagende','Bevægelse','Bevægelse og afspænding','Ørum Djurs']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273379</g:id>
       <g:title><![CDATA[Bevægelse i varmt vand - Tirstrup]]></g:title>
       <g:description><![CDATA[Styrk din krop og forbedr din fysiske form på vores varmt-vands-hold hos FOF Djursland i Tirstrup. Oplev glæden ved at træne i det varme vand, hvor musklerne kan arbejde effektivt uden belastning.]]></g:description>
@@ -2226,6 +2204,28 @@
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Tirstrup</g:custom_label_3>
       <g:internal_label>['Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-271314</g:id>
+      <g:title><![CDATA[Mensendieck - øvede]]></g:title>
+      <g:description><![CDATA[Træn Mensendieck hos FOF Djursland i Ørum og få en stærk, stabil krop med god holdning. Anatomisk korrekt træning for både begyndere og øvede.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mensendieck-oerum?holdnr=271314</g:link>
+      <g:image_link>https://www.fof.dk/media/mhmdvaa3/mensendieck-oerum-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1145.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Ørum Djurs</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser</g:custom_label_3>
+      <g:internal_label>['Få pladser','Ørum','Hensyntagende','Bevægelse','Bevægelse og afspænding','Ørum Djurs']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273105</g:id>
@@ -2338,28 +2338,6 @@
       <g:internal_label>['Ebeltoft','Grenaa','Sproghold','Fransk']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273245</g:id>
-      <g:title><![CDATA[Hatha yoga - Thorsager - Gratis prøvegang]]></g:title>
-      <g:description><![CDATA[Gå til hatha yoga i Ryomgård, Mørke, Thorsager og Grenaa og få mere styrke, ro og mentalt overskud. Klassisk yoga med åndedræt og afspænding hos FOF Djursland.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/hatha-yoga-ryomgaard-moerke-thorsager-grenaa?holdnr=273245</g:link>
-      <g:image_link>https://www.fof.dk/media/ywdga5q5/hatha-yoga-ryomgaard-roende-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Rønde</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Prøvegang</g:custom_label_3>
-      <g:internal_label>['Prøvegang','Nyhed','Mørke','Ryomgård','Grenaa','Thorsager','Bevægelse','Yoga','Rønde']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273351</g:id>
       <g:title><![CDATA[Yoga med hensyn - Mørke ]]></g:title>
       <g:description><![CDATA[Gå til yoga med hensyn i Mørke. Blid og tilpasset yoga ved sygdom og skavanker med fokus på åndedræt og dyb afspænding hos FOF Djursland.]]></g:description>
@@ -2380,6 +2358,28 @@
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
       <g:internal_label>['Få pladser','Mørke','Hensyntagende','Bevægelse','Yoga']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273245</g:id>
+      <g:title><![CDATA[Hatha yoga - Thorsager - Gratis prøvegang]]></g:title>
+      <g:description><![CDATA[Gå til hatha yoga i Ryomgård, Mørke, Thorsager og Grenaa og få mere styrke, ro og mentalt overskud. Klassisk yoga med åndedræt og afspænding hos FOF Djursland.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/hatha-yoga-ryomgaard-moerke-thorsager-grenaa?holdnr=273245</g:link>
+      <g:image_link>https://www.fof.dk/media/ywdga5q5/hatha-yoga-ryomgaard-roende-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Rønde</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Prøvegang</g:custom_label_3>
+      <g:internal_label>['Prøvegang','Nyhed','Mørke','Ryomgård','Grenaa','Thorsager','Bevægelse','Yoga','Rønde']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271271</g:id>
@@ -2646,28 +2646,6 @@
       <g:internal_label>['Prøvegang','Nyhed','Mørke','Ryomgård','Grenaa','Thorsager','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273328</g:id>
-      <g:title><![CDATA[MediYoga - Vrinners]]></g:title>
-      <g:description><![CDATA[Find balance og styrke gennem vores MediYoga klasser hos FOF Djursland. MediYoga kombinerer yoga og medicinsk viden for at fremme kropslig og mental sundhed. Vi har hold i Grenaa, Ebeltoft og Vrinners]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mediyoga-fof-djursland-ebeltoft-grenaa-vrinners?holdnr=273328</g:link>
-      <g:image_link>https://www.fof.dk/media/qpspdyoz/mediyoga-ebeltoft-grenaa-feldballe-fof-djursland-av.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1730.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Knebel</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners','Knebel']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273970</g:id>
       <g:title><![CDATA[Kompenserende Mediyoga - Ebeltoft]]></g:title>
       <g:description><![CDATA[MediYoga kombinerer åndedræt, bevægelse og fokus for at skabe helhed i krop og sind. En rolig yogaform for alle, uanset udgangspunkt. Gratis undervisning for borgere i Syddjurs Kommune med særlige behov.]]></g:description>
@@ -2688,6 +2666,28 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
       <g:internal_label>['Få pladser','Ebeltoft','Bevægelse','Yoga','Hensyntagende']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273328</g:id>
+      <g:title><![CDATA[MediYoga - Vrinners]]></g:title>
+      <g:description><![CDATA[Find balance og styrke gennem vores MediYoga klasser hos FOF Djursland. MediYoga kombinerer yoga og medicinsk viden for at fremme kropslig og mental sundhed. Vi har hold i Grenaa, Ebeltoft og Vrinners]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mediyoga-fof-djursland-ebeltoft-grenaa-vrinners?holdnr=273328</g:link>
+      <g:image_link>https://www.fof.dk/media/qpspdyoz/mediyoga-ebeltoft-grenaa-feldballe-fof-djursland-av.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1730.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Knebel</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser</g:custom_label_3>
+      <g:internal_label>['Få pladser','Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners','Knebel']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273418</g:id>

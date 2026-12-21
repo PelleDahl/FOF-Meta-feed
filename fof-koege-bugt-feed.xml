@@ -47,7 +47,7 @@
       <g:custom_label_4>Hårlev</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Stevns</g:custom_label_3>
-      <g:internal_label>['Stevns','Forår','900','Hensyntagende','Hårlev']</g:internal_label>
+      <g:internal_label>['Stevns','Forår','900','Starter snart','Hensyntagende','Hårlev']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53501</g:id>
@@ -69,7 +69,7 @@
       <g:custom_label_4>Hårlev</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Stevns</g:custom_label_3>
-      <g:internal_label>['Stevns','Forår','800','Hensyntagende','Partnerskab','Hårlev']</g:internal_label>
+      <g:internal_label>['Stevns','Forår','800','Starter snart','Hensyntagende','Partnerskab','Hårlev']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52883</g:id>
@@ -226,28 +226,6 @@
       <g:internal_label>['Køge','Forår']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52346</g:id>
-      <g:title><![CDATA[Yin yoga ]]></g:title>
-      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52346</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1540.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Roskilde</g:custom_label_4>
-      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Roskilde','Weekend']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52221</g:id>
       <g:title><![CDATA[Herregod Yoga]]></g:title>
       <g:description><![CDATA[ Vores kursus i yoga for mænd er for dig, der gerne vil dyrke yoga på mandehold på Stevns. Herrego' yoga i Roskilde, Strøby, Hårlev, Greve og Køge. Fordi du fortjener en ugentlig times yoga, mand!]]></g:description>
@@ -268,6 +246,28 @@
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Roskilde']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52346</g:id>
+      <g:title><![CDATA[Yin yoga ]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52346</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1540.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Roskilde</g:custom_label_4>
+      <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Roskilde','Weekend']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-5220</g:id>
@@ -1106,28 +1106,6 @@
       <g:internal_label>['Forår','Egedal','Weekend','Smørum']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52224</g:id>
-      <g:title><![CDATA[Yin Yoga]]></g:title>
-      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52224</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1342.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Stenløse</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-53668</g:id>
       <g:title><![CDATA[Klaver på alle niveauer]]></g:title>
       <g:description><![CDATA[Lær at spille klaver, det er aldrig for sent. Deltag i klaverundervisning hos FOF Køge Bugt. Lær at spille klassiske og rytmiske stykker, nodelære, fingersætning og akkordopbygning. Undervisning for alle niveauer – nybegynder til øvet. Tilmeld dig i dag og (gen)opdag glæden ved musik!]]></g:description>
@@ -1148,6 +1126,28 @@
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Køge']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-52224</g:id>
+      <g:title><![CDATA[Yin Yoga]]></g:title>
+      <g:description><![CDATA[En ugentlig times forkælelse med dygtige undervisere og trygge hold.. Vi har plads til alle kroppe og niveauer. Du kan gå til yin yoga i Roskilde, Køge. Greve, Egedal, Stevns og Ishøj.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yin-yoga?holdnr=52224</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1342.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Stenløse</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Egedal','Weekend','Stenløse']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52894</g:id>
@@ -2866,11 +2866,11 @@
       <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52227</g:id>
-      <g:title><![CDATA[Yoga for alle - Greve]]></g:title>
-      <g:description><![CDATA[Dygtige undervisere, trygge hold i dejlige lokaler. Dyrk hatha yoga med FOF Køge Bugt i ni kommuner på Sjælland. Vi har mange hold i 2026 og endnu flere på vej, ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hatha-yoga?holdnr=52227</g:link>
-      <g:image_link>https://www.fof.dk/media/wxzkblvf/yoga-fof-aftenskolen-19.jpg?width=1200</g:image_link>
+      <g:id>KOE-52229</g:id>
+      <g:title><![CDATA[Yoga for mænd - Greve]]></g:title>
+      <g:description><![CDATA[ Vores kursus i yoga for mænd er for dig, der gerne vil dyrke yoga på mandehold på Stevns. Herrego' yoga i Roskilde, Strøby, Hårlev, Greve og Køge. Fordi du fortjener en ugentlig times yoga, mand!]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-for-maend?holdnr=52229</g:link>
+      <g:image_link>https://www.fof.dk/media/ur2c0c55/yoga-fof-aftenskolen-22.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1060.00 DKK</g:price>
@@ -2888,11 +2888,11 @@
       <g:internal_label>['Forår','Greve']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-52229</g:id>
-      <g:title><![CDATA[Yoga for mænd - Greve]]></g:title>
-      <g:description><![CDATA[ Vores kursus i yoga for mænd er for dig, der gerne vil dyrke yoga på mandehold på Stevns. Herrego' yoga i Roskilde, Strøby, Hårlev, Greve og Køge. Fordi du fortjener en ugentlig times yoga, mand!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/yoga-for-maend?holdnr=52229</g:link>
-      <g:image_link>https://www.fof.dk/media/ur2c0c55/yoga-fof-aftenskolen-22.jpg?width=1200</g:image_link>
+      <g:id>KOE-52227</g:id>
+      <g:title><![CDATA[Yoga for alle - Greve]]></g:title>
+      <g:description><![CDATA[Dygtige undervisere, trygge hold i dejlige lokaler. Dyrk hatha yoga med FOF Køge Bugt i ni kommuner på Sjælland. Vi har mange hold i 2026 og endnu flere på vej, ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/hatha-yoga?holdnr=52227</g:link>
+      <g:image_link>https://www.fof.dk/media/wxzkblvf/yoga-fof-aftenskolen-19.jpg?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
       <g:price>1060.00 DKK</g:price>

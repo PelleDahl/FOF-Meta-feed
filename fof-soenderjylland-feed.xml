@@ -289,7 +289,7 @@
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev']</g:internal_label>
+      <g:internal_label>['Haderslev','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271805</g:id>
@@ -311,7 +311,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg','Hensyntagende']</g:internal_label>
+      <g:internal_label>['Sønderborg','Starter snart','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271342</g:id>
@@ -333,7 +333,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg','Motion']</g:internal_label>
+      <g:internal_label>['Sønderborg','Starter snart','Motion']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271650</g:id>
@@ -355,7 +355,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Ana Maria</g:custom_label_3>
-      <g:internal_label>['Ana Maria','Sønderborg']</g:internal_label>
+      <g:internal_label>['Ana Maria','Sønderborg','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271355</g:id>
@@ -376,7 +376,30 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Gråsten</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Gråsten']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Gråsten']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271478</g:id>
+      <g:title><![CDATA[Krop og bevægelse]]></g:title>
+      <g:description><![CDATA[Deltag i træning hos FOF Sønderjylland. Få styrket krop, forbedret smidighed, bedre kropsholdning og mental ro i et trygt og inspirerende fællesskab.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/krop-og-bevaegelse?holdnr=1271478</g:link>
+      <g:image_link>https://www.fof.dk/media/u2ib0tye/krop-bevaegelse-motion-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>785.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
+      <g:custom_label_4>Gråsten</g:custom_label_4>
+      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Gråsten']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271133</g:id>
@@ -398,28 +421,7 @@
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bjerggade</g:custom_label_3>
-      <g:internal_label>['Bjerggade','Aabenraa','Nyhed','Motion']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-1271478</g:id>
-      <g:title><![CDATA[Krop og bevægelse]]></g:title>
-      <g:description><![CDATA[Deltag i træning hos FOF Sønderjylland. Få styrket krop, forbedret smidighed, bedre kropsholdning og mental ro i et trygt og inspirerende fællesskab.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/krop-og-bevaegelse?holdnr=1271478</g:link>
-      <g:image_link>https://www.fof.dk/media/u2ib0tye/krop-bevaegelse-motion-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>785.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Styrke- og konditionstræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
-      <g:custom_label_4>Gråsten</g:custom_label_4>
-      <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Gråsten']</g:internal_label>
+      <g:internal_label>['Bjerggade','Aabenraa','Nyhed','Starter snart','Motion']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271807</g:id>
@@ -441,7 +443,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg','Hensyntagende']</g:internal_label>
+      <g:internal_label>['Sønderborg','Starter snart','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271336</g:id>
@@ -463,7 +465,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg','Motion']</g:internal_label>
+      <g:internal_label>['Sønderborg','Starter snart','Motion']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271357</g:id>
@@ -485,7 +487,7 @@
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg']</g:internal_label>
+      <g:internal_label>['Sønderborg','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271363</g:id>
@@ -1235,28 +1237,6 @@
       <g:internal_label>['Sønderborg','Familiehold']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271402</g:id>
-      <g:title><![CDATA[Varmtvandsundervisning]]></g:title>
-      <g:description><![CDATA[ Kombiner opvarmning, styrke, balance og udstrækning i varmt vand. Effektiv og afvekslende varmtvandstræning for hele kroppen. Se mere hos FOF Sønderjylland. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/varmtvandsundervisning-nordborg?holdnr=1271402</g:link>
-      <g:image_link>https://www.fof.dk/media/1sllyjst/varmtvandsbassin.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1055.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Nordborg</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Nordborg']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271611</g:id>
       <g:title><![CDATA[Tysk for lidt øvede A2-B2]]></g:title>
       <g:description><![CDATA[ Lær tysk hos FOF Sønderjylland. Kurser for begyndere, let øvede og turisttysk i Sønderborg. Tryg undervisning i sprog og kultur. Tilmeld dig i dag.]]></g:description>
@@ -1277,6 +1257,28 @@
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
       <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271402</g:id>
+      <g:title><![CDATA[Varmtvandsundervisning]]></g:title>
+      <g:description><![CDATA[ Kombiner opvarmning, styrke, balance og udstrækning i varmt vand. Effektiv og afvekslende varmtvandstræning for hele kroppen. Se mere hos FOF Sønderjylland. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/varmtvandsundervisning-nordborg?holdnr=1271402</g:link>
+      <g:image_link>https://www.fof.dk/media/1sllyjst/varmtvandsbassin.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1055.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Nordborg</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Motion</g:custom_label_3>
+      <g:internal_label>['Motion','Nordborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271725</g:id>
@@ -2316,28 +2318,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-3270737</g:id>
-      <g:title><![CDATA[Guitarspil]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar i hyggelige rammer. Akkorder, fingerspil, sange og spilleglæde – uanset erfaring. Se mere og tilmeld dig på hjemmesiden.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/guitarundervisning?holdnr=3270737</g:link>
-      <g:image_link>https://www.fof.dk/media/vmwhhtkj/guitar.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1125.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Vojens</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev','Vojens']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271666</g:id>
       <g:title><![CDATA[Kinesisk for nybegyndere A0-A1]]></g:title>
       <g:description><![CDATA[ Lær kinesisk hos FOF Sønderjylland. Kurser i Sønderborg for begyndere og øvede. Tryg undervisning i sprog og kultur. Tilmeld dig i dag.]]></g:description>
@@ -2358,6 +2338,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
       <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-3270737</g:id>
+      <g:title><![CDATA[Guitarspil]]></g:title>
+      <g:description><![CDATA[Lær at spille guitar i hyggelige rammer. Akkorder, fingerspil, sange og spilleglæde – uanset erfaring. Se mere og tilmeld dig på hjemmesiden.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/guitarundervisning?holdnr=3270737</g:link>
+      <g:image_link>https://www.fof.dk/media/vmwhhtkj/guitar.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1125.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Vojens</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Haderslev</g:custom_label_3>
+      <g:internal_label>['Haderslev','Vojens']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3270738</g:id>
@@ -2910,28 +2912,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Nyhed','Julegave','Sønderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271565</g:id>
-      <g:title><![CDATA[Tegne- og akrylmalekursus - let øvede og øvede]]></g:title>
-      <g:description><![CDATA[Lær at tegne og male, udforsk stilleben, landskaber og egne projekter med individuel vejledning og inspiration i et kreativt fællesskab. Se mere og tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tegne-og-akrylmalekursus?holdnr=1271565</g:link>
-      <g:image_link>https://www.fof.dk/media/niibifyp/6.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1525.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Malekurser</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-3271849</g:id>
       <g:title><![CDATA[Mensendieck]]></g:title>
       <g:description><![CDATA[Lær Mensendieck på små hold med fokus på holdning, styrke, smidighed og kropsbevidsthed. Start din træning i dag. Se mere og tilmeld dig i dag. ]]></g:description>
@@ -2952,6 +2932,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
       <g:internal_label>['Haderslev','Motion','Hensyntagende','Gram']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271565</g:id>
+      <g:title><![CDATA[Tegne- og akrylmalekursus - let øvede og øvede]]></g:title>
+      <g:description><![CDATA[Lær at tegne og male, udforsk stilleben, landskaber og egne projekter med individuel vejledning og inspiration i et kreativt fællesskab. Se mere og tilmeld dig her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tegne-og-akrylmalekursus?holdnr=1271565</g:link>
+      <g:image_link>https://www.fof.dk/media/niibifyp/6.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1525.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Malekurser</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sønderborg</g:custom_label_3>
+      <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271597</g:id>
