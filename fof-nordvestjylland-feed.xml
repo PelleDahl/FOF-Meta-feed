@@ -24,7 +24,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2026-12-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271870</g:id>
@@ -45,7 +46,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271170</g:id>
@@ -66,7 +68,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271173</g:id>
@@ -87,28 +90,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
-    </item>
-<item>
-      <g:id>NVJ-271304</g:id>
-      <g:title><![CDATA[Pilates for alle - Holstebro]]></g:title>
-      <g:description><![CDATA[Pilates for alle i Holstebro, der gerne vil godt i gang og forstå grundprincipperne, FOF Nordvestjylland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-nordvestjylland/pilates-for-alle-holstebro?holdnr=271304</g:link>
-      <g:image_link>https://www.fof.dk/media/4g4jdtbf/pilates1200x1200.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>855.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Nordvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Holstebro</g:custom_label_4>
-      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271120</g:id>
@@ -129,7 +112,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271310</g:id>
@@ -150,8 +134,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Motion','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271407</g:id>
@@ -172,8 +156,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271124</g:id>
@@ -194,7 +178,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271406</g:id>
@@ -215,8 +200,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271402</g:id>
@@ -237,8 +222,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271340</g:id>
@@ -259,7 +244,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271431</g:id>
@@ -280,7 +266,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271121</g:id>
@@ -301,7 +288,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271432</g:id>
@@ -322,7 +310,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271433</g:id>
@@ -343,7 +332,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271401</g:id>
@@ -364,8 +354,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271430</g:id>
@@ -386,7 +376,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271103</g:id>
@@ -407,7 +398,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271126</g:id>
@@ -428,7 +420,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271330</g:id>
@@ -449,7 +442,8 @@
       <g:custom_label_2>Motion for gravide</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271130</g:id>
@@ -470,8 +464,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271122</g:id>
@@ -492,7 +486,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271301</g:id>
@@ -513,7 +508,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271190</g:id>
@@ -535,8 +531,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271154</g:id>
@@ -557,8 +553,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Motion','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271155</g:id>
@@ -579,8 +575,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Motion','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271410</g:id>
@@ -601,8 +597,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271191</g:id>
@@ -624,8 +620,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271422</g:id>
@@ -646,7 +642,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271423</g:id>
@@ -667,7 +664,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271222</g:id>
@@ -688,8 +686,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Sprog','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271421</g:id>
@@ -710,7 +708,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271420</g:id>
@@ -731,7 +730,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271231</g:id>
@@ -752,7 +752,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271221</g:id>
@@ -773,7 +774,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271104</g:id>
@@ -794,7 +796,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271920</g:id>
@@ -815,7 +818,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271921</g:id>
@@ -836,7 +840,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271232</g:id>
@@ -857,8 +862,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Sprog','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271230</g:id>
@@ -879,8 +884,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Sprog','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271500</g:id>
@@ -901,7 +906,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271462</g:id>
@@ -922,7 +928,8 @@
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271501</g:id>
@@ -943,7 +950,8 @@
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271460</g:id>
@@ -964,7 +972,8 @@
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271461</g:id>
@@ -985,7 +994,8 @@
       <g:custom_label_2>Motion, dans og drama</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271415</g:id>
@@ -1006,7 +1016,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271315</g:id>
@@ -1027,7 +1038,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271133</g:id>
@@ -1048,7 +1060,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271399</g:id>
@@ -1069,8 +1082,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271350</g:id>
@@ -1091,7 +1104,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271316</g:id>
@@ -1112,7 +1126,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271132</g:id>
@@ -1133,7 +1148,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271720</g:id>
@@ -1154,7 +1170,8 @@
       <g:custom_label_2>Madfællesskab</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271317</g:id>
@@ -1175,7 +1192,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271331</g:id>
@@ -1196,7 +1214,8 @@
       <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271318</g:id>
@@ -1217,7 +1236,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271560</g:id>
@@ -1238,7 +1258,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271351</g:id>
@@ -1259,7 +1280,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271210</g:id>
@@ -1280,7 +1302,8 @@
       <g:custom_label_2>Tysk</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271160</g:id>
@@ -1301,7 +1324,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271020</g:id>
@@ -1343,7 +1367,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271710</g:id>
@@ -1364,28 +1389,8 @@
       <g:custom_label_2>Bagning og søde sager</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
-    </item>
-<item>
-      <g:id>NVJ-271250</g:id>
-      <g:title><![CDATA[Kinesisk for begyndere - NYHED - Holstebro]]></g:title>
-      <g:description><![CDATA[Lær at tale kinesisk fra bunden, få indblik i den kinesiske kultur og traditioner hos FOF Nordvestjylland i Holstebro]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-nordvestjylland/kinesisk-for-begyndere-holstebro?holdnr=271250</g:link>
-      <g:image_link>https://www.fof.dk/media/4ejj2bem/kinesisk1200x1200.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1070.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Nordvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Kinesisk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Kinesisk</g:custom_label_2>
-      <g:custom_label_4>Holstebro</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271200</g:id>
@@ -1406,7 +1411,30 @@
       <g:custom_label_2>Engelsk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
+    </item>
+<item>
+      <g:id>NVJ-271250</g:id>
+      <g:title><![CDATA[Kinesisk for begyndere - NYHED - Holstebro]]></g:title>
+      <g:description><![CDATA[Lær at tale kinesisk fra bunden, få indblik i den kinesiske kultur og traditioner hos FOF Nordvestjylland i Holstebro]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-nordvestjylland/kinesisk-for-begyndere-holstebro?holdnr=271250</g:link>
+      <g:image_link>https://www.fof.dk/media/4ejj2bem/kinesisk1200x1200.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1070.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Nordvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Kinesisk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Kinesisk</g:custom_label_2>
+      <g:custom_label_4>Holstebro</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271352</g:id>
@@ -1427,7 +1455,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271201</g:id>
@@ -1448,7 +1477,8 @@
       <g:custom_label_2>Engelsk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271235</g:id>
@@ -1469,8 +1499,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Sprog','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271822</g:id>
@@ -1491,7 +1521,8 @@
       <g:custom_label_2>Computer og smartphone</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271211</g:id>
@@ -1512,7 +1543,8 @@
       <g:custom_label_2>Tysk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271650</g:id>
@@ -1533,7 +1565,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271319</g:id>
@@ -1554,7 +1587,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271651</g:id>
@@ -1575,7 +1609,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271531</g:id>
@@ -1596,7 +1631,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Bækmarksbro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Bækmarksbro']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Bækmarksbro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271652</g:id>
@@ -1617,7 +1653,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271242</g:id>
@@ -1638,8 +1675,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Sprog','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271530</g:id>
@@ -1660,7 +1697,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Bækmarksbro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Bækmarksbro']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Bækmarksbro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271240</g:id>
@@ -1681,7 +1719,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271241</g:id>
@@ -1702,8 +1741,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Sprog','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271353</g:id>
@@ -1724,7 +1763,8 @@
       <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271001</g:id>
@@ -1745,7 +1785,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271002</g:id>
@@ -1766,7 +1807,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271000</g:id>
@@ -1787,7 +1829,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-01-29T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271176</g:id>
@@ -1808,7 +1851,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-01-30T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271703</g:id>
@@ -1829,7 +1873,8 @@
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-04T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271320</g:id>
@@ -1850,7 +1895,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-06T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271872</g:id>
@@ -1871,7 +1917,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271177</g:id>
@@ -1892,7 +1939,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271873</g:id>
@@ -1913,7 +1961,30 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
+    </item>
+<item>
+      <g:id>NVJ-271304</g:id>
+      <g:title><![CDATA[Pilates for alle - Holstebro]]></g:title>
+      <g:description><![CDATA[Pilates for alle i Holstebro, der gerne vil godt i gang og forstå grundprincipperne, FOF Nordvestjylland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-nordvestjylland/pilates-for-alle-holstebro?holdnr=271304</g:link>
+      <g:image_link>https://www.fof.dk/media/4g4jdtbf/pilates1200x1200.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>345.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Nordvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Holstebro</g:custom_label_4>
+      <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271426</g:id>
@@ -1934,7 +2005,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271424</g:id>
@@ -1955,7 +2027,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271425</g:id>
@@ -1976,7 +2049,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271427</g:id>
@@ -1997,7 +2071,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271125</g:id>
@@ -2018,7 +2093,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271436</g:id>
@@ -2039,7 +2115,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271439</g:id>
@@ -2060,7 +2137,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271127</g:id>
@@ -2081,7 +2159,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271438</g:id>
@@ -2102,7 +2181,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271437</g:id>
@@ -2123,7 +2203,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271435</g:id>
@@ -2144,7 +2225,8 @@
       <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271341</g:id>
@@ -2165,7 +2247,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271334</g:id>
@@ -2186,7 +2269,8 @@
       <g:custom_label_2>Efterfødselstræning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271010</g:id>
@@ -2207,7 +2291,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271123</g:id>
@@ -2228,7 +2313,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271821</g:id>
@@ -2249,7 +2335,8 @@
       <g:custom_label_2>Hjemmeside og it-programmer</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-24T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271704</g:id>
@@ -2270,7 +2357,8 @@
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271332</g:id>
@@ -2291,7 +2379,8 @@
       <g:custom_label_2>Motion for gravide</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271161</g:id>
@@ -2312,7 +2401,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271655</g:id>
@@ -2333,7 +2423,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271014</g:id>
@@ -2354,7 +2445,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271874</g:id>
@@ -2375,7 +2467,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271174</g:id>
@@ -2396,7 +2489,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271171</g:id>
@@ -2417,7 +2511,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-03-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271193</g:id>
@@ -2439,8 +2534,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271192</g:id>
@@ -2462,8 +2557,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271178</g:id>
@@ -2484,7 +2579,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271021</g:id>
@@ -2505,7 +2601,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271162</g:id>
@@ -2526,7 +2623,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271656</g:id>
@@ -2547,7 +2645,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-20T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271875</g:id>
@@ -2568,7 +2667,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271405</g:id>
@@ -2589,8 +2689,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271403</g:id>
@@ -2611,8 +2711,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271404</g:id>
@@ -2633,8 +2733,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-30T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271502</g:id>
@@ -2655,7 +2755,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271012</g:id>
@@ -2676,7 +2777,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Nykøbing</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Nykøbing M']</g:internal_label>
+      <g:custom_label_3>Mors Kommune</g:custom_label_3>
+      <g:internal_label>['Mors Kommune','Nykøbing M']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271303</g:id>
@@ -2697,7 +2799,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-03-31T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271503</g:id>
@@ -2718,7 +2821,8 @@
       <g:custom_label_2>Tegnekurser</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271411</g:id>
@@ -2739,8 +2843,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271333</g:id>
@@ -2761,7 +2865,8 @@
       <g:custom_label_2>Motion for gravide</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271011</g:id>
@@ -2782,7 +2887,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-04-01T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271660</g:id>
@@ -2803,7 +2909,8 @@
       <g:custom_label_2>Smykkekurser</g:custom_label_2>
       <g:custom_label_4>Struer</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Struer']</g:internal_label>
+      <g:custom_label_3>Struer Kommune</g:custom_label_3>
+      <g:internal_label>['Struer Kommune','Struer']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271321</g:id>
@@ -2824,7 +2931,8 @@
       <g:custom_label_2>Tai Chi og Qi Gong</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271305</g:id>
@@ -2845,7 +2953,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271409</g:id>
@@ -2866,8 +2975,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Vinderup</g:custom_label_4>
       <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Vinderup']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Vinderup']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271416</g:id>
@@ -2888,7 +2997,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271820</g:id>
@@ -2909,7 +3019,8 @@
       <g:custom_label_2>Computer og smartphone</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-07T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271013</g:id>
@@ -2930,7 +3041,8 @@
       <g:custom_label_2></g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-08T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271657</g:id>
@@ -2951,7 +3063,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-10T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271705</g:id>
@@ -2972,7 +3085,8 @@
       <g:custom_label_2>Asiatisk mad</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271163</g:id>
@@ -2993,7 +3107,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-16T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271876</g:id>
@@ -3014,7 +3129,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271179</g:id>
@@ -3035,7 +3151,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271877</g:id>
@@ -3056,7 +3173,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-05-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271175</g:id>
@@ -3077,7 +3195,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-05-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271172</g:id>
@@ -3098,7 +3217,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-05-03T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271195</g:id>
@@ -3120,8 +3240,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-05-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271194</g:id>
@@ -3143,8 +3263,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-05-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Motion</g:custom_label_3>
-      <g:internal_label>['Motion','Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Motion','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271164</g:id>
@@ -3165,7 +3285,8 @@
       <g:custom_label_2>Mindfulness og meditation</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-05-21T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271180</g:id>
@@ -3186,7 +3307,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-05-22T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271878</g:id>
@@ -3207,7 +3329,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-05-29T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271879</g:id>
@@ -3228,7 +3351,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-06-13T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271181</g:id>
@@ -3249,7 +3373,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Lemvig</g:custom_label_4>
       <g:start_date>2027-06-19T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Lemvig']</g:internal_label>
+      <g:custom_label_3>Lemvig Kommune</g:custom_label_3>
+      <g:internal_label>['Lemvig Kommune','Lemvig']</g:internal_label>
     </item>
 <item>
       <g:id>NVJ-271880</g:id>
@@ -3270,7 +3395,8 @@
       <g:custom_label_2>Førstehjælp</g:custom_label_2>
       <g:custom_label_4>Holstebro</g:custom_label_4>
       <g:start_date>2027-06-26T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Holstebro']</g:internal_label>
+      <g:custom_label_3>Holstebro Kommune</g:custom_label_3>
+      <g:internal_label>['Holstebro Kommune','Holstebro']</g:internal_label>
     </item>
 </channel>
 </rss>

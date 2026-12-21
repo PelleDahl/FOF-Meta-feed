@@ -378,6 +378,28 @@
       <g:internal_label>['Keramik Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105800</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105800</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105080</g:id>
       <g:title><![CDATA[Keramik: 3-dages workshop - Frie hænder]]></g:title>
       <g:description><![CDATA[Udfold din kreativitet på Frie hænder – et 3-dages keramik kursus hos FOF Aalborg. Lær modellering, håndbygning og glasering i et inspirerende keramikværksted i Aalborg.]]></g:description>
@@ -660,28 +682,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27105910</g:id>
-      <g:title><![CDATA[Moderne kalligrafi ]]></g:title>
-      <g:description><![CDATA[Lær moderne kalligrafi hos FOF Aalborg. Få styr på dyppepen, blæk og smukke bogstaver på et kreativt kursus med ro og fordybelse. Alle kan være med.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/moderne-kalligrafi-skab-dit-eget-lykoenskningskort?holdnr=27105910</g:link>
-      <g:image_link>https://www.fof.dk/media/dqadydot/kalligrafi-bla.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1175.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
-      <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27160541</g:id>
       <g:title><![CDATA[Computer kursus (Trin 1)]]></g:title>
       <g:description><![CDATA[Bliv tryg ved computer, internet, e-mail og MitID hos FOF Aalborg. Gratis computerkursus for begyndere med fokus på digital sikkerhed.]]></g:description>
@@ -702,6 +702,28 @@
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','FVU Digital','Gratis kurser','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105910</g:id>
+      <g:title><![CDATA[Moderne kalligrafi ]]></g:title>
+      <g:description><![CDATA[Lær moderne kalligrafi hos FOF Aalborg. Få styr på dyppepen, blæk og smukke bogstaver på et kreativt kursus med ro og fordybelse. Alle kan være med.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/moderne-kalligrafi-skab-dit-eget-lykoenskningskort?holdnr=27105910</g:link>
+      <g:image_link>https://www.fof.dk/media/dqadydot/kalligrafi-bla.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1175.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
+      <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-26270110</g:id>
@@ -833,6 +855,27 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Hobrovej</g:custom_label_3>
       <g:internal_label>['Keramik Hobrovej','Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135170</g:id>
+      <g:title><![CDATA[Fransk A2]]></g:title>
+      <g:description><![CDATA[Forstå og tal fransk i Aalborg mere frit. FOF’s A2-kursus styrker din selvtillid i samtaler og gør dig klar til rejser og hverdag i Frankrig. Tilmeld dig trygt hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/fransk-a2?holdnr=27135170</g:link>
+      <g:image_link>https://www.fof.dk/media/vuujoxif/fransk_6fransk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Fransk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Fransk</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-26270210</g:id>
@@ -1139,28 +1182,6 @@
       <g:internal_label>['Kulturpas','Aalborg']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27180001</g:id>
-      <g:title><![CDATA[Lesbos – øen, der lokker stille]]></g:title>
-      <g:description><![CDATA[Kom til gratis rejseforedrag hos FOF Aalborg om yoga- og kulturrejsen til Lesbos. Oplev græsk kultur, natur, gastronomi og få en smagsprøve på yoga.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180001</g:link>
-      <g:image_link>https://www.fof.dk/media/utclkmtu/lesbos.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1></g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rejser</g:custom_label_3>
-      <g:internal_label>['Rejser','Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-26270111</g:id>
       <g:title><![CDATA[Når demens rammer hele familien]]></g:title>
       <g:description><![CDATA[Hør Sabine Rytz fortælle om livet som ung pårørende til en far med demens. Et personligt og tankevækkende foredrag hos FOF Aalborg.]]></g:description>
@@ -1270,27 +1291,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27130100</g:id>
-      <g:title><![CDATA[Guitar for begyndere	]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar fra bunden hos FOF Aalborg. Guitarundervisning for begyndere med personlig vejledning, akkorder, rytmer og kendte sange i et trygt læringsmiljø.Lær at spille guitar fra bunden hos FOF Aalborg. Guitarundervisning for begyndere med personlig vejledning, akkorder, rytmer og kendte sange i et trygt læringsmiljø.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/guitar-for-begyndere?holdnr=27130100</g:link>
-      <g:image_link>https://www.fof.dk/media/qwbgjjdx/guitar_1.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1420.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105960</g:id>
       <g:title><![CDATA[Malerkursus – maleri med olie og akryl]]></g:title>
       <g:description><![CDATA[Lær at male med olie- eller akrylmaling hos FOF Aalborg. Få individuel vejledning, udvikl dine maleteknikker og find glæden ved at male. Alle niveauer.]]></g:description>
@@ -1311,6 +1311,27 @@
       <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
       <g:internal_label>['Kreativ Boulevarden','Aalborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27130100</g:id>
+      <g:title><![CDATA[Guitar for begyndere	]]></g:title>
+      <g:description><![CDATA[Lær at spille guitar fra bunden hos FOF Aalborg. Guitarundervisning for begyndere med personlig vejledning, akkorder, rytmer og kendte sange i et trygt læringsmiljø.Lær at spille guitar fra bunden hos FOF Aalborg. Guitarundervisning for begyndere med personlig vejledning, akkorder, rytmer og kendte sange i et trygt læringsmiljø.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/guitar-for-begyndere?holdnr=27130100</g:link>
+      <g:image_link>https://www.fof.dk/media/qwbgjjdx/guitar_1.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1420.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-01-25T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27135010</g:id>
@@ -3013,27 +3034,6 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27135211</g:id>
-      <g:title><![CDATA[Spansk A1 ]]></g:title>
-      <g:description><![CDATA[Spanskkursus i Aalborg, Lær A1-niveau hos FOF Aftenskolen. Få styr på nutid, førnutid og fremtid og tal trygt på ferien. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/spansk-a1?holdnr=27135211</g:link>
-      <g:image_link>https://www.fof.dk/media/kcpnlnmb/spain_2spansk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1475.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Spansk</g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:internal_label>['Aalborg SV']</g:internal_label>
-    </item>
-<item>
       <g:id>AAL-27105010</g:id>
       <g:title><![CDATA[Akrylmaleri]]></g:title>
       <g:description><![CDATA[Lær at male med akrylmaling på et inspirerende malerkursus hos FOF Aalborg. Få styr på akrylmaleri, teknikker, farvelære og komposition – for begyndere og let øvede.]]></g:description>
@@ -3050,6 +3050,27 @@
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Kreative kurser</g:custom_label_1>
       <g:custom_label_2>Malekurser</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27135211</g:id>
+      <g:title><![CDATA[Spansk A1 ]]></g:title>
+      <g:description><![CDATA[Spanskkursus i Aalborg, Lær A1-niveau hos FOF Aftenskolen. Få styr på nutid, førnutid og fremtid og tal trygt på ferien. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/spansk-a1?holdnr=27135211</g:link>
+      <g:image_link>https://www.fof.dk/media/kcpnlnmb/spain_2spansk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1475.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Spansk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
@@ -3224,6 +3245,28 @@
       <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
       <g:internal_label>['Keramik Boulevarden','Aalborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27180001</g:id>
+      <g:title><![CDATA[Lesbos – øen, der lokker stille]]></g:title>
+      <g:description><![CDATA[Kom til gratis rejseforedrag hos FOF Aalborg om yoga- og kulturrejsen til Lesbos. Oplev græsk kultur, natur, gastronomi og få en smagsprøve på yoga.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180001</g:link>
+      <g:image_link>https://www.fof.dk/media/utclkmtu/lesbos.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1></g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Nørresundby</g:custom_label_4>
+      <g:start_date>2027-02-03T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Rejser</g:custom_label_3>
+      <g:internal_label>['Rejser','Nørresundby']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27130300</g:id>
@@ -3743,6 +3786,28 @@
       <g:internal_label>['Foredrag','Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105801</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105801</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105552</g:id>
       <g:title><![CDATA[Pileflet: Kurve på træbund]]></g:title>
       <g:description><![CDATA[Lær klassisk kurvefletning hos FOF Aalborg. Flet kurve og bakker i pil med personlig vejledning. Kursus for både begyndere og øvede i Aalborg.]]></g:description>
@@ -3762,6 +3827,28 @@
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-02-13T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105820</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105820</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-02-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27130270</g:id>
@@ -3893,28 +3980,6 @@
       <g:start_date>2027-02-17T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bevægelse</g:custom_label_3>
       <g:internal_label>['Bevægelse','Aalborg SV']</g:internal_label>
-    </item>
-<item>
-      <g:id>AAL-27180002</g:id>
-      <g:title><![CDATA[Lesbos – øen, der lokker stille]]></g:title>
-      <g:description><![CDATA[Kom til gratis rejseforedrag hos FOF Aalborg om yoga- og kulturrejsen til Lesbos. Oplev græsk kultur, natur, gastronomi og få en smagsprøve på yoga.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180002</g:link>
-      <g:image_link>https://www.fof.dk/media/utclkmtu/lesbos.png?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Aalborg</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1></g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-02-17T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rejser</g:custom_label_3>
-      <g:internal_label>['Rejser','Aalborg SV']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27110011</g:id>
@@ -4311,6 +4376,28 @@
       <g:internal_label>['Nyhed','Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105821</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105821</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-03-13T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27110112</g:id>
       <g:title><![CDATA[Lav frisk pasta fra bunden]]></g:title>
       <g:description><![CDATA[Lær at lave autentisk italiensk pasta fra bunden på pastakursus hos FOF Aalborg. Et hyggeligt og praktisk madlavningskursus i Aalborg for alle madelskere.]]></g:description>
@@ -4399,6 +4486,28 @@
       <g:internal_label>['Nyhed','Kulturpas','Kreative kurser','Nørresundby']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105822</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105822</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-03-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105073</g:id>
       <g:title><![CDATA[Keramik - Lav to væglysestager]]></g:title>
       <g:description><![CDATA[Lav dine egne væglysestager på et hyggeligt keramikkursus hos FOF Aalborg. For både begyndere og øvede. Nyd en kreativ eftermiddag med kaffe og kage.]]></g:description>
@@ -4443,10 +4552,10 @@
       <g:internal_label>['Nyhed','Sommer','Nørresundby']</g:internal_label>
     </item>
 <item>
-      <g:id>AAL-27180003</g:id>
+      <g:id>AAL-27180002</g:id>
       <g:title><![CDATA[Lesbos – øen, der lokker stille]]></g:title>
       <g:description><![CDATA[Kom til gratis rejseforedrag hos FOF Aalborg om yoga- og kulturrejsen til Lesbos. Oplev græsk kultur, natur, gastronomi og få en smagsprøve på yoga.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180003</g:link>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180002</g:link>
       <g:image_link>https://www.fof.dk/media/utclkmtu/lesbos.png?width=1200</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:quantity>1</g:quantity>
@@ -4459,10 +4568,10 @@
       <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
       <g:custom_label_1></g:custom_label_1>
       <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Aalborg</g:custom_label_4>
-      <g:start_date>2027-03-17T00:00:00.000Z</g:start_date>
+      <g:custom_label_4>Nørresundby</g:custom_label_4>
+      <g:start_date>2027-03-16T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Rejser</g:custom_label_3>
-      <g:internal_label>['Rejser','Aalborg SV']</g:internal_label>
+      <g:internal_label>['Rejser','Nørresundby']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105557</g:id>
@@ -4726,6 +4835,28 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105830</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105830</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-04-04T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27125022</g:id>
       <g:title><![CDATA[Førstehjælp – til babyer og små børn]]></g:title>
       <g:description><![CDATA[Lær førstehjælp til baby og små børn hos FOF Aalborg. Få tryghed, praktisk erfaring og redskaber til at handle i nødsituationer. Tilmeld dig nu.]]></g:description>
@@ -4942,6 +5073,28 @@
       <g:internal_label>['Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27180003</g:id>
+      <g:title><![CDATA[Lesbos – øen, der lokker stille]]></g:title>
+      <g:description><![CDATA[Kom til gratis rejseforedrag hos FOF Aalborg om yoga- og kulturrejsen til Lesbos. Oplev græsk kultur, natur, gastronomi og få en smagsprøve på yoga.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/lesbos-oeen-der-lokker-stille?holdnr=27180003</g:link>
+      <g:image_link>https://www.fof.dk/media/utclkmtu/lesbos.png?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1></g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Nørresundby</g:custom_label_4>
+      <g:start_date>2027-04-12T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Rejser</g:custom_label_3>
+      <g:internal_label>['Rejser','Nørresundby']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27105972</g:id>
       <g:title><![CDATA[Linoleumstryk]]></g:title>
       <g:description><![CDATA[Lær linoleumstryk hos FOF Aalborg. Få en introduktion til skæreteknikker, materialer og trykning på et kreativt kursus for begyndere.]]></g:description>
@@ -5005,6 +5158,28 @@
       <g:custom_label_4>Aalborg</g:custom_label_4>
       <g:start_date>2027-04-17T00:00:00.000Z</g:start_date>
       <g:internal_label>['Aalborg SV']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105825</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105825</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-04-18T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105292</g:id>
@@ -5093,6 +5268,28 @@
       <g:start_date>2027-04-25T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Kreativ Boulevarden</g:custom_label_3>
       <g:internal_label>['Kreativ Boulevarden','Nyhed','Aalborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105831</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105831</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-04-25T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105060</g:id>
@@ -5358,6 +5555,28 @@
       <g:internal_label>['Nyhed','Keramik Hobrovej','Aalborg SV']</g:internal_label>
     </item>
 <item>
+      <g:id>AAL-27105832</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105832</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-05-23T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
+    </item>
+<item>
       <g:id>AAL-27190201</g:id>
       <g:title><![CDATA[Lesbos Grupperejse: Yoga & Ægte Græske Oplevelser]]></g:title>
       <g:description><![CDATA[Tag på yogarejse til Lesbos med FOF Aalborg og WhoElse i 2027. Oplev daglig yoga, græsk kultur, smuk natur og fællesskab. Afrejse fra Aarhus eller København.]]></g:description>
@@ -5488,6 +5707,28 @@
       <g:start_date>2027-06-03T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Rejser']</g:internal_label>
+    </item>
+<item>
+      <g:id>AAL-27105833</g:id>
+      <g:title><![CDATA[Keramik: Åbent keramikværksted]]></g:title>
+      <g:description><![CDATA[Besøg FOF Aalborgs åbne keramikværksted. Lav din egen keramik, mal på kopper og skåle, eller glasér dine værker. Find tid til kreativitet og fordybelse.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted?holdnr=27105833</g:link>
+      <g:image_link>https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>205.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Aalborg</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Kreative kurser</g:custom_label_1>
+      <g:custom_label_2>Keramik</g:custom_label_2>
+      <g:custom_label_4>Aalborg</g:custom_label_4>
+      <g:start_date>2027-06-06T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Keramik Boulevarden</g:custom_label_3>
+      <g:internal_label>['Keramik Boulevarden','Kulturpas','Aalborg']</g:internal_label>
     </item>
 <item>
       <g:id>AAL-27105554</g:id>

@@ -251,6 +251,10 @@
     "ogImage": "https://www.fof.dk/media/xn0nwops/img_8006.webp?width=1200",
     "fetchedAt": "2026-12-17T15:16:50.260Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-aalborg/keramik-aabent-keramikvaerksted": {
+    "ogImage": "https://www.fof.dk/media/3wjdisl4/1-f8b9f4a9.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:22.635Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-aalborg/keramik-fri-fantasi-og-kreativitet": {
     "ogImage": "https://www.fof.dk/media/qkqg5jmz/lene-dalby-keramik-7.png?width=1200",
     "fetchedAt": "2026-12-16T21:18:07.992Z"
@@ -951,10 +955,6 @@
     "ogImage": "https://www.fof.dk/media/qfvfumxi/syning-modeludvikling_2_1200x1200_aarhus_2.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:17:19.246Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/ditte-young-hvad-kan-vi-laere-af-neurodivergente-boern-og-unge": {
-    "ogImage": "https://www.fof.dk/media/j2ffv5uz/ditteyoung_1200x1200-fof-aarhus.jpg?width=1200",
-    "fetchedAt": "2026-12-15T19:44:27.319Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/dolly-parton-hele-verdens-countrystjerne": {
     "ogImage": "https://www.fof.dk/media/srdflmzx/dolly_parton_foredrag_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:17:22.363Z"
@@ -1031,10 +1031,6 @@
     "ogImage": "https://www.fof.dk/media/qukm222e/kaj_groenbaek_foredrag_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-19T23:16:00.932Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/eu-hvad-nu": {
-    "ogImage": "https://www.fof.dk/media/k1tf3kin/lykke-friis_1200x1200-fof-aftenskolen-aarhus.jpg?width=1200",
-    "fetchedAt": "2026-12-19T14:26:45.218Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/eurovision-glimmer-geopolitik-og-douze-points": {
     "ogImage": "https://www.fof.dk/media/3uydlgc5/eurovision-foredrag-aarhus-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-15T19:44:27.362Z"
@@ -1070,10 +1066,6 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/federico-garcia-lorca-en-aften-med-musik-og-digtning": {
     "ogImage": "https://www.fof.dk/media/pmepkrn0/federico_musik_digtning_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:12:34.236Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/feltpraest-i-afghanistan-irak-guineabugten-og-i-danmark": {
-    "ogImage": "https://www.fof.dk/media/3hohh31b/andreas_christensen_foredrag_fof_aarhus_1200x1200.jpg?width=1200",
-    "fetchedAt": "2026-12-19T14:26:45.229Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/fermenteringskursus": {
     "ogImage": "https://www.fof.dk/media/zoveajan/fermentering_1_1200x1200_aarhus.jpg?width=1200",
@@ -2055,10 +2047,6 @@
     "ogImage": "https://www.fof.dk/media/xmqdrukm/klaver_4_1200x1200-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:16:58.643Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/proevetime-i-sang": {
-    "ogImage": "https://www.fof.dk/media/c0jodmax/glade-amatoerers-kor-fof-aarhus-16.jpg?width=1200",
-    "fetchedAt": "2026-12-19T05:34:18.619Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/qigong-hensyntagende": {
     "ogImage": "https://www.fof.dk/media/hhzlf32e/qigong_birgit_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:12:32.051Z"
@@ -2518,6 +2506,10 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/troels-w-kjaer-traek-stikket-og-styrk-din-hjerne": {
     "ogImage": "https://www.fof.dk/media/epidvope/troels-w-kjaer-1200x1200-fof-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:17:23.304Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/trump-i-terapi-med-surrugue-og-2-x-lasse": {
+    "ogImage": "https://www.fof.dk/media/rsfirnl1/stephani%C3%A9surrugu-2xlasse_1200x1200-fof-aarhus.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:23.970Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/trx-traening-hensyntagende": {
     "ogImage": "https://www.fof.dk/media/fdkndkni/trx-aarhus-fof-aftenskolen.jpg?width=1200",
@@ -3507,9 +3499,17 @@
     "ogImage": "https://www.fof.dk/media/xu4dop5t/yoga-for-maend-hornslet.jpg?width=1200",
     "fetchedAt": "2026-12-21T06:00:06.436Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-djursland/yoga-for-styrke-balance-og-indre-ro-hornslet": {
+    "ogImage": "https://www.fof.dk/media/hm4fdinz/yoga-hornslet-fof-djursland.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:17.405Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-djursland/yoga-helt-i-ro-grenaa": {
     "ogImage": "https://www.fof.dk/media/ysmfeabc/yoga-nidra-grenaa-fof-djursland.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:16:00.381Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-djursland/yoga-hornslet": {
+    "ogImage": "https://www.fof.dk/media/ywdga5q5/hatha-yoga-ryomgaard-roende-fof-djursland.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:17.337Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/yoga-i-hvile-1-dages-kursus-grenaa": {
     "ogImage": "https://www.fof.dk/media/tsljh2pv/yoga-i-hvile-grenaa-fof-djursland.jpg?width=1200",
@@ -4966,10 +4966,6 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/besoeg-i-de-veterinaere-samlinger": {
     "ogImage": "https://www.fof.dk/media/44emx0lz/de-veterinaere-samlinger-fofkn-aftenskolen-ture-hero.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:18:16.924Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/besoeg-i-grevinde-danners-lejlighed": {
-    "ogImage": "https://www.fof.dk/media/vzsbb0d1/grevinde-danners-lejlighed-fofkn-aftenskolen-ture.jpg?width=1200",
-    "fetchedAt": "2026-12-18T15:12:57.517Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/besoeg-i-koebenhavns-stadsarkiv": {
     "ogImage": "https://www.fof.dk/media/vz1jkdt2/koebenhavns-stadsarkiv_kbhmuseum-333573-full.jpg?width=1200",
@@ -7291,10 +7287,6 @@
     "ogImage": "https://www.fof.dk/media/y3qguzzf/mirco-reimer-elster-ulrich-tv2-original.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:18:06.023Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mit-frankrig": {
-    "ogImage": "https://www.fof.dk/media/eivbw0jj/jean-honor%C3%A9_fragonard_-_the_stolen_kiss.jpg?width=1200",
-    "fetchedAt": "2026-12-18T15:12:58.735Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mit-sydamerika-fortaellinger-film-og-drinks": {
     "ogImage": "https://www.fof.dk/media/osfdg0o3/diego-allen-bxdkngwtno0-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:12:59.735Z"
@@ -9211,6 +9203,10 @@
     "ogImage": "https://www.fof.dk/media/jm4b03hn/hatha-yoga-for-maend.png?width=1200",
     "fetchedAt": "2026-12-17T15:18:32.094Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/hensyntagende-aquapilates": {
+    "ogImage": "https://www.fof.dk/media/alsndcrp/puls-og-styrke-herlev-bassin-egne-billeder.png?width=1200",
+    "fetchedAt": "2026-12-21T18:04:30.635Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/hensyntagende-rygtraening-i-varmt-vand": {
     "ogImage": "https://www.fof.dk/media/wx5jpus4/herlev-hospital-1-egne-billeder.png?width=1200",
     "fetchedAt": "2026-12-16T09:17:43.123Z"
@@ -10134,10 +10130,6 @@
   "https://www.fof.dk/aftenskolen/fof-koege-bugt/nicolas-kiesa-motorsportens-verdn": {
     "ogImage": "https://www.fof.dk/media/ci3cfpqf/foredrag-nicolas-kiesa-fof-koege-bugt.jpg?width=1200",
     "fetchedAt": "2026-12-17T15:18:59.979Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-koege-bugt/nytaars-makeup": {
-    "ogImage": "https://www.fof.dk/media/0lcinwiz/nytaarsmakeup-fof-koege-bugt.jpg?width=1200",
-    "fetchedAt": "2026-12-19T23:16:21.336Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koege-bugt/oplev-det-brogede-christianshavn": {
     "ogImage": "https://www.fof.dk/media/hmuapeuv/christianshavn-koege-fof-aftenskolen.jpg?width=1200",
@@ -12807,10 +12799,6 @@
     "ogImage": "https://www.fof.dk/media/gklhtzbf/keramik-2.jpg?width=1200",
     "fetchedAt": "2026-12-16T21:18:00.567Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-sydjylland/keramik-ok-skolen": {
-    "ogImage": "https://www.fof.dk/media/f5flcmag/keramik-3.jpg?width=1200",
-    "fetchedAt": "2026-12-18T05:43:18.058Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-sydjylland/keramik-stentoej-og-porcelaen-med-lene-birgitte": {
     "ogImage": "https://www.fof.dk/media/jyqphks5/keramik-3.jpg?width=1200",
     "fetchedAt": "2026-12-14T21:22:11.708Z"
@@ -13266,10 +13254,6 @@
   "https://www.fof.dk/aftenskolen/fof-sydoest/yoga": {
     "ogImage": "https://www.fof.dk/media/d2pjn21b/21.jpg?width=1200",
     "fetchedAt": "2026-12-16T21:18:28.885Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-sydoest/yoga-for-maend": {
-    "ogImage": "https://www.fof.dk/media/uygktvyj/yoga_maend_fof_aftenskolen.jpg?width=1200",
-    "fetchedAt": "2026-12-17T15:19:10.091Z"
   },
   "https://www.fof.dk/aftenskolen/fof-sydoest/yoga-i-nykoebing-f": {
     "ogImage": "https://www.fof.dk/media/d2pjn21b/21.jpg?width=1200",
@@ -14223,6 +14207,10 @@
     "ogImage": "https://www.fof.dk/media/c5phsnx2/madlavning-ostekursus-vest-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-16T09:16:42.464Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/osteoporose": {
+    "ogImage": "https://www.fof.dk/media/trip2vyi/yoga-fof-aftenskolen-11.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:21.126Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/overgangsalder-krop-sind-og-sexliv": {
     "ogImage": "https://www.fof.dk/media/roedyjxh/foredrag-varde-overgangsalder-krop-sind-sexliv-sydvestjylland-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-16T09:16:41.660Z"
@@ -14263,6 +14251,10 @@
     "ogImage": "https://www.fof.dk/media/aa1jtoxj/musik-saxofon-sydvestjylland-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:11:57.566Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/senioryoga": {
+    "ogImage": "https://www.fof.dk/media/etdni5o2/kurser-motion-og-sundhed-senior-sydvestjylland-fof-aftenskolen.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:21.405Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/skab-balance-i-krop-og-sind-med-pilates-og-yoga": {
     "ogImage": "https://www.fof.dk/media/wxzkblvf/yoga-fof-aftenskolen-19.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:11:56.161Z"
@@ -14290,6 +14282,10 @@
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/styrk-din-balance-med-trx": {
     "ogImage": "https://www.fof.dk/media/lijcpjrh/kurser-motion-og-bevaegelse-styrk-din-balance-med-trx-fof-aftenskolen-sydvestjylland-01.jpg?width=1200",
     "fetchedAt": "2026-12-18T15:11:56.820Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/styrk-din-balance-med-trx-og-store-bolde": {
+    "ogImage": "https://www.fof.dk/media/lijcpjrh/kurser-motion-og-bevaegelse-styrk-din-balance-med-trx-fof-aftenskolen-sydvestjylland-01.jpg?width=1200",
+    "fetchedAt": "2026-12-21T18:04:21.116Z"
   },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/sund-ryg-i-varmt-vand": {
     "ogImage": "https://www.fof.dk/media/rzcparfq/traening-i-vand-sund-ryg-varmt-vand-sydvestjylland-fof-aftenskolen.jpg?width=1200",
