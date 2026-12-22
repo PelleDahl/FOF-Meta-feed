@@ -69,7 +69,7 @@
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge']</g:internal_label>
+      <g:internal_label>['Forår','Køge','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53502</g:id>
@@ -91,7 +91,7 @@
       <g:custom_label_4>Strøby</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Stevns</g:custom_label_3>
-      <g:internal_label>['Stevns','Forår','900','Hensyntagende','Partnerskab','Strøby']</g:internal_label>
+      <g:internal_label>['Stevns','Forår','900','Starter snart','Hensyntagende','Partnerskab','Strøby']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53653</g:id>
@@ -113,7 +113,7 @@
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge','1000','Partnerskab']</g:internal_label>
+      <g:internal_label>['Forår','Køge','1000','Starter snart','Partnerskab']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53211</g:id>
@@ -135,7 +135,7 @@
       <g:custom_label_4>Rønne</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bornholm</g:custom_label_3>
-      <g:internal_label>['Bornholm','Forår','200 kr','Rønne']</g:internal_label>
+      <g:internal_label>['Bornholm','Forår','200 kr','Starter snart','Rønne']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-53652</g:id>
@@ -157,7 +157,7 @@
       <g:custom_label_4>Køge</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge','1000','Partnerskab']</g:internal_label>
+      <g:internal_label>['Forår','Køge','1000','Starter snart','Partnerskab']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52803</g:id>
@@ -336,28 +336,6 @@
       <g:internal_label>['Forår','Egedal','Weekend','Smørum']</g:internal_label>
     </item>
 <item>
-      <g:id>KOE-53686</g:id>
-      <g:title><![CDATA[Harmonika - begyndere og letøvede]]></g:title>
-      <g:description><![CDATA[Individuel undervisning i harmonika i Køge. FOF Køge Bugt har harmonikaundervisning i Køge. Deltag i kurset Harmonika i Køge hos FOF Køge Bugt. Lær teknik, nodelæsning og spil sammen med andre. Undervisning for alle niveauer – nybegynder til øvet.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/harmonika?holdnr=53686</g:link>
-      <g:image_link>https://www.fof.dk/media/qmijezy3/harmonika-koege-fof-aftenskolen-3.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1840.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Køge Bugt</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
-      <g:custom_label_4>Køge</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Forår</g:custom_label_3>
-      <g:internal_label>['Forår','Køge']</g:internal_label>
-    </item>
-<item>
       <g:id>KOE-52872</g:id>
       <g:title><![CDATA[Akvarel for begyndere og letøvede]]></g:title>
       <g:description><![CDATA[Giv dig selv en kreativ hobby som gave og mal akvarel: En smuk, vandbaseret farve, du kan tage med dig alle steder.  FOF Køge Bugt har akvarelhold i Køge, Greve, Roskilde , så du kan dykke ned i akvarelteknikker og få mange gode akvareltimer. ]]></g:description>
@@ -378,6 +356,28 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Forår</g:custom_label_3>
       <g:internal_label>['Forår','Greve','Weekend']</g:internal_label>
+    </item>
+<item>
+      <g:id>KOE-53686</g:id>
+      <g:title><![CDATA[Harmonika - begyndere og letøvede]]></g:title>
+      <g:description><![CDATA[Individuel undervisning i harmonika i Køge. FOF Køge Bugt har harmonikaundervisning i Køge. Deltag i kurset Harmonika i Køge hos FOF Køge Bugt. Lær teknik, nodelæsning og spil sammen med andre. Undervisning for alle niveauer – nybegynder til øvet.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-koege-bugt/harmonika?holdnr=53686</g:link>
+      <g:image_link>https://www.fof.dk/media/qmijezy3/harmonika-koege-fof-aftenskolen-3.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1840.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Køge Bugt</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Klaver og harmonika</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Køge</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Forår</g:custom_label_3>
+      <g:internal_label>['Forår','Køge']</g:internal_label>
     </item>
 <item>
       <g:id>KOE-52701</g:id>

@@ -90,8 +90,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Starter snart','Hensyntagende','Træning i vand','Bramming']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Få pladser tilbage','Hensyntagende','Træning i vand','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710510</g:id>
@@ -156,8 +156,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Motion og sundhed','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Få pladser tilbage','Yoga','Motion og sundhed','Esbjerg','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710527</g:id>
@@ -333,7 +333,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Udsolgt','Hensyntagende','TRX','Esbjerg']</g:internal_label>
+      <g:internal_label>['Starter snart','Få pladser tilbage','Hensyntagende','TRX','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710612</g:id>
@@ -420,8 +420,8 @@
       <g:custom_label_2>Styrke- og konditionstræning</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-06T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Starter snart','Hensyntagende','Varde']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Få pladser tilbage','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710101</g:id>
@@ -442,8 +442,8 @@
       <g:custom_label_2>Kor og fællessang</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Musik og sang</g:custom_label_3>
-      <g:internal_label>['Musik og sang','Kor og fællessang','Ribe']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Musik og sang','Kor og fællessang','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710517</g:id>
@@ -465,7 +465,7 @@
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Yoga','Fanø','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710616</g:id>
@@ -487,7 +487,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Pilates','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Pilates','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710524</g:id>
@@ -509,7 +509,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Udsolgt','Varde','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Yoga','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710619</g:id>
@@ -531,7 +531,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','TRX','Udsolgt','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','TRX','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710618</g:id>
@@ -553,7 +553,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-07T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','TRX','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','TRX','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710502</g:id>
@@ -992,8 +992,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Højer</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Keramik','Kreative kurser','Højer']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710320</g:id>
@@ -1168,8 +1168,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Yoga</g:custom_label_3>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710813</g:id>
@@ -1876,28 +1876,6 @@
       <g:internal_label>['Esbjerg','Yoga','Motion og sundhed']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710002</g:id>
-      <g:title><![CDATA[Brian Mørk - Krænk mig!]]></g:title>
-      <g:description><![CDATA[Oplev Brian Mørks foredrag om satire, ytringsfrihed og dialog. Et tankevækkende foredrag med humor og perspektiv. Tilmeld dig hos FOF nu.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/brian-moerk-kraenk-mig?holdnr=2710002</g:link>
-      <g:image_link>https://www.fof.dk/media/ds2ka20k/foredrag-brian-moerk-kraenk-mig-foredrag-samfund-og-historie-fof-aftenskolen-sydvestjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>150.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
-      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
-      <g:custom_label_1>Samfund og historie</g:custom_label_1>
-      <g:custom_label_2></g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Esbjerg</g:custom_label_3>
-      <g:internal_label>['Esbjerg']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710644</g:id>
       <g:title><![CDATA[Hensyntagende yoga for mænd]]></g:title>
       <g:description><![CDATA[Prøv hensyntagende yoga for mænd med fokus på styrke, smidighed og balance. Ingen erfaring nødvendig. Læs mere og tilmeld dig her.]]></g:description>
@@ -1918,6 +1896,28 @@
       <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Hensyntagende</g:custom_label_3>
       <g:internal_label>['Hensyntagende','Yoga','Motion og sundhed','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710002</g:id>
+      <g:title><![CDATA[Brian Mørk - Krænk mig!]]></g:title>
+      <g:description><![CDATA[Oplev Brian Mørks foredrag om satire, ytringsfrihed og dialog. Et tankevækkende foredrag med humor og perspektiv. Tilmeld dig hos FOF nu.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/brian-moerk-kraenk-mig?holdnr=2710002</g:link>
+      <g:image_link>https://www.fof.dk/media/ds2ka20k/foredrag-brian-moerk-kraenk-mig-foredrag-samfund-og-historie-fof-aftenskolen-sydvestjylland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>150.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Foredrag, debat og højskoler &gt; Samfund og historie</g:product_type>
+      <g:custom_label_0>Foredrag, debat og højskoler</g:custom_label_0>
+      <g:custom_label_1>Samfund og historie</g:custom_label_1>
+      <g:custom_label_2></g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-02-02T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Esbjerg</g:custom_label_3>
+      <g:internal_label>['Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710541</g:id>
@@ -2532,8 +2532,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Varde</g:custom_label_4>
       <g:start_date>2027-02-23T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Udsolgt</g:custom_label_3>
-      <g:internal_label>['Udsolgt','Hensyntagende','Fanø','Yoga','Varde']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710344</g:id>
@@ -3676,8 +3676,8 @@
       <g:custom_label_2>Syning</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-04-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Fanø','Syning','Kreative kurser','Udsolgt']</g:internal_label>
+      <g:custom_label_3>Fanø</g:custom_label_3>
+      <g:internal_label>['Fanø','Syning','Kreative kurser','Udsolgt']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710007</g:id>
