@@ -292,50 +292,6 @@
       <g:internal_label>['Starter snart','Grenaa','Bevægelse i vand']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273231</g:id>
-      <g:title><![CDATA[Dynamisk yoga - Kolind]]></g:title>
-      <g:description><![CDATA[Gå til dynamisk yoga i Kolind og få mere energi, smidighed og balance. Aktiv yoga i flow, der styrker kroppen og øger kropsbevidstheden hos FOF Djursland.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-yoga-kolind?holdnr=273231</g:link>
-      <g:image_link>https://www.fof.dk/media/c4ynh3wf/dynamisk-yoga-kolind-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>500.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Kolind</g:custom_label_4>
-      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Kolind','Bevægelse','Yoga']</g:internal_label>
-    </item>
-<item>
-      <g:id>DJU-271206</g:id>
-      <g:title><![CDATA[Mix/Max og Boksning - Auning]]></g:title>
-      <g:description><![CDATA[Træn kikboksning og styrke i Auning. Sjov og effektiv holdtræning for hele kroppen – for både mænd og kvinder hos FOF Djursland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mix-hold-max-sjov-auning?holdnr=271206</g:link>
-      <g:image_link>https://www.fof.dk/media/lillv0st/styrk-musklerne-mk-auning-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1335.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
-      <g:custom_label_4>Auning</g:custom_label_4>
-      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Auning','Bevægelse','Bevægelse og afspænding']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273217</g:id>
       <g:title><![CDATA[Hatha yoga for alle - Ebeltoft]]></g:title>
       <g:description><![CDATA[Gå til hatha yoga for alle i Ebeltoft. Meditativ yoga med åndedræt, flow og dyb afspænding, der giver ro, lethed og ny energi hos FOF Djursland]]></g:description>
@@ -378,6 +334,50 @@
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
       <g:internal_label>['Starter snart','Kolind','Bevægelse','Bevægelse og afspænding']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273231</g:id>
+      <g:title><![CDATA[Dynamisk yoga - Kolind]]></g:title>
+      <g:description><![CDATA[Gå til dynamisk yoga i Kolind og få mere energi, smidighed og balance. Aktiv yoga i flow, der styrker kroppen og øger kropsbevidstheden hos FOF Djursland.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-yoga-kolind?holdnr=273231</g:link>
+      <g:image_link>https://www.fof.dk/media/c4ynh3wf/dynamisk-yoga-kolind-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>500.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Kolind</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Kolind','Bevægelse','Yoga']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-271206</g:id>
+      <g:title><![CDATA[Mix/Max og Boksning - Auning]]></g:title>
+      <g:description><![CDATA[Træn kikboksning og styrke i Auning. Sjov og effektiv holdtræning for hele kroppen – for både mænd og kvinder hos FOF Djursland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mix-hold-max-sjov-auning?holdnr=271206</g:link>
+      <g:image_link>https://www.fof.dk/media/lillv0st/styrk-musklerne-mk-auning-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1335.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Bevægelse og afspænding</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Bevægelse og afspænding</g:custom_label_2>
+      <g:custom_label_4>Auning</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Auning','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271524</g:id>
@@ -1546,28 +1546,6 @@
       <g:internal_label>['Starter snart','Auning','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273358</g:id>
-      <g:title><![CDATA[Fysio Pilates - Hornslet]]></g:title>
-      <g:description><![CDATA[Gå til Fysio Pilates i Hornslet. Skånsom og effektiv træning med fokus på styrke, bækkenbund og kropsbevidsthed – for alle niveauer hos FOF Djursland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/fysio-pilates-hornslet?holdnr=273358</g:link>
-      <g:image_link>https://www.fof.dk/media/uelfoemd/fysio-pilates-hornslet-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1045.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Hornslet</g:custom_label_4>
-      <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Hornslet','Hensyntagende','Bevægelse','Pilates']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273954</g:id>
       <g:title><![CDATA[Kompenserende svømning - Tirstrup]]></g:title>
       <g:description><![CDATA[Deltag i skånsom træning i varmt vand for borgere med særlige behov. Kompenserende svømning lindrer smerter, styrker kroppen og øger bevægelsesfriheden. Undervisning ved erfaren Halliwick-instruktør.]]></g:description>
@@ -1588,6 +1566,28 @@
       <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
       <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273358</g:id>
+      <g:title><![CDATA[Fysio Pilates - Hornslet]]></g:title>
+      <g:description><![CDATA[Gå til Fysio Pilates i Hornslet. Skånsom og effektiv træning med fokus på styrke, bækkenbund og kropsbevidsthed – for alle niveauer hos FOF Djursland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/fysio-pilates-hornslet?holdnr=273358</g:link>
+      <g:image_link>https://www.fof.dk/media/uelfoemd/fysio-pilates-hornslet-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1045.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Hornslet</g:custom_label_4>
+      <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Hornslet','Hensyntagende','Bevægelse','Pilates']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271301</g:id>
@@ -1788,28 +1788,6 @@
       <g:internal_label>['Få pladser','Starter snart','Rønde','Kreative fag','Keramik']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-271325</g:id>
-      <g:title><![CDATA[MediYoga - Grenaa]]></g:title>
-      <g:description><![CDATA[Find balance og styrke gennem vores MediYoga klasser hos FOF Djursland. MediYoga kombinerer yoga og medicinsk viden for at fremme kropslig og mental sundhed. Vi har hold i Grenaa, Ebeltoft og Vrinners]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mediyoga-fof-djursland-ebeltoft-grenaa-vrinners?holdnr=271325</g:link>
-      <g:image_link>https://www.fof.dk/media/qpspdyoz/mediyoga-ebeltoft-grenaa-feldballe-fof-djursland-av.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1650.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Grenaa</g:custom_label_4>
-      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273241</g:id>
       <g:title><![CDATA[Yoga - Rønde]]></g:title>
       <g:description><![CDATA[Dyrk yoga i Rønde, Thorsager og Bjødstrup. Kombiner Kundalini, Hatha og Vinyasa for styrke, ro og smidighed – afsluttes med afspænding.]]></g:description>
@@ -1830,6 +1808,28 @@
       <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
       <g:internal_label>['Få pladser','Starter snart','Bjødstrup','Thorsager','Rønde','Mols','Bevægelse','Yoga']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-271325</g:id>
+      <g:title><![CDATA[MediYoga - Grenaa]]></g:title>
+      <g:description><![CDATA[Find balance og styrke gennem vores MediYoga klasser hos FOF Djursland. MediYoga kombinerer yoga og medicinsk viden for at fremme kropslig og mental sundhed. Vi har hold i Grenaa, Ebeltoft og Vrinners]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mediyoga-fof-djursland-ebeltoft-grenaa-vrinners?holdnr=271325</g:link>
+      <g:image_link>https://www.fof.dk/media/qpspdyoz/mediyoga-ebeltoft-grenaa-feldballe-fof-djursland-av.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1650.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Grenaa</g:custom_label_4>
+      <g:start_date>2027-01-11T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Grenaa','Ebeltoft','Mols','Hensyntagende','Bevægelse','Yoga','Vrinners']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271312</g:id>
@@ -2424,6 +2424,28 @@
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Auning</g:custom_label_3>
       <g:internal_label>['Auning','Nyhed','Bevægelse i vand','Bevægelse']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-271212</g:id>
+      <g:title><![CDATA[Yin Yoga - Grenaa]]></g:title>
+      <g:description><![CDATA[Gå til Yin Yoga i Grenaa og oplev ro, dyb afspænding og bedre kropsbevidsthed. Blid yoga for alle med fokus på åndedræt og nærvær hos FOF Djursland.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/yin-yoga-grenaa?holdnr=271212</g:link>
+      <g:image_link>https://www.fof.dk/media/mesp0vwp/yin-yoga-grenaa-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1375.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Grenaa</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser</g:custom_label_3>
+      <g:internal_label>['Få pladser','Grenaa','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271214</g:id>
@@ -3218,28 +3240,6 @@
       <g:internal_label>['Rønde','Sproghold','Italiensk']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273525</g:id>
-      <g:title><![CDATA[Mor/baby i form - Bjødstrup]]></g:title>
-      <g:description><![CDATA[Mor & Baby i form i Bjødstrup med pilates, bækkenbundstræning og BabyTummel. Tryg træning på barsel på efterfødselshold i hos FOF Djursland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mor-baby-i-form-bjoedstrup?holdnr=273525</g:link>
-      <g:image_link>https://www.fof.dk/media/3nwbctee/morbaby-i-form-ebeltoft-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>660.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
-      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
-      <g:custom_label_4>Rønde</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bevægelse</g:custom_label_3>
-      <g:internal_label>['Bevægelse','Familie','Bjødstrup','Rønde']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273239</g:id>
       <g:title><![CDATA[Dynamisk yoga for mænd - Gratis prøvegang - Ebeltoft]]></g:title>
       <g:description><![CDATA[Prøv dynamisk yoga for mænd i Ebeltoft. Styrk muskler, balance og smidighed i trygge rammer, og få et supplement til din sport. Tilmeld dig nu hos FOF Djursland]]></g:description>
@@ -3260,6 +3260,28 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Prøvegang</g:custom_label_3>
       <g:internal_label>['Prøvegang','Nyhed','Ebeltoft','Bevægelse','Yoga','Herrehold']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273525</g:id>
+      <g:title><![CDATA[Mor/baby i form - Bjødstrup]]></g:title>
+      <g:description><![CDATA[Mor & Baby i form i Bjødstrup med pilates, bækkenbundstræning og BabyTummel. Tryg træning på barsel på efterfødselshold i hos FOF Djursland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/mor-baby-i-form-bjoedstrup?holdnr=273525</g:link>
+      <g:image_link>https://www.fof.dk/media/3nwbctee/morbaby-i-form-ebeltoft-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>660.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Graviditet, fødsel og barsel &gt; Aktiviteter med baby</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Graviditet, fødsel og barsel</g:custom_label_1>
+      <g:custom_label_2>Aktiviteter med baby</g:custom_label_2>
+      <g:custom_label_4>Rønde</g:custom_label_4>
+      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Bevægelse</g:custom_label_3>
+      <g:internal_label>['Bevægelse','Familie','Bjødstrup','Rønde']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273225</g:id>
@@ -4142,28 +4164,6 @@
       <g:internal_label>['Prøvegang','Hornslet','Nyhed','Pilates','Bevægelse']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273220</g:id>
-      <g:title><![CDATA[Dynamisk Yoga Flow - Rønde]]></g:title>
-      <g:description><![CDATA[Gå til Dynamisk Yoga Flow i Rønde. Flydende yoga med åndedræt, styrke og smidighed, der giver ro, kropskontakt og balance. Trygt hold hos FOF Djursland]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-yoga-flow-roende?holdnr=273220</g:link>
-      <g:image_link>https://www.fof.dk/media/cyabjegd/dynamisk-yoga-ebeltoft-roende-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>860.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Rønde</g:custom_label_4>
-      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rønde</g:custom_label_3>
-      <g:internal_label>['Rønde','Bevægelse','Yoga']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273361</g:id>
       <g:title><![CDATA[Bevægelse og yoga i varmt vand - Gratis prøvegang - Ebeltoft]]></g:title>
       <g:description><![CDATA[Prøv yoga og bevægelse i varmt vand i Ebeltoft. Træn smidighed, balance og styrke med skånsomme øvelser og tryg vejledning. Tilmeld dig hos FOF Djursland.]]></g:description>
@@ -4184,6 +4184,28 @@
       <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nyhed</g:custom_label_3>
       <g:internal_label>['Nyhed','Prøvegang','Bevægelse i vand','Ebeltoft','Bevægelse']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273220</g:id>
+      <g:title><![CDATA[Dynamisk Yoga Flow - Rønde]]></g:title>
+      <g:description><![CDATA[Gå til Dynamisk Yoga Flow i Rønde. Flydende yoga med åndedræt, styrke og smidighed, der giver ro, kropskontakt og balance. Trygt hold hos FOF Djursland]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-yoga-flow-roende?holdnr=273220</g:link>
+      <g:image_link>https://www.fof.dk/media/cyabjegd/dynamisk-yoga-ebeltoft-roende-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>860.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Rønde</g:custom_label_4>
+      <g:start_date>2027-01-28T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Rønde</g:custom_label_3>
+      <g:internal_label>['Rønde','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273050</g:id>
