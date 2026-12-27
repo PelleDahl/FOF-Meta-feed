@@ -773,7 +773,7 @@
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Bramming']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Yoga','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710602</g:id>
@@ -795,7 +795,7 @@
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Bramming']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Yoga','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710110</g:id>
@@ -817,7 +817,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Guitar','Musik og sang','Strengeinstrumenter','Udsolgt','Ribe']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Guitar','Musik og sang','Strengeinstrumenter','Udsolgt','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710801</g:id>
@@ -838,8 +838,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710605</g:id>
@@ -860,8 +860,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Yoga','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Hensyntagende','Yoga','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710814</g:id>
@@ -882,8 +882,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710539</g:id>
@@ -1106,6 +1106,28 @@
       <g:internal_label>['Få pladser tilbage','Hensyntagende','Træning i vand','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
+      <g:id>SVJ-2710520</g:id>
+      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Yoga</g:custom_label_3>
+      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+    </item>
+<item>
       <g:id>SVJ-2710802</g:id>
       <g:title><![CDATA[Fransk for øvede]]></g:title>
       <g:description><![CDATA[Lær fransk i Esbjerg. Kurser for begyndere, øvede og letøvede med fokus på udtale, samtale og fransk kultur. Find dit niveau og tilmeld dig her.]]></g:description>
@@ -1148,28 +1170,6 @@
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710520</g:id>
-      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
-      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1450.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710813</g:id>
@@ -2334,8 +2334,8 @@
       <g:custom_label_2>Fest- og hverdagsmad</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-02-11T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Madlavning og drikkevarer</g:custom_label_3>
-      <g:internal_label>['Madlavning og drikkevarer','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
+      <g:internal_label>['Få pladser tilbage','Madlavning og drikkevarer','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710421</g:id>

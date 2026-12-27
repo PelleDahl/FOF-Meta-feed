@@ -1546,28 +1546,6 @@
       <g:internal_label>['Starter snart','Auning','Bevægelse','Bevægelse og afspænding']</g:internal_label>
     </item>
 <item>
-      <g:id>DJU-273954</g:id>
-      <g:title><![CDATA[Kompenserende svømning - Tirstrup]]></g:title>
-      <g:description><![CDATA[Deltag i skånsom træning i varmt vand for borgere med særlige behov. Kompenserende svømning lindrer smerter, styrker kroppen og øger bevægelsesfriheden. Undervisning ved erfaren Halliwick-instruktør.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/kompenserende-svoemning-tirstrup?holdnr=273954</g:link>
-      <g:image_link>https://www.fof.dk/media/ebobqoye/kompenserende-svoemning-bevaegelseshaemmede-tirstrup-fof-djursland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>0.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Djursland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Træning i vand</g:custom_label_2>
-      <g:custom_label_4>Ebeltoft</g:custom_label_4>
-      <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
-    </item>
-<item>
       <g:id>DJU-273358</g:id>
       <g:title><![CDATA[Fysio Pilates - Hornslet]]></g:title>
       <g:description><![CDATA[Gå til Fysio Pilates i Hornslet. Skånsom og effektiv træning med fokus på styrke, bækkenbund og kropsbevidsthed – for alle niveauer hos FOF Djursland]]></g:description>
@@ -1588,6 +1566,28 @@
       <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
       <g:internal_label>['Starter snart','Hornslet','Hensyntagende','Bevægelse','Pilates']</g:internal_label>
+    </item>
+<item>
+      <g:id>DJU-273954</g:id>
+      <g:title><![CDATA[Kompenserende svømning - Tirstrup]]></g:title>
+      <g:description><![CDATA[Deltag i skånsom træning i varmt vand for borgere med særlige behov. Kompenserende svømning lindrer smerter, styrker kroppen og øger bevægelsesfriheden. Undervisning ved erfaren Halliwick-instruktør.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-djursland/kompenserende-svoemning-tirstrup?holdnr=273954</g:link>
+      <g:image_link>https://www.fof.dk/media/ebobqoye/kompenserende-svoemning-bevaegelseshaemmede-tirstrup-fof-djursland.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>0.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Djursland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Træning i vand</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Træning i vand</g:custom_label_2>
+      <g:custom_label_4>Ebeltoft</g:custom_label_4>
+      <g:start_date>2027-01-08T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Få pladser</g:custom_label_3>
+      <g:internal_label>['Få pladser','Starter snart','Tirstrup','Hensyntagende','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271301</g:id>
@@ -1938,8 +1938,8 @@
       <g:custom_label_2>Italiensk</g:custom_label_2>
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hornslet</g:custom_label_3>
-      <g:internal_label>['Hornslet','Sproghold','Italiensk']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Hornslet','Sproghold','Italiensk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271272</g:id>
@@ -1960,8 +1960,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Auning</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Auning</g:custom_label_3>
-      <g:internal_label>['Auning','Nyhed','Bevægelse i vand','Bevægelse']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Auning','Nyhed','Bevægelse i vand','Bevægelse']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273383</g:id>
@@ -1982,8 +1982,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tirstrup</g:custom_label_3>
-      <g:internal_label>['Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271123</g:id>
@@ -2004,8 +2004,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Grenaa</g:custom_label_3>
-      <g:internal_label>['Grenaa','Sproghold','Spansk']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Grenaa','Sproghold','Spansk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273385</g:id>
@@ -2026,8 +2026,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tirstrup</g:custom_label_3>
-      <g:internal_label>['Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273899</g:id>
@@ -2048,8 +2048,8 @@
       <g:custom_label_2>Sammenspil og orkestre</g:custom_label_2>
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rønde</g:custom_label_3>
-      <g:internal_label>['Rønde','Musik og sang']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Rønde','Musik og sang']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273971</g:id>
@@ -2071,7 +2071,7 @@
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Ebeltoft','Bevægelse','Yoga','Hensyntagende']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Ebeltoft','Bevægelse','Yoga','Hensyntagende']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273384</g:id>
@@ -2092,8 +2092,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tirstrup</g:custom_label_3>
-      <g:internal_label>['Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273427</g:id>
@@ -2115,7 +2115,7 @@
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Ebeltoft','Rønde','Kreative fag','Male- og tegnekurser']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Ebeltoft','Rønde','Kreative fag','Male- og tegnekurser']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273419</g:id>
@@ -2137,7 +2137,7 @@
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Feldballe','Mols','Rønde','Kreative fag','Keramik']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Feldballe','Mols','Rønde','Kreative fag','Keramik']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271273</g:id>
@@ -2158,8 +2158,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Auning</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Auning</g:custom_label_3>
-      <g:internal_label>['Auning','Nyhed','Bevægelse i vand','Bevægelse']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Auning','Nyhed','Bevægelse i vand','Bevægelse']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273379</g:id>
@@ -2180,8 +2180,8 @@
       <g:custom_label_2>Træning i vand</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Tirstrup</g:custom_label_3>
-      <g:internal_label>['Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Tirstrup','Bevægelse','Bevægelse i vand','Ebeltoft']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271342</g:id>
@@ -2203,7 +2203,7 @@
       <g:custom_label_4>Ørsted</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Ørsted','Auning','Hensyntagende','Bevægelse','Yoga']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Ørsted','Auning','Hensyntagende','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273257</g:id>
@@ -2224,8 +2224,8 @@
       <g:custom_label_2>Pilates</g:custom_label_2>
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hornslet</g:custom_label_3>
-      <g:internal_label>['Hornslet','Bevægelse','Pilates']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Hornslet','Bevægelse','Pilates']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271314</g:id>
@@ -2247,7 +2247,7 @@
       <g:custom_label_4>Ørum Djurs</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Ørum','Hensyntagende','Bevægelse','Bevægelse og afspænding','Ørum Djurs']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Ørum','Hensyntagende','Bevægelse','Bevægelse og afspænding','Ørum Djurs']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273105</g:id>
@@ -2268,8 +2268,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Hornslet</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Nyhed</g:custom_label_3>
-      <g:internal_label>['Nyhed','Hornslet','Sproghold','Spansk']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Nyhed','Hornslet','Sproghold','Spansk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273426</g:id>
@@ -2290,8 +2290,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Ebeltoft</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Rønde','Kreative fag','Male- og tegnekurser']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Ebeltoft','Rønde','Kreative fag','Male- og tegnekurser']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271133</g:id>
@@ -2313,7 +2313,7 @@
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Grenaa','Sproghold','Fransk']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Grenaa','Sproghold','Fransk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273406</g:id>
@@ -2334,8 +2334,8 @@
       <g:custom_label_2>Malekurser</g:custom_label_2>
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Rønde</g:custom_label_3>
-      <g:internal_label>['Rønde','Grenaa','Kreative fag','Male- og tegnekurser']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Rønde','Grenaa','Kreative fag','Male- og tegnekurser']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271132</g:id>
@@ -2356,8 +2356,8 @@
       <g:custom_label_2>Fransk</g:custom_label_2>
       <g:custom_label_4>Grenaa</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Ebeltoft</g:custom_label_3>
-      <g:internal_label>['Ebeltoft','Grenaa','Sproghold','Fransk']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Ebeltoft','Grenaa','Sproghold','Fransk']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273351</g:id>
@@ -2379,7 +2379,7 @@
       <g:custom_label_4>Mørke</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser</g:custom_label_3>
-      <g:internal_label>['Få pladser','Mørke','Hensyntagende','Bevægelse','Yoga']</g:internal_label>
+      <g:internal_label>['Få pladser','Starter snart','Mørke','Hensyntagende','Bevægelse','Yoga']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-273245</g:id>
@@ -2400,8 +2400,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Rønde</g:custom_label_4>
       <g:start_date>2027-01-12T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Prøvegang</g:custom_label_3>
-      <g:internal_label>['Prøvegang','Nyhed','Mørke','Ryomgård','Grenaa','Thorsager','Bevægelse','Yoga','Rønde']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Korte kurser','Prøvegang','Nyhed','Mørke','Ryomgård','Grenaa','Thorsager','Bevægelse','Yoga','Rønde']</g:internal_label>
     </item>
 <item>
       <g:id>DJU-271271</g:id>
