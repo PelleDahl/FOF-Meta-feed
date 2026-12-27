@@ -555,10 +555,6 @@
     "ogImage": "https://www.fof.dk/media/un4dhtqr/baby-kravle.jpg?width=1200",
     "fetchedAt": "2026-12-26T06:26:22.341Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aalborg/turistspansk": {
-    "ogImage": "https://www.fof.dk/media/e3xfg1hv/spain_6spansk.jpg?width=1200",
-    "fetchedAt": "2026-12-22T02:17:04.753Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aalborg/tysk-a2": {
     "ogImage": "https://www.fof.dk/media/aqlpl4zh/tysksprog.jpg?width=1200",
     "fetchedAt": "2026-12-26T23:54:30.302Z"
@@ -946,6 +942,10 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/den-tidligste-tilknytning-for-gravide-og-partner-online": {
     "ogImage": "https://www.fof.dk/media/yytjwt5c/den_tidligste_tilknytning_fof_aarhus_1200x1200-1.jpg?width=1200",
     "fetchedAt": "2026-12-23T00:37:05.757Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/design-og-modeludvikling": {
+    "ogImage": "https://www.fof.dk/media/potlnthk/11.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:55.383Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/design-og-syning": {
     "ogImage": "https://www.fof.dk/media/qfvfumxi/syning-modeludvikling_2_1200x1200_aarhus_2.jpg?width=1200",
@@ -1345,7 +1345,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/hverdagsmad-med-et-twist": {
     "ogImage": "https://www.fof.dk/media/x0mbcqaz/wienerschnitzel_hverdagsmad_madlavningskursus_fof_aarhus_1200x1200.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:58.681Z"
+    "fetchedAt": "2026-12-27T15:30:56.089Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/hverdagsmad-paa-30-minutter": {
     "ogImage": "https://www.fof.dk/media/m3alcg1d/middelhavsmad_madlavning_fof_aarhus_1200x1200.jpg?width=1200",
@@ -1847,10 +1847,6 @@
     "ogImage": "https://www.fof.dk/media/0jqlruvt/syng-dig-glad-fof-aftenskolen-aarhus-4.jpg?width=1200",
     "fetchedAt": "2026-12-23T11:43:47.297Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/musik-og-vin-en-fransk-aften": {
-    "ogImage": "https://www.fof.dk/media/orggehz0/musik-vin-aarhus-fof-aftenskolen.jpg?width=1200",
-    "fetchedAt": "2026-12-23T11:43:48.295Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/musikhistorie-5-korte-jazzforloeb": {
     "ogImage": "https://www.fof.dk/media/caccpqsh/5_korte_jazzforloeb_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:56.981Z"
@@ -1946,10 +1942,6 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/organisk-skulpturering-i-metal": {
     "ogImage": "https://www.fof.dk/media/1nbhl1re/soelvfisk_organisk_skulpturering_kreativt_kursus_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:05:03.894Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/ove-korsgaard-folkeskolens-udfordringer": {
-    "ogImage": "https://www.fof.dk/media/ixdnn1ha/ove-korsgaard-foredrag-aarhus-fof-aftenskolen.jpg?width=1200",
-    "fetchedAt": "2026-12-26T20:16:58.367Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/per-stig-moeller-den-transatlantiske-parentes": {
     "ogImage": "https://www.fof.dk/media/fmtjflyb/per-stig-moeller-foredrag-aarhus_foto-steen-brogaard.jpg?width=1200",
@@ -2051,6 +2043,10 @@
     "ogImage": "https://www.fof.dk/media/xmqdrukm/klaver_4_1200x1200-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:04:46.737Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/qigong-hensyntagende": {
+    "ogImage": "https://www.fof.dk/media/hhzlf32e/qigong_birgit_fof_aarhus_1200x1200.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:55.885Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/qigong-i-naturen-for-begyndere": {
     "ogImage": "https://www.fof.dk/media/cpejk4k4/qigong-fof-aftenskolen-aarhus-21.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:58.911Z"
@@ -2058,6 +2054,10 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/qigong-i-naturen-for-begyndere-hensyntagende": {
     "ogImage": "https://www.fof.dk/media/hguikwc2/qigong_i_naturen_fof_aarhus_1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:58.395Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/qigong-ro-og-balance-i-krop-og-sind": {
+    "ogImage": "https://www.fof.dk/media/anhdiq5h/qigong_fof_aarhus_1200x1200.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:55.399Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/ramen-og-gyoza": {
     "ogImage": "https://www.fof.dk/media/55mno4h0/gyoza_madlavningskursus_fof_aarhus_1200x1200.jpg?width=1200",
@@ -2519,10 +2519,6 @@
     "ogImage": "https://www.fof.dk/media/lxwfeujy/tulle-og-skralle-drageunge-musik-boern-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-26T06:26:49.107Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-aarhus/tulle-og-skralles-magiske-sangkuffert-2-4-aar": {
-    "ogImage": "https://www.fof.dk/media/l32nhkbt/tulle-skralle-teaterkoncert-boern-aarhus.jpg?width=1200",
-    "fetchedAt": "2026-12-26T20:16:50.179Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/tur-til-hvidsten-kro": {
     "ogImage": "https://www.fof.dk/media/e5sdiwy2/hvidsten-kro_indgang_1200x1200_fof-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:05:05.563Z"
@@ -2607,6 +2603,10 @@
     "ogImage": "https://www.fof.dk/media/tinlo44g/vetraening_5_1200x1200-aarhus.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:04:43.986Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/vejen-til-en-selvforsynende-have": {
+    "ogImage": "https://www.fof.dk/media/j15bc1n0/lotte_og_per_foredrag_selvforsynende_fof_aarhus_1200x1200.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:55.966Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-aarhus/velvaere-og-naervaer-for-mor-og-baby": {
     "ogImage": "https://www.fof.dk/media/znghahg4/nrvr_m-1.jpg?width=1200",
     "fetchedAt": "2026-12-23T11:43:45.716Z"
@@ -2646,6 +2646,10 @@
   "https://www.fof.dk/aftenskolen/fof-aarhus/workshop-i-filmbyen-aarhus-voiceover-speaker": {
     "ogImage": "https://www.fof.dk/media/wdflzjnp/voiceover-speaker-kursus-aarhus-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-26T06:26:52.503Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-aarhus/workshop-musikteori-og-hoerelaere": {
+    "ogImage": "https://www.fof.dk/media/rv2nv5zy/musikteori-hoerelaere-aarhus-fof-aftenskolen.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:56.382Z"
   },
   "https://www.fof.dk/aftenskolen/fof-aarhus/yin-og-yang-yoga": {
     "ogImage": "https://www.fof.dk/media/1xrkpi1c/yoga-efter-fyraften-fof-aftenskolen-aarhus.jpg?width=1200",
@@ -2737,7 +2741,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/baelgfrugter-for-begyndere-roende": {
     "ogImage": "https://www.fof.dk/media/ld2gxlnm/baelgfrugter-for-begyndere-roende.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:53.143Z"
+    "fetchedAt": "2026-12-27T15:30:39.999Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/bag-croissants-1-dages-kursus-i-grenaa": {
     "ogImage": "https://www.fof.dk/media/0a3jnnhk/bag-croissants-til-morgenbordet-grenaa-fof-djursland.jpg?width=1200",
@@ -2881,7 +2885,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/farver-i-bevaegelse-roende": {
     "ogImage": "https://www.fof.dk/media/bo0lmucx/farver-i-bevaegelse-roende.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:53.124Z"
+    "fetchedAt": "2026-12-27T15:30:40.522Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/filmens-hemmeligheder-roende": {
     "ogImage": "https://www.fof.dk/media/2puelbwj/filmens-hemmeligheder-roende.jpg?width=1200",
@@ -3145,7 +3149,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/linoleumstryk-fortaellinger-i-tryk-roende": {
     "ogImage": "https://www.fof.dk/media/s2smzers/linoleumstryk-fortaellinger-i-tryk-3-roende-fof-djursland.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:52.953Z"
+    "fetchedAt": "2026-12-27T15:30:40.849Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/mad-og-maend-knebel": {
     "ogImage": "https://www.fof.dk/media/nmrdg5sr/gormetklubben-maend-hornslet-fof-djursland.jpg?width=1200",
@@ -3237,7 +3241,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/osteoporosehold-hornslet": {
     "ogImage": "https://www.fof.dk/media/babhgob2/osteoporosehold-grenaa-fof-djursland.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:52.983Z"
+    "fetchedAt": "2026-12-27T15:30:40.360Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/paaskedekorationer-1-dages-kursus-hornslet": {
     "ogImage": "https://www.fof.dk/media/0ljg3xvy/paaskedekorationer-roende-fof-djursland.jpg?width=1200",
@@ -3345,7 +3349,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/stille-rum-roende": {
     "ogImage": "https://www.fof.dk/media/kamnm2pu/stille-rum-roende.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:53.174Z"
+    "fetchedAt": "2026-12-27T15:30:40.458Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/styrk-din-krop-i-vandet-auning": {
     "ogImage": "https://www.fof.dk/media/4tepdues/styrk-din-krop-i-vandet-auning-fof-djursland.jpg?width=1200",
@@ -3389,7 +3393,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/tegning-og-meditation-eskerod": {
     "ogImage": "https://www.fof.dk/media/ovqfj3tv/tegning-og-meditation-eskerod.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:53.205Z"
+    "fetchedAt": "2026-12-27T15:30:40.952Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/toemrer-saras-reparationsvaerksted-grenaa": {
     "ogImage": "https://www.fof.dk/media/pirld5gq/toemrer-saras-reparationsvaerksted-grenaa.jpg?width=1200",
@@ -3429,11 +3433,11 @@
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/usaedvanlige-blomster-eskerod": {
     "ogImage": "https://www.fof.dk/media/jgmno5f2/usaedvanlige-blomster-eskerod.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:53.305Z"
+    "fetchedAt": "2026-12-27T15:30:40.992Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/vegetarisk-hverdagsmad-hornslet": {
     "ogImage": "https://www.fof.dk/media/p5fjf5uk/madlavning-fof-djursland.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:42:52.993Z"
+    "fetchedAt": "2026-12-27T15:30:41.077Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/vejen-til-tidlig-pension": {
     "ogImage": "https://www.fof.dk/media/ubeltmaq/pension-john-andersen-foredrag-fof-djursland.jpg?width=1200",
@@ -4495,10 +4499,6 @@
     "ogImage": "https://www.fof.dk/media/bz4jp21l/trykhenkogning-herning-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:54:35.344Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-herning/tuftingsmyrna-med-danella-naal-v-gitte": {
-    "ogImage": "https://www.fof.dk/media/sxjfiljv/tufting-danellanaal-aftenskolen-fof-herning-1.jpg?width=1200",
-    "fetchedAt": "2026-12-23T11:43:18.242Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-herning/turen-gaar-til-venoe": {
     "ogImage": "https://www.fof.dk/media/owngocb0/venoe-kirke.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:04:04.164Z"
@@ -5021,7 +5021,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bliv-amatoerarkaeolog-laer-at-bruge-metaldetektor": {
     "ogImage": "https://www.fof.dk/media/zo4dxyql/finn-ibsen-og-lars-danielsen.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:43:03.276Z"
+    "fetchedAt": "2026-12-27T15:31:06.068Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/bliv-din-egen-mesterkok-madskole-for-boern": {
     "ogImage": "https://www.fof.dk/media/zbuakgzj/det-italienske-koekken-fofkn-aftenskolen-familie-km-dsc02637.jpg?width=1200",
@@ -6101,7 +6101,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/graviditetstraening-paa-reformer": {
     "ogImage": "https://www.fof.dk/media/jtopoyzb/yoga-og-pilates-fofkn-aftenskolen-gravid-og-barsel-stock-424903810.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:43:03.522Z"
+    "fetchedAt": "2026-12-27T15:31:06.601Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/gravidyoga-og-foedselsforberedelse": {
     "ogImage": "https://www.fof.dk/media/b4nfdrey/yoga-for-gravide-fofkn-aftenskolen-gravid-og-barsel-km-dsc09255.jpg?width=1200",
@@ -7199,10 +7199,6 @@
     "ogImage": "https://www.fof.dk/media/vr3dytzx/louis-hansel-vv4jcoxo9va-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-21T06:00:28.196Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/matilde-kimer-rusland-mere-end-bare-putin": {
-    "ogImage": "https://www.fof.dk/media/opnj1asw/6818-mathildekimer_tilrettet.jpg?width=1200",
-    "fetchedAt": "2026-12-24T19:05:49.137Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/mave-baller-laar": {
     "ogImage": "https://www.fof.dk/media/ppdcgcyi/styrketraening-flad-mave-fofkn-aftenskolen-motion-og-sundhed-mf-090.jpg?width=1200",
     "fetchedAt": "2026-12-24T00:37:31.704Z"
@@ -7626,6 +7622,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-begyndere": {
     "ogImage": "https://www.fof.dk/media/p4opjdhw/reiseuhu-meq5fsje1ei-unsplash.jpg?width=1200",
     "fetchedAt": "2026-12-23T11:44:05.456Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-niveau-a1": {
+    "ogImage": "https://www.fof.dk/media/bewpxehu/sprog-sprog-og-kommunikation-shutterstock-30737965.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:31:05.894Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/polsk-niveau-a2": {
     "ogImage": "https://www.fof.dk/media/zgepnxiw/polsk-flag-fofkn-aftenskolen-sprog.jpg?width=1200",
@@ -8797,7 +8797,7 @@
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/aarets-julekoncert-kurt-ravn": {
     "ogImage": "https://www.fof.dk/media/qbfppx2a/aarets-julekoncert-med-kurt-ravn.jpg?width=1200",
-    "fetchedAt": "2026-12-20T14:43:07.338Z"
+    "fetchedAt": "2026-12-27T15:31:11.894Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavns-omegn/acrylic-pouring": {
     "ogImage": "https://www.fof.dk/media/uzenqefh/akryl-taastrup-koebenhavn-omegn-fof-aftenskolen.png?width=1200",
@@ -12771,6 +12771,10 @@
     "ogImage": "https://www.fof.dk/media/gklhtzbf/keramik-2.jpg?width=1200",
     "fetchedAt": "2026-12-24T00:37:11.152Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-sydjylland/keramik-og-morgenkaffe": {
+    "ogImage": "https://www.fof.dk/media/zpbg4won/keramik-4.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:49.764Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-sydjylland/keramik-stentoej-og-porcelaen-med-lene-birgitte": {
     "ogImage": "https://www.fof.dk/media/jyqphks5/keramik-3.jpg?width=1200",
     "fetchedAt": "2026-12-22T02:16:57.230Z"
@@ -12870,6 +12874,10 @@
   "https://www.fof.dk/aftenskolen/fof-sydjylland/mal-med-adam-gabriel": {
     "ogImage": "https://www.fof.dk/media/zatp252o/maleri-2023.jpg?width=1200",
     "fetchedAt": "2026-12-22T02:16:58.476Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-sydjylland/maleri-akryl-og-akvarel": {
+    "ogImage": "https://www.fof.dk/media/rqkn05is/akryl-maleri-0082.jpg?width=1200",
+    "fetchedAt": "2026-12-27T15:30:49.302Z"
   },
   "https://www.fof.dk/aftenskolen/fof-sydjylland/manga-og-tegneserie": {
     "ogImage": "https://www.fof.dk/media/mh5njbxv/manga-og-tegneserie-1.jpg?width=1200",
