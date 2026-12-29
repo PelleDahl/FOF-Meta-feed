@@ -50,28 +50,6 @@
       <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
-      <g:id>SVJ-2710333</g:id>
-      <g:title><![CDATA[Porcelænsmaling - Tina Hunderup]]></g:title>
-      <g:description><![CDATA[Lær porcelænsmaling med Tina Hunderup. Dekorér med glas, perler og glasur. For begyndere og øvede. Læs mere og tilmeld dig her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/porcelaensmaling-tina-hunderup?holdnr=2710333</g:link>
-      <g:image_link>https://www.fof.dk/media/301blrk0/kreative-kurser-porcelaensmaling-vest-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1560.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndværk og kunsthåndværk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndværk og kunsthåndværk</g:custom_label_2>
-      <g:custom_label_4>Skærbæk</g:custom_label_4>
-      <g:start_date>2027-01-04T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Starter snart</g:custom_label_3>
-      <g:internal_label>['Starter snart','Kreative kurser','Skærbæk']</g:internal_label>
-    </item>
-<item>
       <g:id>SVJ-2710510</g:id>
       <g:title><![CDATA[Yoga - Ellen Larsen]]></g:title>
       <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
@@ -224,6 +202,28 @@
       <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Starter snart','Fanø','Syning','Kreative kurser','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710609</g:id>
+      <g:title><![CDATA[Pilates med store bolde]]></g:title>
+      <g:description><![CDATA[Skånsom pilates med store bolde på hensyntagende hold. Styrk balance og stabilitet i trygge rammer med roligt tempo og individuel guidning hos FOF.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/pilates-med-store-bold?holdnr=2710609</g:link>
+      <g:image_link>https://www.fof.dk/media/rjwnki0i/hensyntagende-motion-pilates-store-bolde-sydvestjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1109.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-05T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Udsolgt','Hensyntagende','Pilates','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710533</g:id>
@@ -971,7 +971,7 @@
       <g:custom_label_4>Højer</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710320</g:id>
@@ -992,8 +992,8 @@
       <g:custom_label_2>Keramik</g:custom_label_2>
       <g:custom_label_4>Højer</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Keramik</g:custom_label_3>
-      <g:internal_label>['Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Keramik','Kreative kurser','Udsolgt','Højer']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710505</g:id>
@@ -1015,7 +1015,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710507</g:id>
@@ -1037,7 +1037,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710111</g:id>
@@ -1059,7 +1059,7 @@
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Musik og sang','Blæsere','Ribe']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Musik og sang','Blæsere','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710639</g:id>
@@ -1081,29 +1081,7 @@
       <g:custom_label_4>Bramming</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Træning i vand','Udsolgt','Bramming']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710520</g:id>
-      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
-      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
-      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1450.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Træning i vand','Udsolgt','Bramming']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710802</g:id>
@@ -1125,7 +1103,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710643</g:id>
@@ -1147,7 +1125,29 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Hensyntagende','Yoga','Udsolgt','Esbjerg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SVJ-2710520</g:id>
+      <g:title><![CDATA[Let hatha yoga - Gavin Rutherford]]></g:title>
+      <g:description><![CDATA[Find ro, styrke og balance med yoga hos FOF Sydvestjylland. Vælg mellem Yin, Hatha, Flow og Restorativ yoga i Esbjerg, Varde og på Fanø. Læs mere her]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga?holdnr=2710520</g:link>
+      <g:image_link>https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1450.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sydvestjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Yoga</g:custom_label_2>
+      <g:custom_label_4>Esbjerg</g:custom_label_4>
+      <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710813</g:id>
@@ -1168,8 +1168,8 @@
       <g:custom_label_2>Spansk</g:custom_label_2>
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sprog</g:custom_label_3>
-      <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710519</g:id>
@@ -1191,7 +1191,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Yoga','Fanø','Udsolgt','Varde','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710815</g:id>
@@ -1213,7 +1213,7 @@
       <g:custom_label_4>Esbjerg</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Sprog','Udsolgt','Esbjerg']</g:internal_label>
+      <g:internal_label>['Få pladser tilbage','Starter snart','Sprog','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710628</g:id>
@@ -1234,8 +1234,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Fanø</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Hensyntagende</g:custom_label_3>
-      <g:internal_label>['Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Få pladser tilbage','Hensyntagende','Fanø','Yoga','Udsolgt','Varde']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710506</g:id>
@@ -1256,8 +1256,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Ribe</g:custom_label_4>
       <g:start_date>2027-01-14T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Yoga</g:custom_label_3>
-      <g:internal_label>['Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Yoga','Fanø','Udsolgt','Varde','Ribe']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710803</g:id>
@@ -1280,28 +1280,6 @@
       <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sprog</g:custom_label_3>
       <g:internal_label>['Sprog','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710334</g:id>
-      <g:title><![CDATA[Keramik for begyndere og øvede]]></g:title>
-      <g:description><![CDATA[Kom på keramikkursus for begyndere og øvede i Esbjerg. Lær formgivning, glasering og brænding af ler i et trygt og kreativt læringsmiljø hos FOF.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-begyndere-skab-med-ler-i-et-roligt-og-kreativt-faellesskab?holdnr=2710334</g:link>
-      <g:image_link>https://www.fof.dk/media/rs4jcwcp/keramik-fof-aftenskolen-08.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>2704.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Keramik</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Keramik</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-18T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Keramik','Kreative kurser','Udsolgt','Esbjerg N']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710310</g:id>
@@ -1456,28 +1434,6 @@
       <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
       <g:internal_label>['Få pladser tilbage','Hensyntagende','Pilates','Udsolgt','Esbjerg']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710108</g:id>
-      <g:title><![CDATA[Stemmetræning og sang]]></g:title>
-      <g:description><![CDATA[Få professionel sangundervisning hos FOF. Lær at synge frit og sikkert med sund stemmeteknik i Esbjerg. Tilmeld dig i dag!]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/stemmetraening-og-sang?holdnr=2710108</g:link>
-      <g:image_link>https://www.fof.dk/media/b50ahcpp/kor-fof-aftenskolen-07.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1560.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Sang og stemmetræning</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Sang og stemmetræning</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-01-19T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Få pladser tilbage</g:custom_label_3>
-      <g:internal_label>['Få pladser tilbage','Musik og sang','Sang og stemmetræning','Udsolgt','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710432</g:id>
@@ -2732,28 +2688,6 @@
       <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Korte kurser</g:custom_label_3>
       <g:internal_label>['Korte kurser','Ture og rundvisninger','Varde','Nyhed']</g:internal_label>
-    </item>
-<item>
-      <g:id>SVJ-2710341</g:id>
-      <g:title><![CDATA[Tufting - med Danella nål, for begyndere]]></g:title>
-      <g:description><![CDATA[Skab dit eget tuftede billede med Danella-nål. Et meditativt og kreativt kursus for begyndere. Læs mere her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-sydvestjylland/tufting-med-danella-naal?holdnr=2710341</g:link>
-      <g:image_link>https://www.fof.dk/media/odobo1zs/kurser-kreative-kurser-haandarbejde-tufting-med-danelle-naal-esbjerg-fof-aftenskolen-sydvestjylland-05.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>486.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sydvestjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Kreative kurser &gt; Håndarbejde</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Kreative kurser</g:custom_label_1>
-      <g:custom_label_2>Håndarbejde</g:custom_label_2>
-      <g:custom_label_4>Esbjerg</g:custom_label_4>
-      <g:start_date>2027-02-27T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Korte kurser</g:custom_label_3>
-      <g:internal_label>['Korte kurser','Få pladser tilbage','Kreative kurser','Fanø','Esbjerg']</g:internal_label>
     </item>
 <item>
       <g:id>SVJ-2710200</g:id>

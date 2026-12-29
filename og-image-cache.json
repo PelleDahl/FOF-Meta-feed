@@ -2859,10 +2859,6 @@
     "ogImage": "https://www.fof.dk/media/ngwliiby/djurzz-foraars-jazz.jpg?width=1200",
     "fetchedAt": "2026-12-23T00:36:40.411Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-og-holistisk-yoga-kaloe-hoejskole": {
-    "ogImage": "https://www.fof.dk/media/jopj21br/dynamisk-og-holistisk-yoga-kaloe-hoejskole-fof-djursland-1.jpg?width=1200",
-    "fetchedAt": "2026-12-23T00:36:37.051Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-djursland/dynamisk-yoga-ebeltoft": {
     "ogImage": "https://www.fof.dk/media/zfufn45c/dynamisk-yoga-ebeltoft.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:54:26.629Z"
@@ -3506,10 +3502,6 @@
   "https://www.fof.dk/aftenskolen/fof-djursland/yoga-helt-i-ro-grenaa": {
     "ogImage": "https://www.fof.dk/media/ysmfeabc/yoga-nidra-grenaa-fof-djursland.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:03:55.749Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-djursland/yoga-hornslet": {
-    "ogImage": "https://www.fof.dk/media/ywdga5q5/hatha-yoga-ryomgaard-roende-fof-djursland.jpg?width=1200",
-    "fetchedAt": "2026-12-28T19:18:09.443Z"
   },
   "https://www.fof.dk/aftenskolen/fof-djursland/yoga-i-hvile-1-dages-kursus-grenaa": {
     "ogImage": "https://www.fof.dk/media/tsljh2pv/yoga-i-hvile-grenaa-fof-djursland.jpg?width=1200",
@@ -4495,6 +4487,10 @@
     "ogImage": "https://www.fof.dk/media/rtsjpqlw/tegning-aftenskolen-herning-fof.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:54:32.207Z"
   },
+  "https://www.fof.dk/aftenskolen/fof-herning/tegning-for-oevede": {
+    "ogImage": "https://www.fof.dk/media/rtsjpqlw/tegning-aftenskolen-herning-fof.jpg?width=1200",
+    "fetchedAt": "2026-12-29T12:54:56.224Z"
+  },
   "https://www.fof.dk/aftenskolen/fof-herning/traedrejning-begyndere": {
     "ogImage": "https://www.fof.dk/media/5vmd0tnf/traedrejning6-aftenskolen-herning-fof.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:54:34.537Z"
@@ -4598,6 +4594,10 @@
   "https://www.fof.dk/aftenskolen/fof-herning/yoga-h": {
     "ogImage": "https://www.fof.dk/media/3lfojft3/yoga-herning-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-24T00:37:05.353Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-herning/yoga-qigong-meditation": {
+    "ogImage": "https://www.fof.dk/media/bybdirhm/yoga-herning-fof-aftenskolen.jpg?width=1200",
+    "fetchedAt": "2026-12-29T12:54:56.344Z"
   },
   "https://www.fof.dk/aftenskolen/fof-herning/yoga-ved-heidi-jensen": {
     "ogImage": "https://www.fof.dk/media/opvep5ba/yoga-herning-fof-aftenskolen.jpg?width=1200",
@@ -6222,6 +6222,10 @@
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-in-english": {
     "ogImage": "https://www.fof.dk/media/ychphzuh/hatha-yoga-fofkn-aftenskolen-motion-og-sundhed-mf-085.jpg?width=1200",
     "fetchedAt": "2026-12-23T11:44:03.815Z"
+  },
+  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-og-meditation": {
+    "ogImage": "https://www.fof.dk/media/5b3pkrbs/yoga-og-meditation-fofkn-aftenskolen-motion-og-sundhed.jpg?width=1200",
+    "fetchedAt": "2026-12-29T12:55:07.115Z"
   },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/hatha-yoga-og-yoga-nidra": {
     "ogImage": "https://www.fof.dk/media/wyrczaza/yoga-fofkn-aftenskolen-motion-og-sundhed-ns-3.jpg?width=1200",
@@ -8495,10 +8499,6 @@
     "ogImage": "https://www.fof.dk/media/tkddlot1/tranedans-fofkn-aftenskolen-ture.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:05:45.812Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/trine-hjorth-boennerup-kend-dig-selv-og-bliv-en-bedre-partner": {
-    "ogImage": "https://www.fof.dk/media/pmljr5ck/trine-hjorth-boennerup.jpg?width=1200",
-    "fetchedAt": "2026-12-24T19:05:48.194Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-koebenhavn-og-nordsjaelland/trommer": {
     "ogImage": "https://www.fof.dk/media/dpqczw0l/trommer-fofkn-aftenskolen-musik-og-sang-stock-740713324.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:05:30.222Z"
@@ -10426,10 +10426,6 @@
   "https://www.fof.dk/aftenskolen/fof-nordvestjylland/laer-at-investere-i-aktier-begyndere": {
     "ogImage": "https://www.fof.dk/media/dg5e5ngc/aktier1200x1200.jpg?width=1200",
     "fetchedAt": "2026-12-23T11:43:21.630Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-nordvestjylland/laer-at-lave-autentisk-ramen": {
-    "ogImage": "https://www.fof.dk/media/by0bdt02/ramenyuka1200x1200.jpg?width=1200",
-    "fetchedAt": "2026-12-24T19:04:06.871Z"
   },
   "https://www.fof.dk/aftenskolen/fof-nordvestjylland/laer-at-lave-kimchi": {
     "ogImage": "https://www.fof.dk/media/4hkpv1ry/kimchi1200x1200.jpg?width=1200",
@@ -14119,10 +14115,6 @@
     "ogImage": "https://www.fof.dk/media/4y2pw24g/keramik-fof-aftenskolen-17.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:04:31.401Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/keramik-for-begyndere-skab-med-ler-i-et-roligt-og-kreativt-faellesskab": {
-    "ogImage": "https://www.fof.dk/media/rs4jcwcp/keramik-fof-aftenskolen-08.jpg?width=1200",
-    "fetchedAt": "2026-12-23T00:37:00.029Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/klassisk-yoga": {
     "ogImage": "https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:18.957Z"
@@ -14199,10 +14191,6 @@
     "ogImage": "https://www.fof.dk/media/fr4bzvwj/verdenskoekkenet-pizza-laer-at-lave-den-perfekte-pizza-fra-bunden-sydvestjylland-fof-aftenskolen.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:23.347Z"
   },
-  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/porcelaensmaling-tina-hunderup": {
-    "ogImage": "https://www.fof.dk/media/301blrk0/kreative-kurser-porcelaensmaling-vest-fof-aftenskolen.jpg?width=1200",
-    "fetchedAt": "2026-12-25T18:55:18.849Z"
-  },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/ribekoret": {
     "ogImage": "https://www.fof.dk/media/qbrbhxb1/kor-fof-aftenskolen-06.jpg?width=1200",
     "fetchedAt": "2026-12-24T19:04:31.515Z"
@@ -14234,10 +14222,6 @@
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/stemmelydsterapi-vejen-til-ro-og-balance": {
     "ogImage": "https://www.fof.dk/media/343nexsv/yoga-fof-aftenskolen-13.jpg?width=1200",
     "fetchedAt": "2026-12-25T18:55:23.520Z"
-  },
-  "https://www.fof.dk/aftenskolen/fof-sydvestjylland/stemmetraening-og-sang": {
-    "ogImage": "https://www.fof.dk/media/b50ahcpp/kor-fof-aftenskolen-07.jpg?width=1200",
-    "fetchedAt": "2026-12-24T19:04:32.662Z"
   },
   "https://www.fof.dk/aftenskolen/fof-sydvestjylland/stoleyoga-for-alle": {
     "ogImage": "https://www.fof.dk/media/juzdezt1/yoga-fof-aftenskolen-18.jpg?width=1200",
