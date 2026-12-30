@@ -6,28 +6,6 @@
 <description>Meta produktfeed med alle ledige hold fra FOF Sønderjylland</description>
 <language>da-DK</language>
 <item>
-      <g:id>SDJ-2262344</g:id>
-      <g:title><![CDATA[Nytårsevent i hjertets tegn]]></g:title>
-      <g:description><![CDATA[Klangmeditation, yoga, kage og bobler - giv dig selv en nytårsgave og kom med til vores nytårsevent i Aabenraa]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/workshop-pernelle?holdnr=2262344</g:link>
-      <g:image_link>https://www.fof.dk/media/hg0lp2fy/yoga-klangmeditation-fof-soenderjylland.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>195.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Yoga</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Yoga</g:custom_label_2>
-      <g:custom_label_4>Aabenraa</g:custom_label_4>
-      <g:start_date>2026-12-30T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bjerggade</g:custom_label_3>
-      <g:internal_label>['Bjerggade','Aabenraa','Nyhed','Starter snart','Familiehold']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-3271854</g:id>
       <g:title><![CDATA[Knipling]]></g:title>
       <g:description><![CDATA[Lær knipling  – et gammelt håndværk for alle. Skab smukke mønstre og vær med til at holde den gamle tradition i live. Læs mere og tilmeld dig i dag.]]></g:description>
@@ -1150,28 +1128,6 @@
       <g:internal_label>['Sønderborg','Starter snart','Familiehold']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271611</g:id>
-      <g:title><![CDATA[Tysk for lidt øvede A2-B2]]></g:title>
-      <g:description><![CDATA[ Lær tysk hos FOF Sønderjylland. Kurser for begyndere, let øvede og turisttysk i Sønderborg. Tryg undervisning i sprog og kultur. Tilmeld dig i dag.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tysk?holdnr=1271611</g:link>
-      <g:image_link>https://www.fof.dk/media/z10d0yrw/tysk.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>1125.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Sprog</g:custom_label_1>
-      <g:custom_label_2>Tysk</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg','Starter snart']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1271402</g:id>
       <g:title><![CDATA[Varmtvandsundervisning]]></g:title>
       <g:description><![CDATA[ Kombiner opvarmning, styrke, balance og udstrækning i varmt vand. Effektiv og afvekslende varmtvandstræning for hele kroppen. Se mere hos FOF Sønderjylland. ]]></g:description>
@@ -1192,6 +1148,28 @@
       <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Starter snart</g:custom_label_3>
       <g:internal_label>['Starter snart','Motion','Nordborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271611</g:id>
+      <g:title><![CDATA[Tysk for lidt øvede A2-B2]]></g:title>
+      <g:description><![CDATA[ Lær tysk hos FOF Sønderjylland. Kurser for begyndere, let øvede og turisttysk i Sønderborg. Tryg undervisning i sprog og kultur. Tilmeld dig i dag.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/tysk?holdnr=1271611</g:link>
+      <g:image_link>https://www.fof.dk/media/z10d0yrw/tysk.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>1125.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Sprog &gt; Tysk</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Sprog</g:custom_label_1>
+      <g:custom_label_2>Tysk</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-13T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sønderborg</g:custom_label_3>
+      <g:internal_label>['Sønderborg','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271725</g:id>
@@ -1410,8 +1388,8 @@
       <g:custom_label_2>Yoga</g:custom_label_2>
       <g:custom_label_4>Augustenborg</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Dorthes hold</g:custom_label_3>
-      <g:internal_label>['Dorthes hold','Sønderborg','Motion','Augustenborg']</g:internal_label>
+      <g:custom_label_3>Starter snart</g:custom_label_3>
+      <g:internal_label>['Starter snart','Dorthes hold','Sønderborg','Motion','Augustenborg']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3271001</g:id>
@@ -1433,7 +1411,7 @@
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev']</g:internal_label>
+      <g:internal_label>['Haderslev','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3271000</g:id>
@@ -1455,7 +1433,7 @@
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev']</g:internal_label>
+      <g:internal_label>['Haderslev','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-2271563</g:id>
@@ -1477,7 +1455,7 @@
       <g:custom_label_4>Aabenraa</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Nygadehuset</g:custom_label_3>
-      <g:internal_label>['Nygadehuset','Aabenraa','Nyhed']</g:internal_label>
+      <g:internal_label>['Nygadehuset','Aabenraa','Starter snart','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-3271010</g:id>
@@ -1499,7 +1477,7 @@
       <g:custom_label_4>Haderslev</g:custom_label_4>
       <g:start_date>2027-01-15T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Haderslev</g:custom_label_3>
-      <g:internal_label>['Haderslev']</g:internal_label>
+      <g:internal_label>['Haderslev','Starter snart']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271500</g:id>
@@ -2121,28 +2099,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Sønderborg']</g:internal_label>
     </item>
 <item>
-      <g:id>SDJ-1271730</g:id>
-      <g:title><![CDATA[Lejrbålsguitar]]></g:title>
-      <g:description><![CDATA[Lær at spille guitar til lejrbål, fællessang og hygge. Spil klassikere og danske sange, udvikl dine færdigheder og bliv centrum for musikken. Se mere og tilmeld dig i dag. ]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/lejrbaalsguitar?holdnr=1271730</g:link>
-      <g:image_link>https://www.fof.dk/media/kvdjcecx/lejerbaalsguitar.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>925.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Musik og sang</g:custom_label_1>
-      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
-      <g:custom_label_4>Sønderborg</g:custom_label_4>
-      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Sønderborg</g:custom_label_3>
-      <g:internal_label>['Sønderborg']</g:internal_label>
-    </item>
-<item>
       <g:id>SDJ-1270718</g:id>
       <g:title><![CDATA[Undervisning i klaver]]></g:title>
       <g:description><![CDATA[Lær at spille klaver hos FOF Sønderjylland. Undervisning tilpasset dine ønsker og niveau. Se alle hold her.]]></g:description>
@@ -2159,6 +2115,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:custom_label_0>Kurser</g:custom_label_0>
       <g:custom_label_1>Musik og sang</g:custom_label_1>
       <g:custom_label_2>Klaver og harmonika</g:custom_label_2>
+      <g:custom_label_4>Sønderborg</g:custom_label_4>
+      <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Sønderborg</g:custom_label_3>
+      <g:internal_label>['Sønderborg']</g:internal_label>
+    </item>
+<item>
+      <g:id>SDJ-1271730</g:id>
+      <g:title><![CDATA[Lejrbålsguitar]]></g:title>
+      <g:description><![CDATA[Lær at spille guitar til lejrbål, fællessang og hygge. Spil klassikere og danske sange, udvikl dine færdigheder og bliv centrum for musikken. Se mere og tilmeld dig i dag. ]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/lejrbaalsguitar?holdnr=1271730</g:link>
+      <g:image_link>https://www.fof.dk/media/kvdjcecx/lejerbaalsguitar.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>925.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Musik og sang &gt; Strengeinstrumenter</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Musik og sang</g:custom_label_1>
+      <g:custom_label_2>Strengeinstrumenter</g:custom_label_2>
       <g:custom_label_4>Sønderborg</g:custom_label_4>
       <g:start_date>2027-01-20T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Sønderborg</g:custom_label_3>
@@ -2451,6 +2429,28 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
+      <g:id>SDJ-2271428</g:id>
+      <g:title><![CDATA[Familie Pilates -1 barn fra 6 år ifølge med voksen]]></g:title>
+      <g:description><![CDATA[ Dyrk klassisk matwork Pilates sammen med dit barn eller barnebarn hos FOF Sønderjylland. Fri bevægelse for alle aldre. Se alle hold her.]]></g:description>
+      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/familie-pilates?holdnr=2271428</g:link>
+      <g:image_link>https://www.fof.dk/media/l1bdzavd/pilates-familie-motion-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:quantity>1</g:quantity>
+      <g:price>935.00 DKK</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>FOF Sønderjylland</g:brand>
+      <g:google_product_category>Education</g:google_product_category>
+      <g:fb_product_category>Education</g:fb_product_category>
+      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
+      <g:custom_label_0>Kurser</g:custom_label_0>
+      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
+      <g:custom_label_2>Pilates</g:custom_label_2>
+      <g:custom_label_4>Aabenraa</g:custom_label_4>
+      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
+      <g:custom_label_3>Bjerggade</g:custom_label_3>
+      <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
+    </item>
+<item>
       <g:id>SDJ-2271419</g:id>
       <g:title><![CDATA[Pilates fleksibilitet]]></g:title>
       <g:description><![CDATA[Vil du arbejde med kroppens bevægelighed, styrke og smidighed på en grundig og systematisk måde? På dette pilateshold i Aabenraa kombinerer vi opvarmning, dynamiske stræk og mobilitetsøvelser, så hele kroppen bliver arbejdet igennem fra ankler til håndled. Vi tager udgangspunkt i kroppens behov og arbejder i et tempo, hvor der er plads til at udvikle sig.]]></g:description>
@@ -2515,28 +2515,6 @@ Her arbejder vi med rolig Yin Yoga, hvor stillingerne holdes i længere tid, så
       <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
       <g:custom_label_3>Bjerggade</g:custom_label_3>
       <g:internal_label>['Bjerggade','Aabenraa']</g:internal_label>
-    </item>
-<item>
-      <g:id>SDJ-2271428</g:id>
-      <g:title><![CDATA[Familie Pilates -1 barn fra 6 år ifølge med voksen]]></g:title>
-      <g:description><![CDATA[ Dyrk klassisk matwork Pilates sammen med dit barn eller barnebarn hos FOF Sønderjylland. Fri bevægelse for alle aldre. Se alle hold her.]]></g:description>
-      <g:link>https://www.fof.dk/aftenskolen/fof-soenderjylland/familie-pilates?holdnr=2271428</g:link>
-      <g:image_link>https://www.fof.dk/media/l1bdzavd/pilates-familie-motion-soenderjylland-fof-aftenskolen.jpg?width=1200</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:quantity>1</g:quantity>
-      <g:price>935.00 DKK</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>FOF Sønderjylland</g:brand>
-      <g:google_product_category>Education</g:google_product_category>
-      <g:fb_product_category>Education</g:fb_product_category>
-      <g:product_type>Kurser &gt; Motion og sundhed &gt; Pilates</g:product_type>
-      <g:custom_label_0>Kurser</g:custom_label_0>
-      <g:custom_label_1>Motion og sundhed</g:custom_label_1>
-      <g:custom_label_2>Pilates</g:custom_label_2>
-      <g:custom_label_4>Aabenraa</g:custom_label_4>
-      <g:start_date>2027-01-22T00:00:00.000Z</g:start_date>
-      <g:custom_label_3>Bjerggade</g:custom_label_3>
-      <g:internal_label>['Bjerggade','Aabenraa','Nyhed']</g:internal_label>
     </item>
 <item>
       <g:id>SDJ-1271312</g:id>
